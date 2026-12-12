@@ -368,3 +368,50 @@ the earlier branch. Second-reading checks compare every parallel
 branch (resident vs. non-resident, spouse vs. dependant, earlier vs.
 later paragraph) individually against both official texts for
 repeated parenthetical carve-outs (`"other than..."` / `"sauf..."`).
+
+### 28. A summary drops a limiting qualifier
+
+A rule's `statement` (or a condition) summarizes a provision but
+drops a word or phrase that limits who, what or when the provision
+reaches: a time index (`"at that time"`, `"at any time"`, `"at the
+time of payment"`), a capacity (`"on behalf of"`), or a restriction
+on which entity counts. The summary then reads wider than both
+official texts. Unlike pattern 23 (a narrower paraphrase), this one
+widens. Instance: Income Tax Act s. 55(3.1)(b)(ii)
+(`ITA-55-3.1-B` in `ita-capital-gains-definitions`, second reading
+run 8, fixed in fix cycle 8), where the statement read "control of
+the distributing or a transferee corporation was acquired" for
+`"control of a distributing corporation that made a distribution as
+part of the series or of a transferee corporation in relation to
+the distributing corporation"` (`"qui a effectué une attribution
+dans le cadre de la série"`). Seven full-block readings had passed
+it. The same block had more, found by runs 9 and 10 and a qualifier
+sweep (s. 248(1) "specified shareholder" (b) to (e) and "amount",
+s. 54 "exemption threshold", s. 55(1) "permitted redemption",
+s. 248(1) "taxable Canadian property" (b) and (e), s. 55(3.1)(c)
+and (d)). Check: partial mechanical form. A sweep counting a fixed
+list of limiting phrases in the provision text against the summary
+found seven of them
+(`verifications/ita-capital-gains-definitions/qualifier-sweep-2026-12-12.md`),
+but a backtest on two other blocks caught 1 of 15 later fixes, so
+the phrase list does not generalise. Second readings compare every
+qualifier in long multi-paragraph definitions against the summary,
+paragraph by paragraph.
+
+### 29. An assumption about an amount encoded as an override edge
+
+A provision computes a quantity "on the assumption that" some
+amount was or was not included or deductible, and the encoding
+records the assumption as an `exception` edge against the provision
+the amount comes from, as if that provision were displaced. It is
+not: the provision still applies; only the computation assumes a
+value. Instance: Income Tax Act s. 55(5)(c)(ii) (`ITA-55-5-C` in
+`ita-capital-gains-definitions`, second reading run 9, fixed in fix
+cycle 9), where an exception edge targeted s. 113 for `"any amount
+deductible under section 113 and included in the corporation's
+capital dividend account ... was not included in the corporation's
+income"`. Fix: carry the assumption as a condition. A read-without
+of a deduction (`"no amounts were deductible ... under section
+37.1"`, subpara. (i)) remains an edge. Check: no mechanical form;
+trigger accounting (T) is satisfied either way, because the
+deeming edge covers "on the assumption that".

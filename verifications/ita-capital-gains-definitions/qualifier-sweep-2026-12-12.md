@@ -94,3 +94,9 @@ def main():
 
 main()
 ```
+
+## Addendum: re-run on corrected packets (fix cycle 12)
+
+The packet-selection mismatch noted above is a defect in tools/accounting.py (case-insensitive labels, first descendant in document order); see the run record, fix cycle 12. Re-run with a locally corrected copy: the two mismatch flags (ITA-55-3-B "not less than", ITA-55-3.1-D "at arm's length") disappear, and ITA-55-3.1-C and -D gain "at the time" (paraphrased as "at acquisition", not sustained) and "at any time" (sustained: "at any time after the distribution and before the end of the series", restored). Final: 30 flags over 18 rules, all adjudicated.
+
+A backtest by the process audit replayed this sweep, unchanged, on the fix histories of ita-registered-plans and bia-property-exemptions: it caught 1 of 15 later qualifier or scope fixes, because the dropped phrases there were statute-specific. A fixed phrase list does not generalise; this is a block-specific check, not a candidate for tools/ as written.

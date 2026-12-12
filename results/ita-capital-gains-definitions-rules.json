@@ -563,7 +563,8 @@
   "amounts": [],
   "defLinks": [
    "ITA-54-CP",
-   "ITA-248-CAPINT"
+   "ITA-248-CAPINT",
+   "ITA-248-PROP"
   ]
  },
  {
@@ -681,7 +682,8 @@
   "defLinks": [
    "ITA-55-1-DIST",
    "ITA-55-1-SCLASS",
-   "ITA-54-CP"
+   "ITA-54-CP",
+   "ITA-248-PROP"
   ]
  },
  {
@@ -887,7 +889,8 @@
    "ITA-54-POD",
    "ITA-54-CP",
    "ITA-248-DISP",
-   "ITA-55-2.2"
+   "ITA-55-2.2",
+   "ITA-248-PROP"
   ]
  },
  {
@@ -1316,7 +1319,8 @@
   "formula": null,
   "amounts": [],
   "defLinks": [
-   "ITA-54-POD"
+   "ITA-54-POD",
+   "ITA-248-DISP"
   ]
  },
  {
@@ -1471,7 +1475,8 @@
   "amounts": [],
   "defLinks": [
    "ITA-55-1-DIST",
-   "ITA-55-1-SCORP"
+   "ITA-55-1-SCORP",
+   "ITA-248-PROP"
   ]
  },
  {
@@ -1573,7 +1578,7 @@
   "section": "55",
   "kind": "applicationGate",
   "actor": "the Act",
-  "statement": "Notwithstanding s. 55(3), a dividend to which s. 55(2) would apply but for para. 55(3)(b) is not excluded from s. 55(2) where (c) the dividend was received by a transferee corporation from a distributing corporation that, immediately after the reorganization in which a distribution was made and the dividend received, was not related to the transferee corporation, and the total fair market value, at acquisition, of properties that (i) were acquired as part of the series by a person (other than the transferee corporation) not related to the transferee corporation, or who ceased to be related as part of the series, or by a partnership, otherwise than (A) by a disposition in the ordinary course of business or before the distribution solely for money or non-convertible indebtedness, (B) on a permitted acquisition, or (C) on an amalgamation of corporations related to each other immediately before it, and (ii) are properties (other than money, non-convertible indebtedness, shares of the transferee corporation, and property more than 10% of whose fair market value is attributable to such shares) that (A) the transferee corporation received on the distribution, (B) more than 10% of whose fair market value was, after the distribution and before the end of the series, attributable to clause (A) or (C) property (other than money and non-convertible indebtedness), or (C) to which the fair market value of clause (A) property was at any time in the series wholly or partly attributable, is greater than 10% of the fair market value, at the time of the distribution, of all the property (other than money and non-convertible indebtedness) the transferee corporation received on the distribution. Section 55(3.5) (ITA-55-3.5) treats an amalgamation of related corporations as a continuation for this paragraph. “Ordinary course of business” is a case-law term (named gap).",
+  "statement": "Notwithstanding s. 55(3), a dividend to which s. 55(2) would apply but for para. 55(3)(b) is not excluded from s. 55(2) where (c) the dividend was received by a transferee corporation from a distributing corporation that, immediately after the reorganization in which a distribution was made and the dividend received, was not related to the transferee corporation, and the total fair market value, at acquisition, of properties that (i) were acquired as part of the series by a person (other than the transferee corporation) not related to the transferee corporation, or who ceased to be related as part of the series, or by a partnership, otherwise than (A) by a disposition in the ordinary course of business or before the distribution solely for money or non-convertible indebtedness, (B) on a permitted acquisition, or (C) on an amalgamation of corporations related to each other immediately before it, and (ii) are properties (other than money, non-convertible indebtedness, shares of the transferee corporation, and property more than 10% of whose fair market value is attributable to such shares) that (A) the transferee corporation received on the distribution, (B) more than 10% of whose fair market value was, at any time after the distribution and before the end of the series, attributable to clause (A) or (C) property (other than money and non-convertible indebtedness), or (C) to which the fair market value of clause (A) property was at any time in the series wholly or partly attributable, is greater than 10% of the fair market value, at the time of the distribution, of all the property (other than money and non-convertible indebtedness) the transferee corporation received on the distribution. Section 55(3.5) (ITA-55-3.5) treats an amalgamation of related corporations as a continuation for this paragraph. “Ordinary course of business” is a case-law term (named gap).",
   "conditions": [
    "the dividend is one to which s. 55(2) would apply but for para. 55(3)(b)",
    "subpara. (i): a property counts only if acquired otherwise than (A) as a result of a disposition in the ordinary course of business, or before the distribution for consideration consisting solely of money or non-convertible indebtedness, (B) on a permitted acquisition in relation to a distribution, or (C) as a result of an amalgamation of 2 or more corporations related to each other immediately before it",
@@ -1625,7 +1630,7 @@
   "section": "55",
   "kind": "applicationGate",
   "actor": "the Act",
-  "statement": "Notwithstanding s. 55(3), a dividend to which s. 55(2) would apply but for para. 55(3)(b) is not excluded from s. 55(2) where (d) the dividend was received by a distributing corporation that, immediately after the reorganization in which a distribution was made and the dividend received, was not related to the transferee corporation that paid the dividend, and the total fair market value, at acquisition, of properties that (i) were acquired as part of the series by a person (other than the distributing corporation) not related to the distributing corporation, or who ceased to be related as part of the series, or by a partnership, otherwise than (A) by a disposition in the ordinary course of business or before the distribution solely for money or non-convertible indebtedness, (B) on a permitted acquisition, or (C) on an amalgamation of corporations related to each other immediately before it, and (ii) are properties (other than money, non-convertible indebtedness, shares of the distributing corporation, and property more than 10% of whose fair market value is attributable to such shares) that (A) the distributing corporation owned immediately before the distribution and did not dispose of on it, (B) more than 10% of whose fair market value was, after the distribution and before the end of the series, attributable to clause (A) or (C) property (other than money and non-convertible indebtedness), or (C) to which the fair market value of clause (A) property was at any time in the series wholly or partly attributable, is greater than 10% of the fair market value, at the time of the distribution, of all the property (other than money and non-convertible indebtedness) the distributing corporation owned immediately before that time and did not dispose of on the distribution. Section 55(3.5) (ITA-55-3.5) applies to this paragraph as to para. (c).",
+  "statement": "Notwithstanding s. 55(3), a dividend to which s. 55(2) would apply but for para. 55(3)(b) is not excluded from s. 55(2) where (d) the dividend was received by a distributing corporation that, immediately after the reorganization in which a distribution was made and the dividend received, was not related to the transferee corporation that paid the dividend, and the total fair market value, at acquisition, of properties that (i) were acquired as part of the series by a person (other than the distributing corporation) not related to the distributing corporation, or who ceased to be related as part of the series, or by a partnership, otherwise than (A) by a disposition in the ordinary course of business or before the distribution solely for money or non-convertible indebtedness, (B) on a permitted acquisition, or (C) on an amalgamation of corporations related to each other immediately before it, and (ii) are properties (other than money, non-convertible indebtedness, shares of the distributing corporation, and property more than 10% of whose fair market value is attributable to such shares) that (A) the distributing corporation owned immediately before the distribution and did not dispose of on it, (B) more than 10% of whose fair market value was, at any time after the distribution and before the end of the series, attributable to clause (A) or (C) property (other than money and non-convertible indebtedness), or (C) to which the fair market value of clause (A) property was at any time in the series wholly or partly attributable, is greater than 10% of the fair market value, at the time of the distribution, of all the property (other than money and non-convertible indebtedness) the distributing corporation owned immediately before that time and did not dispose of on the distribution. Section 55(3.5) (ITA-55-3.5) applies to this paragraph as to para. (c).",
   "conditions": [
    "the dividend is one to which s. 55(2) would apply but for para. 55(3)(b)",
    "subpara. (i): a property counts only if acquired otherwise than (A) as a result of a disposition in the ordinary course of business, or before the distribution for consideration consisting solely of money or non-convertible indebtedness, (B) on a permitted acquisition in relation to a distribution, or (C) as a result of an amalgamation of 2 or more corporations related to each other immediately before it",
@@ -2564,7 +2569,8 @@
    "ITA-248-DSE",
    "ITA-248-PUBCORP",
    "ITA-55-1-PEX",
-   "ITA-248-DIVIDEND"
+   "ITA-248-DIVIDEND",
+   "ITA-248-PROP"
   ]
  }
 ]

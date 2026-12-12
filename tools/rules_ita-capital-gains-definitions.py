@@ -385,7 +385,7 @@ DATA = [
             "para. (d) EN: an option to acquire specified property of the taxpayer; FR: an option to acquire a property described in para. (a), (b) or (c), or an option on such an option",
         ],
         quote="of a taxpayer is capital property of the taxpayer that is (a) a share, (b) a capital interest in a trust, (c) an interest in a partnership, or (d) an option to acquire specified property of the taxpayer;",
-        def_links=["ITA-54-CP", "ITA-248-CAPINT"],
+        def_links=["ITA-54-CP", "ITA-248-CAPINT", "ITA-248-PROP"],
     ),
     # =====================================================================
     # s. 54.2
@@ -438,7 +438,7 @@ DATA = [
         ],
         quote="in relation to a distribution by a distributing corporation, means (a) an exchange of shares for shares of the capital stock of the distributing corporation to which subsection 51(1) or 86(1) applies or would, if the shares were capital property to the holder thereof, apply,",
         formula=add(mul(var("peA"), var("peRatioBC")), var("peD")),
-        def_links=["ITA-55-1-DIST", "ITA-55-1-SCLASS", "ITA-54-CP"],
+        def_links=["ITA-55-1-DIST", "ITA-55-1-SCLASS", "ITA-54-CP", "ITA-248-PROP"],
     ),
     rule(
         "ITA-55-1-PRED", "55(1)", "55", "definition", ACT,
@@ -529,7 +529,7 @@ DATA = [
                  "para. (c) deeming; the target is a subject matter."),
         ],
         quote="If this subsection applies to a taxable dividend received by a dividend recipient, notwithstanding any other provision of this Act, the amount of the dividend",
-        def_links=["ITA-248-TAXDIV", "ITA-248-DIVIDEND", "ITA-54-POD", "ITA-54-CP", "ITA-248-DISP", "ITA-55-2.2"],
+        def_links=["ITA-248-TAXDIV", "ITA-248-DIVIDEND", "ITA-54-POD", "ITA-54-CP", "ITA-248-DISP", "ITA-55-2.2", "ITA-248-PROP"],
     ),
     rule(
         "ITA-55-2.1", "55(2.1)", "55", "applicationGate", ACT,
@@ -709,7 +709,7 @@ DATA = [
                  "proceeds of disposition are to be determined without reference to"),
         ],
         quote="proceeds of disposition are to be determined without reference to (i) subparagraph (j)(i) of the definition",
-        def_links=["ITA-54-POD"],
+        def_links=["ITA-54-POD", "ITA-248-DISP"],
     ),
     rule(
         "ITA-55-3.01-E", "55(3.01)(e)", "55", "definition", ACT,
@@ -786,7 +786,7 @@ DATA = [
                  "(b) “property of that type” shall be read as “property”."),
         ],
         quote="For the purposes of the definition distribution in subsection (1), where the transfer referred to in that definition is by a specified corporation to an acquiror described in the definition specified corporation in subsection (1),",
-        def_links=["ITA-55-1-DIST", "ITA-55-1-SCORP"],
+        def_links=["ITA-55-1-DIST", "ITA-55-1-SCORP", "ITA-248-PROP"],
     ),
     rule(
         "ITA-55-3.1-A", "55(3.1)(a)", "55", "applicationGate", ACT,
@@ -830,7 +830,7 @@ DATA = [
     ),
     rule(
         "ITA-55-3.1-C", "55(3.1)(c)", "55", "applicationGate", ACT,
-        "Notwithstanding s. 55(3), a dividend to which s. 55(2) would apply but for para. 55(3)(b) is not excluded from s. 55(2) where (c) the dividend was received by a transferee corporation from a distributing corporation that, immediately after the reorganization in which a distribution was made and the dividend received, was not related to the transferee corporation, and the total fair market value, at acquisition, of properties that (i) were acquired as part of the series by a person (other than the transferee corporation) not related to the transferee corporation, or who ceased to be related as part of the series, or by a partnership, otherwise than (A) by a disposition in the ordinary course of business or before the distribution solely for money or non-convertible indebtedness, (B) on a permitted acquisition, or (C) on an amalgamation of corporations related to each other immediately before it, and (ii) are properties (other than money, non-convertible indebtedness, shares of the transferee corporation, and property more than 10% of whose fair market value is attributable to such shares) that (A) the transferee corporation received on the distribution, (B) more than 10% of whose fair market value was, after the distribution and before the end of the series, attributable to clause (A) or (C) property (other than money and non-convertible indebtedness), or (C) to which the fair market value of clause (A) property was at any time in the series wholly or partly attributable, is greater than 10% of the fair market value, at the time of the distribution, of all the property (other than money and non-convertible indebtedness) the transferee corporation received on the distribution. Section 55(3.5) (ITA-55-3.5) treats an amalgamation of related corporations as a continuation for this paragraph. “Ordinary course of business” is a case-law term (named gap).",
+        "Notwithstanding s. 55(3), a dividend to which s. 55(2) would apply but for para. 55(3)(b) is not excluded from s. 55(2) where (c) the dividend was received by a transferee corporation from a distributing corporation that, immediately after the reorganization in which a distribution was made and the dividend received, was not related to the transferee corporation, and the total fair market value, at acquisition, of properties that (i) were acquired as part of the series by a person (other than the transferee corporation) not related to the transferee corporation, or who ceased to be related as part of the series, or by a partnership, otherwise than (A) by a disposition in the ordinary course of business or before the distribution solely for money or non-convertible indebtedness, (B) on a permitted acquisition, or (C) on an amalgamation of corporations related to each other immediately before it, and (ii) are properties (other than money, non-convertible indebtedness, shares of the transferee corporation, and property more than 10% of whose fair market value is attributable to such shares) that (A) the transferee corporation received on the distribution, (B) more than 10% of whose fair market value was, at any time after the distribution and before the end of the series, attributable to clause (A) or (C) property (other than money and non-convertible indebtedness), or (C) to which the fair market value of clause (A) property was at any time in the series wholly or partly attributable, is greater than 10% of the fair market value, at the time of the distribution, of all the property (other than money and non-convertible indebtedness) the transferee corporation received on the distribution. Section 55(3.5) (ITA-55-3.5) treats an amalgamation of related corporations as a continuation for this paragraph. “Ordinary course of business” is a case-law term (named gap).",
         conditions=[
             "the dividend is one to which s. 55(2) would apply but for para. 55(3)(b)",
             "subpara. (i): a property counts only if acquired otherwise than (A) as a result of a disposition in the ordinary course of business, or before the distribution for consideration consisting solely of money or non-convertible indebtedness, (B) on a permitted acquisition in relation to a distribution, or (C) as a result of an amalgamation of 2 or more corporations related to each other immediately before it",
@@ -848,7 +848,7 @@ DATA = [
     ),
     rule(
         "ITA-55-3.1-D", "55(3.1)(d)", "55", "applicationGate", ACT,
-        "Notwithstanding s. 55(3), a dividend to which s. 55(2) would apply but for para. 55(3)(b) is not excluded from s. 55(2) where (d) the dividend was received by a distributing corporation that, immediately after the reorganization in which a distribution was made and the dividend received, was not related to the transferee corporation that paid the dividend, and the total fair market value, at acquisition, of properties that (i) were acquired as part of the series by a person (other than the distributing corporation) not related to the distributing corporation, or who ceased to be related as part of the series, or by a partnership, otherwise than (A) by a disposition in the ordinary course of business or before the distribution solely for money or non-convertible indebtedness, (B) on a permitted acquisition, or (C) on an amalgamation of corporations related to each other immediately before it, and (ii) are properties (other than money, non-convertible indebtedness, shares of the distributing corporation, and property more than 10% of whose fair market value is attributable to such shares) that (A) the distributing corporation owned immediately before the distribution and did not dispose of on it, (B) more than 10% of whose fair market value was, after the distribution and before the end of the series, attributable to clause (A) or (C) property (other than money and non-convertible indebtedness), or (C) to which the fair market value of clause (A) property was at any time in the series wholly or partly attributable, is greater than 10% of the fair market value, at the time of the distribution, of all the property (other than money and non-convertible indebtedness) the distributing corporation owned immediately before that time and did not dispose of on the distribution. Section 55(3.5) (ITA-55-3.5) applies to this paragraph as to para. (c).",
+        "Notwithstanding s. 55(3), a dividend to which s. 55(2) would apply but for para. 55(3)(b) is not excluded from s. 55(2) where (d) the dividend was received by a distributing corporation that, immediately after the reorganization in which a distribution was made and the dividend received, was not related to the transferee corporation that paid the dividend, and the total fair market value, at acquisition, of properties that (i) were acquired as part of the series by a person (other than the distributing corporation) not related to the distributing corporation, or who ceased to be related as part of the series, or by a partnership, otherwise than (A) by a disposition in the ordinary course of business or before the distribution solely for money or non-convertible indebtedness, (B) on a permitted acquisition, or (C) on an amalgamation of corporations related to each other immediately before it, and (ii) are properties (other than money, non-convertible indebtedness, shares of the distributing corporation, and property more than 10% of whose fair market value is attributable to such shares) that (A) the distributing corporation owned immediately before the distribution and did not dispose of on it, (B) more than 10% of whose fair market value was, at any time after the distribution and before the end of the series, attributable to clause (A) or (C) property (other than money and non-convertible indebtedness), or (C) to which the fair market value of clause (A) property was at any time in the series wholly or partly attributable, is greater than 10% of the fair market value, at the time of the distribution, of all the property (other than money and non-convertible indebtedness) the distributing corporation owned immediately before that time and did not dispose of on the distribution. Section 55(3.5) (ITA-55-3.5) applies to this paragraph as to para. (c).",
         conditions=[
             "the dividend is one to which s. 55(2) would apply but for para. 55(3)(b)",
             "subpara. (i): a property counts only if acquired otherwise than (A) as a result of a disposition in the ordinary course of business, or before the distribution for consideration consisting solely of money or non-convertible indebtedness, (B) on a permitted acquisition in relation to a distribution, or (C) as a result of an amalgamation of 2 or more corporations related to each other immediately before it",
@@ -1223,7 +1223,7 @@ DATA = [
                  "a read-without of the definition permitted exchange (ITA-55-1-PEX) for para. (b)(ii); see the bilingual note in the statement."),
         ],
         quote="is deemed, for the purposes of subsection 116(6) and the definition taxable Canadian property in subsection 248(1), to be listed on a designated stock exchange if",
-        def_links=["ITA-248-TCP", "ITA-248-DSE", "ITA-248-PUBCORP", "ITA-55-1-PEX", "ITA-248-DIVIDEND"],
+        def_links=["ITA-248-TCP", "ITA-248-DSE", "ITA-248-PUBCORP", "ITA-55-1-PEX", "ITA-248-DIVIDEND", "ITA-248-PROP"],
     ),
 ]
 

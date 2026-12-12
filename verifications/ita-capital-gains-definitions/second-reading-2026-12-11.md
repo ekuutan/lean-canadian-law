@@ -242,3 +242,20 @@ After the fixes: lake build 74 jobs; slice, properties and boundary exit 0; chec
 ## Fix cycle 11: qualifier sweep (qualifier-sweep-2026-12-12.md)
 
 In place of an eleventh reader, a deterministic sweep compared 48 limiting phrases between each rule's provision text and its summary: 36 flags over 20 rules, each read against the XML. 6 sustained on 3 rules and applied (ITA-248-SPECSH, ITA-248-TCP, ITA-55-1-PRED); 30 not sustained (paraphrased, repeated in lists, inside unencoded paragraphs, or a packet-selection mismatch). Full adjudication in qualifier-sweep-2026-12-12.md. After the fixes: lake build 74 jobs; slice, properties and boundary exit 0; checker, golden and counts pass; comparators 1 flag and accounting 14 flags, unchanged; design rules 0 errors.
+
+## Fix cycle 12: process-audit findings (packet selection, links)
+
+A separate process audit (another session, 2026-12-12) reported that tools/accounting.py's packet selection (label_of and find_labelled, lines 120 to 135) compares labels case-insensitively and takes the first labelled descendant in document order, so a paragraph "(b)" rule can get clause "(B)" of an earlier subparagraph. Checked against the pinned XML: for ITA-55-3-B, ITA-55-3.1-B, ITA-55-3.1-C, ITA-55-3.1-D and ITA-55-5-C the selected element does not contain the rule's quote. (ITA-55-2.3-A also fails a quote-in-packet test, but correctly: its quote spans the s. 55(2.3) chapeau and para. (a).) The accounting check and the qualifier sweep had therefore read the wrong text for those five rules.
+
+The tool is not changed in this PR. A locally patched copy (case-sensitive labels, structural children nearest first) was run on this block instead (accounting-corrected-packets-2026-12-12.json): 18 D1 flags against 14 with the shipped tool. The four new ones are the plain word amount in ITA-55-3.1-C, -3.1-D and -5-C, and dividend inside the term capital dividend account in ITA-55-5-C: the same classes the registry note already dismisses. The qualifier sweep on corrected packets raised two new flags, both on ITA-55-3.1-C and -D, and dropped two packet-mismatch flags. Read against the XML:
+
+- Sustained and applied: s. 55(3.1)(c)(ii)(B) and (d)(ii)(B) test whether more than 10% of fair market value was attributable "at any time after the distribution and before the end of the series"; the summaries had dropped "at any time". Restored on both.
+- Not sustained: "at the time of acquisition", written "at acquisition".
+
+The audit's other points, each checked:
+
+- Statements that say "only if" or "solely" where the text does not (ITA-55-3.1-C, -3.1-D, -3.01-F, -3.2-G): not sustained. "Solely" is in the enacted text of each ("consists solely of money", "solely for money", "solely because of"); the 3.1-C and -D conditions' "a property counts only if acquired otherwise than" restates "the fair market value ... of a property that was acquired ... otherwise than".
+- Unlinked property and disposition, which D1 does not test because the definitions sit in the parent block: sustained for consistency with the 19 rules that already link ITA-248-PROP and the 18 that link ITA-248-DISP. ITA-248-PROP added to ITA-54-SP, ITA-55-2, ITA-55-3.02, ITA-55-1-PEX and ITA-55-6; ITA-248-DISP to ITA-55-3.01-D. ITA-55-3-B was not changed: neither its quote nor its statement uses the word.
+- docs/error-patterns.md standing rule: two new entries (28, a summary drops a limiting qualifier; 29, an assumption about an amount encoded as an override edge). The block's other sustained findings fit existing entries (17 and 19 links, 18 edges, 23 statement paraphrase, 24 bilingual) or are placements under rule-shape.md's conventions.
+
+After the fixes: lake build 74 jobs; slice, properties and boundary exit 0; checker, golden and counts pass; comparators 1 flag; accounting 14 flags (shipped tool) and 18 (corrected packets), none sustained; design rules 0 errors.
