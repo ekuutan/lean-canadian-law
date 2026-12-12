@@ -131,7 +131,7 @@
   "section": "248",
   "kind": "definition",
   "actor": "the Act",
-  "statement": "In the Income Tax Act, a “specified shareholder” of a corporation in a taxation year is a taxpayer who owns, directly or indirectly, at any time in the year, not less than 10% of the issued shares of any class of the capital stock of the corporation or of any other corporation that is related to the corporation. Paras. (a) to (e) of the definition are deeming rules, carried here in summary with one edge each: (a) a taxpayer is deemed to own each share owned at that time by a person with whom the taxpayer does not deal at arm's length; (b) each beneficiary of a trust is deemed to own the proportion of the trust's shares that the fair market value of the beneficiary's beneficial interest is of all beneficial interests; (c) each member of a partnership is deemed to own the proportion of the partnership's shares of any class that the fair market value of the member's interest is of all members' interests; (d) an individual who performs services for a corporation that would be carrying on a personal services business if the individual or a related person were a specified shareholder is deemed a specified shareholder where the individual, or a person or partnership not dealing at arm's length with the individual, is or may become entitled, directly or indirectly, to the share of the corporation's assets or shares that para. (d) states; and (e), notwithstanding para. (b), where a beneficiary's share of the trust's income or capital depends on the exercise or non-exercise of a discretionary power by any person, the beneficiary is deemed to own each share owned by the trust. For s. 55, the definition is read as modified by s. 55(3.2)(a) (ITA-55-3.2-A), s. 55(3.3) (ITA-55-3.3) and s. 55(3.4) (ITA-55-3.4), and the relationship tests within it by s. 55(5)(e) (ITA-55-5-E-I to ITA-55-5-E-IV).",
+  "statement": "In the Income Tax Act, a “specified shareholder” of a corporation in a taxation year is a taxpayer who owns, directly or indirectly, at any time in the year, not less than 10% of the issued shares of any class of the capital stock of the corporation or of any other corporation that is related to the corporation. Paras. (a) to (e) of the definition are deeming rules, carried here in summary with one edge each: (a) a taxpayer is deemed to own each share owned at that time by a person with whom the taxpayer does not deal at arm's length; (b) each beneficiary of a trust is deemed to own the proportion of the trust's shares that the fair market value of the beneficiary's beneficial interest is of all beneficial interests; (c) each member of a partnership is deemed to own the proportion of the partnership's shares of any class that the fair market value of the member's interest is of all members' interests; (d) an individual who performs services for a corporation that would be carrying on a personal services business if the individual or a related person were a specified shareholder is deemed a specified shareholder where the individual, or a person or partnership not dealing at arm's length with the individual, is, or by virtue of any arrangement may become, entitled, directly or indirectly, to not less than 10% of the assets or the shares of any class of the capital stock of the corporation or of any corporation related to it; and (e), notwithstanding para. (b), where a beneficiary's share of the trust's income or capital depends on the exercise or non-exercise of a discretionary power by any person, the beneficiary is deemed to own each share owned by the trust. For s. 55, the definition is read as modified by s. 55(3.2)(a) (ITA-55-3.2-A), s. 55(3.3) (ITA-55-3.3) and s. 55(3.4) (ITA-55-3.4), and the relationship tests within it by s. 55(5)(e) (ITA-55-5-E-I to ITA-55-5-E-IV).",
   "conditions": [
    "ownership of not less than 10% of the issued shares of any class, directly or indirectly, at any time in the year",
    "the shares may be of the corporation or of any other corporation related to the corporation"
@@ -161,7 +161,7 @@
    {
     "kind": "deeming",
     "target": "the service-providing individual, as a specified shareholder",
-    "words": "were at that time a specified shareholder of the corporation shall be deemed to be a specified shareholder of the corporation at that time",
+    "words": "shall be deemed to be a specified shareholder of the corporation at that time",
     "note": "para. (d) deeming; the target is a subject matter.",
     "targetEncoded": false
    },
@@ -189,7 +189,9 @@
     10
    ]
   ],
-  "defLinks": []
+  "defLinks": [
+   "ITA-248-PROP"
+  ]
  },
  {
   "id": "ITA-248-SWOC",
@@ -225,7 +227,7 @@
   "section": "248",
   "kind": "definition",
   "actor": "the Act",
-  "statement": "In the Income Tax Act, “taxable Canadian property” of a taxpayer at any time in a taxation year is a property of the taxpayer described in paras. (a) to (f) of the definition, and, for the purposes of s. 2, s. 107(2.001), ss. 128.1 and 150, and paras. 85(1)(i) and 97(2)(c) as applied to a disposition by a non-resident person, also the property in paras. (g) to (k) (Canadian resource property, timber resource property, an income interest in a trust resident in Canada, a right under an agreement referred to in para. 96(1.1)(a), a life insurance policy in Canada). Paras. (a) to (f), in summary: (a) real or immovable property situated in Canada; (b) property used or held in, included in Class 14.1 in respect of, or described in an inventory of, a business carried on in Canada (other than insurance-business property and, for a non-resident, certain ships and aircraft); (c) an insurer's designated insurance property; (d) a share of a corporation (other than a mutual fund corporation) not listed on a designated stock exchange, an interest in a partnership, or an interest in a trust (other than a unit of a mutual fund trust or an income interest in a trust resident in Canada), if at any time in the 60-month period ending at that time more than 50% of its fair market value was derived directly or indirectly (otherwise than through entities whose shares or interests were not themselves taxable Canadian property at that time) from real or immovable property in Canada, Canadian resource properties, timber resource properties, or options, interests or rights in them; (e) a listed share, a share of a mutual fund corporation or a unit of a mutual fund trust, if at any time in that 60-month period 25% or more of the issued shares of any class or units were owned by the taxpayer, non-arm's length persons, or partnerships in which either holds an interest, and more than 50% of its fair market value was derived from para. (d)(i) to (iv) property; (f) an option in respect of, an interest in, or a civil-law right in, property in paras. (a) to (e). Only the chapeau and this summary are encoded; the paragraphs are not encoded rule by rule. Section 55(6) (ITA-55-6) deems a reorganization share listed for the purposes of this definition.",
+  "statement": "In the Income Tax Act, “taxable Canadian property” of a taxpayer at any time in a taxation year is a property of the taxpayer described in paras. (a) to (f) of the definition, and, for the purposes of s. 2, s. 107(2.001), ss. 128.1 and 150, and paras. 85(1)(i) and 97(2)(c) as applied to a disposition by a non-resident person, also the property in paras. (g) to (k) (Canadian resource property, timber resource property, an income interest in a trust resident in Canada, a right under an agreement referred to in para. 96(1.1)(a), a life insurance policy in Canada). Paras. (a) to (f), in summary: (a) real or immovable property situated in Canada; (b) property used or held in, included in Class 14.1 in respect of, or described in an inventory of, a business carried on in Canada (other than insurance-business property and, for a non-resident, certain ships and aircraft); (c) an insurer's designated insurance property; (d) a share of a corporation (other than a mutual fund corporation) not listed on a designated stock exchange, an interest in a partnership, or an interest in a trust (other than a unit of a mutual fund trust or an income interest in a trust resident in Canada), if at any particular time during the 60-month period ending at that time more than 50% of its fair market value was derived directly or indirectly (otherwise than through entities whose shares or interests were not themselves taxable Canadian property at the particular time) from real or immovable property in Canada, Canadian resource properties, timber resource properties, or options, interests or rights in them, whether or not the property exists; (e) a listed share, a share of a mutual fund corporation or a unit of a mutual fund trust, if at any particular time during that 60-month period 25% or more of the issued shares of any class or units were owned by the taxpayer, non-arm's length persons, or partnerships in which either holds an interest, and more than 50% of its fair market value was derived from para. (d)(i) to (iv) property; (f) an option in respect of, an interest in, or a civil-law right in, property in paras. (a) to (e), whether or not the property exists. Only the chapeau and this summary are encoded; the paragraphs are not encoded rule by rule. Section 55(6) (ITA-55-6) deems a reorganization share listed for the purposes of this definition.",
   "conditions": [],
   "overrides": [],
   "quote": "taxable Canadian property of a taxpayer at any time in a taxation year means a property of the taxpayer that is",
@@ -370,7 +372,7 @@
   "section": "248",
   "kind": "definition",
   "actor": "the Act",
-  "statement": "In the Income Tax Act, a “registered charity” at any time is (a) a charitable organization, private foundation or public foundation, within the meanings of s. 149.1(1), that is resident in Canada and was created or established in Canada, or (b) a branch, section, parish, congregation or other division of such an organization or foundation that is resident in Canada, was created or established in Canada and receives donations on its own behalf; in either case, one that has applied to the Minister in prescribed form for registration and that is at that time registered as a charitable organization, private foundation or public foundation. s. 149.1(1) is not encoded in this block (named gap).",
+  "statement": "In the Income Tax Act, a “registered charity” at any time is (a) a charitable organization, private foundation or public foundation, within the meanings of s. 149.1(1), that is resident in Canada and was created or established in Canada, or (b) a branch, section, parish, congregation or other division of such an organization or foundation that is resident in Canada, was created or established in Canada and receives donations on its own behalf; in either case, one that has applied to the Minister in prescribed form for registration and that is at that time registered as a charitable organization, private foundation or public foundation. s. 149.1(1) is not encoded in this block (named gap). Bilingual note on para. (b): the English makes the division one of an organization or foundation described in para. (a), so the parent must itself be resident in Canada and created or established in Canada; the French b) names the parent only « au sens du paragraphe 149.1(1) », with the residence and creation tests attached to the division. Recorded, not resolved.",
   "conditions": [
    "para. (b): the division receives donations on its own behalf",
    "the organization, foundation or division has applied to the Minister in prescribed form for registration and is at that time registered"
@@ -1009,7 +1011,8 @@
    "ITA-248-TAXDIV",
    "ITA-248-CG",
    "ITA-55-2.2",
-   "ITA-248-DIVIDEND"
+   "ITA-248-DIVIDEND",
+   "ITA-248-DISP"
   ]
  },
  {
@@ -1181,9 +1184,7 @@
   "quote": "an unrelated person means a person (other than the dividend recipient) to whom the dividend recipient is not related or a partnership any member of which (other than the dividend recipient) is not related to the dividend recipient;",
   "formula": null,
   "amounts": [],
-  "defLinks": [
-   "ITA-248-DIVIDEND"
-  ]
+  "defLinks": []
  },
  {
   "id": "ITA-55-3.01-B",

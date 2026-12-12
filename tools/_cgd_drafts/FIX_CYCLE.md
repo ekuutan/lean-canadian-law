@@ -47,3 +47,21 @@ Every finding was checked against the English and French XML before it was appli
 13 not sustained: 11 are the ordinary word amount in formula phrases (the amount determined by the formula, the amount, if any, by which), where s. 55(2.2) does not reach and a link would be surplus (pattern 19); ITA-248-TAXDIV (dividend occurs only inside the term taxable dividend) and ITA-54-FSD (flow-through share occurs only inside the term flow-through share class of property, which is linked).
 
 Changed rules: 32. Re-judged by a separate fresh-context run: verdict_02.json.
+
+## Re-judgement of fix cycle 1 (verdict_02.json)
+
+A separate fresh-context run (Claude Opus 5.5) judged the 32 changed rules field by field, English and French: 29 of the 30 findings applied correctly, finding 20 applied differently and judged right (the s. 55(2.2) read-as stays exception, like ss. 55(3.02), (3.2)(a), (3.3) and (3.4); s. 55(2.5) is deeming because it changes a value, not text); 7 of the 8 accounting-driven links right (ITA-55-3.01-A's dividend link is surplus: the word occurs only in the label dividend recipient); 27 of 32 rules right on every field. 7 new minor findings on 5 rules, all checked against the XML and sustained.
+
+## Fix cycle 2
+
+| # | Rule | Field | Outcome |
+|---|---|---|---|
+| 1 | ITA-248-SPECSH | statement | para. (d) summary carries "not less than 10% of the assets or the shares of any class ... of the corporation or any corporation related thereto" |
+| 2 | ITA-248-SPECSH | overrides | para. (d) deeming words reduced to "shall be deemed to be a specified shareholder of the corporation at that time" |
+| 3 | ITA-248-SPECSH | defLinks | ITA-248-PROP added (para. (c), "property of the partnership") |
+| 4 | ITA-248-TCP | statement | look-through tied to "the particular time"; "whether or not the property exists" kept in (d)(iv) and (f) |
+| 5 | ITA-248-REGCHAR | french | French para. (b) divergence recorded (« au sens du paragraphe 149.1(1) » against "described in paragraph (a)") |
+| 6 | ITA-55-2.3-B | defLinks | ITA-248-DISP added ("on a disposition at fair market value") |
+| 7 | ITA-55-3.01-A | defLinks | ITA-248-DIVIDEND removed (surplus) |
+
+The five changed rules are re-judged by a third separate run.
