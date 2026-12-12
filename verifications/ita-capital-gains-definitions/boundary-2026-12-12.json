@@ -1,0 +1,49 @@
+{
+ "rules": {
+  "ITA-54-ET": {
+   "cases": 2,
+   "comparators": []
+  },
+  "ITA-55-1-DIST": {
+   "cases": 2,
+   "comparators": []
+  },
+  "ITA-55-1-PEX": {
+   "cases": 2,
+   "comparators": []
+  },
+  "ITA-55-2.2": {
+   "cases": 2,
+   "comparators": []
+  },
+  "ITA-55-2.3-A": {
+   "cases": 2,
+   "comparators": []
+  },
+  "ITA-55-2.3-B": {
+   "cases": 2,
+   "comparators": []
+  },
+  "ITA-55-2.5": {
+   "cases": 2,
+   "comparators": []
+  },
+  "ITA-55-5-B": {
+   "cases": 2,
+   "comparators": []
+  },
+  "ITA-55-5-D": {
+   "cases": 2,
+   "comparators": []
+  },
+  "ITA-55-5-F-I": {
+   "cases": 2,
+   "comparators": []
+  },
+  "ITA-55-5-F-II": {
+   "cases": 2,
+   "comparators": []
+  }
+ },
+ "theorems": 22
+}
