@@ -251,6 +251,7 @@ DATA = [
         "ITA-248-TCP", "248(1)", "248", "definition", ACT,
         "In the Income Tax Act, “taxable Canadian property” of a taxpayer at any time in a taxation year is a property of the taxpayer described in paras. (a) to (f) of the definition, and, for the purposes of s. 2, s. 107(2.001), ss. 128.1 and 150, and paras. 85(1)(i) and 97(2)(c) as applied to a disposition by a non-resident person, also the property in paras. (g) to (k) (Canadian resource property, timber resource property, an income interest in a trust resident in Canada, a right under an agreement referred to in para. 96(1.1)(a), a life insurance policy in Canada). Paras. (a) to (f), in summary: (a) real or immovable property situated in Canada; (b) property used or held in, included in Class 14.1 in respect of, or described in an inventory of, a business carried on in Canada (other than insurance-business property and, for a non-resident, certain ships and aircraft); (c) an insurer's designated insurance property; (d) a share of a corporation (other than a mutual fund corporation) not listed on a designated stock exchange, an interest in a partnership, or an interest in a trust (other than a unit of a mutual fund trust or an income interest in a trust resident in Canada), if at any particular time during the 60-month period ending at that time more than 50% of its fair market value was derived directly or indirectly (otherwise than through entities whose shares or interests were not themselves taxable Canadian property at the particular time) from real or immovable property in Canada, Canadian resource properties, timber resource properties, or options, interests or rights in them, whether or not the property exists; (e) a listed share, a share of a mutual fund corporation or a unit of a mutual fund trust, if at any particular time during that 60-month period 25% or more of the issued shares of any class or units were owned by the taxpayer, non-arm's length persons, or partnerships in which either holds an interest, and more than 50% of its fair market value was derived directly or indirectly from para. (d)(i) to (iv) property; (f) an option in respect of, an interest in, or a civil-law right in, property in paras. (a) to (e), whether or not the property exists. Only the chapeau and this summary are encoded; the paragraphs are not encoded rule by rule. Bilingual note on paras. (d) and (e): the English tests at any particular time during the 60-month period, and in (d) tests the intermediaries' own status at the particular time; the French reads « au cours de la période de 60 mois se terminant au moment donné » with no counterpart of at any particular time, and tests the intermediaries « à ce moment », whose most natural antecedent is the « moment donné » that ends the period. Recorded, not resolved. Section 55(6) (ITA-55-6) deems a reorganization share listed for the purposes of this definition.",
         quote="taxable Canadian property of a taxpayer at any time in a taxation year means a property of the taxpayer that is",
+        amounts=[("lookback_months", 60, 1), ("fmv_derived_fraction", 1, 2), ("listed_ownership_fraction", 1, 4)],
         def_links=["ITA-248-DSE", "ITA-248-NONRES", "ITA-248-PROP", "ITA-248-DISP"],
     ),
     rule(
@@ -277,7 +278,7 @@ DATA = [
     ),
     rule(
         "ITA-248-COSTAMT", "248(1)", "248", "definition", ACT,
-        "In the Income Tax Act, “cost amount” to a taxpayer of any property at any time is, except as expressly otherwise provided, the amount fixed by the paragraph of the definition that fits the property (depreciable property, capital property, inventory, a debt, and so on). Only the chapeau is encoded; the paragraphs are not encoded rule by rule.",
+        "In the Income Tax Act, “cost amount” to a taxpayer of any property at any time is, except as expressly otherwise provided, the amount fixed by the paragraph of the definition that fits the property (depreciable property, capital property, inventory, a debt, and so on). Only the chapeau is encoded; the paragraphs are not encoded rule by rule. Para. (a) itself reads s. 13(7) without para. 13(7)(e) and with paras. 13(7)(b) and (d)(i) read as it sets out; those read-as and read-without provisions sit inside a paragraph that is not encoded and are not carried as edges. Bilingual note: the French chapeau reads « sauf disposition contraire de la présente loi », without a counterpart of expressly. Recorded, not resolved.",
         conditions=["except as expressly otherwise provided in the Act"],
         overrides=[
             edge("exception", "any provision of this Act that expressly provides otherwise",
@@ -285,6 +286,7 @@ DATA = [
                  "the definition yields to express contrary provision; target outside the block."),
         ],
         quote="cost amount to a taxpayer of any property at any time means, except as expressly otherwise provided in this Act,",
+        def_links=["ITA-248-PROP", "ITA-54-CP"],
     ),
     rule(
         "ITA-248-ACTBUS", "248(1)", "248", "definition", ACT,
@@ -303,7 +305,7 @@ DATA = [
     ),
     rule(
         "ITA-248-REGCHAR", "248(1)", "248", "definition", ACT,
-        "In the Income Tax Act, a “registered charity” at any time is (a) a charitable organization, private foundation or public foundation, within the meanings of s. 149.1(1), that is resident in Canada and was created or established in Canada, or (b) a branch, section, parish, congregation or other division of such an organization or foundation that is resident in Canada, was created or established in Canada and receives donations on its own behalf; in either case, one that has applied to the Minister in prescribed form for registration and that is at that time registered as a charitable organization, private foundation or public foundation. s. 149.1(1) is not encoded in this block (named gap). Bilingual note on para. (b): the English makes the division one of an organization or foundation described in para. (a), so the parent must itself be resident in Canada and created or established in Canada; the French b) names the parent only « au sens du paragraphe 149.1(1) », with the residence and creation tests attached to the division. Recorded, not resolved.",
+        "In the Income Tax Act, a “registered charity” at any time is (a) a charitable organization, private foundation or public foundation, within the meanings of s. 149.1(1), that is resident in Canada and was created or established in Canada, or (b) a branch, section, parish, congregation or other division of such an organization or foundation that is resident in Canada, was created or established in Canada and receives donations on its own behalf; in either case, one that has applied to the Minister in prescribed form for registration and that is at that time registered as a charitable organization, private foundation or public foundation. s. 149.1(1) is not encoded in this block (named gap). Bilingual note on para. (b): the English makes the division one of an organization or foundation described in para. (a), so the parent must itself be resident in Canada and created or established in Canada; the French b) names the parent only « au sens du paragraphe 149.1(1) », with the residence and creation tests attached to the division. Recorded, not resolved. The French places the application and registration clause in the chapeau, governing both paragraphs, which matches the in-either-case reading carried here.",
         conditions=[
             "para. (b): the division receives donations on its own behalf",
             "the organization, foundation or division has applied to the Minister in prescribed form for registration and is at that time registered",
@@ -427,7 +429,7 @@ DATA = [
     ),
     rule(
         "ITA-55-1-PRED", "55(1)", "55", "definition", ACT,
-        "In s. 55, a “permitted redemption”, in relation to a distribution by a distributing corporation, is (a) a redemption or purchase for cancellation by the distributing corporation, as part of the reorganization in which the distribution was made, of all its shares owned immediately before the distribution by a transferee corporation in relation to it; (b) a redemption or purchase for cancellation by a transferee corporation in relation to the distributing corporation, or by a corporation that was immediately after the redemption or purchase a subsidiary wholly-owned corporation of the transferee corporation, as part of that reorganization, of all the shares of the transferee corporation or the subsidiary that the distributing corporation acquired in consideration for the transfer of property received by the transferee corporation on the distribution; and (c) a redemption or purchase for cancellation by the distributing corporation, in contemplation of the distribution, of all its shares each of which is (i) a share of a specified class whose cost to its original owner at issuance equalled the fair market value of the consideration for which it was issued, or (ii) a share issued in contemplation of the distribution by the distributing corporation in exchange for a share described in subpara. (c)(i). “Reorganization” is not defined in the Act (named gap).",
+        "In s. 55, a “permitted redemption”, in relation to a distribution by a distributing corporation, is (a) a redemption or purchase for cancellation by the distributing corporation, as part of the reorganization in which the distribution was made, of all its shares owned immediately before the distribution by a transferee corporation in relation to it; (b) a redemption or purchase for cancellation by a transferee corporation in relation to the distributing corporation, or by a corporation that was immediately after the redemption or purchase a subsidiary wholly-owned corporation of the transferee corporation, as part of that reorganization, of all the shares of the transferee corporation or the subsidiary that the distributing corporation acquired in consideration for the transfer of property received by the transferee corporation on the distribution; and (c) a redemption or purchase for cancellation by the distributing corporation, in contemplation of the distribution, of all its shares each of which is (i) a share of a specified class whose cost to its original owner at issuance equalled the fair market value of the consideration for which it was issued, or (ii) a share issued in contemplation of the distribution by the distributing corporation in exchange for a share described in subpara. (c)(i). “Reorganization” is not defined in the Act (named gap). Bilingual note: the English paras. (a) and (b) require the redemption of all the shares described; the French reads « des actions » without « l’ensemble » in (a) and (b), where (c) has « de l’ensemble des actions ». Recorded, not resolved.",
         conditions=[
             "paras. (a) and (b): as part of the reorganization in which the distribution was made",
             "para. (c): in contemplation of the distribution",
@@ -448,7 +450,7 @@ DATA = [
     ),
     rule(
         "ITA-55-1-SIDT", "55(1)", "55", "definition", ACT,
-        "In s. 55, the “safe-income determination time” for a transaction or event or a series of transactions or events is the earlier of (a) the time immediately after the earliest disposition or increase in interest described in any of subparas. 55(3)(a)(i) to (v) that resulted from the transaction, event or series, and (b) the time immediately before the earliest time that a dividend is paid as part of the transaction, event or series.",
+        "In s. 55, the “safe-income determination time” for a transaction or event or a series of transactions or events is the earlier of (a) the time immediately after the earliest disposition or increase in interest described in any of subparas. 55(3)(a)(i) to (v) that resulted from the transaction, event or series, and (b) the time immediately before the earliest time that a dividend is paid as part of the transaction, event or series. Bilingual note: the English reads immediately after and immediately before; the French reads « le moment après » and « le moment avant » without a counterpart of immediately. Recorded, not resolved.",
         quote="for a transaction or event or a series of transactions or events means the time that is the earlier of",
         def_links=["ITA-248-DISP", "ITA-248-DIVIDEND"],
     ),
@@ -492,7 +494,7 @@ DATA = [
     # =====================================================================
     rule(
         "ITA-55-2", "55(2)", "55", "definition", ACT,
-        "If s. 55(2) applies to a taxable dividend received by a dividend recipient (the s. 55(2.1) gate, ITA-55-2.1), notwithstanding any other provision of the Act, the amount of the dividend (other than any portion subject to Part IV tax that is not refunded as a consequence of the payment of a dividend by a corporation as part of the series referred to in s. 55(2.1)) is deemed (a) not to be a dividend received by the dividend recipient; (b) if the dividend is received on a redemption, acquisition or cancellation of a share by its issuing corporation to which s. 84(2) or (3) applies, to be proceeds of disposition of that share, except to the extent the dividend is otherwise included in computing those proceeds; and (c) if para. (b) does not apply, to be a gain of the dividend recipient, for the year in which the dividend was received, from the disposition of a capital property. Part IV tax (s. 186) and ss. 84(2) and (3) are not encoded in this block (named gaps).",
+        "If s. 55(2) applies to a taxable dividend received by a dividend recipient (the s. 55(2.1) gate, ITA-55-2.1), notwithstanding any other provision of the Act, the amount of the dividend (other than any portion subject to Part IV tax that is not refunded as a consequence of the payment of a dividend by a corporation as part of the series referred to in s. 55(2.1)) is deemed (a) not to be a dividend received by the dividend recipient; (b) if the dividend is received on a redemption, acquisition or cancellation of a share by its issuing corporation to which s. 84(2) or (3) applies, to be proceeds of disposition of that share, except to the extent the dividend is otherwise included in computing those proceeds; and (c) if para. (b) does not apply, to be a gain of the dividend recipient, for the year in which the dividend was received, from the disposition of a capital property. Part IV tax (s. 186) and ss. 84(2) and (3) are not encoded in this block (named gaps). Bilingual note on para. (b): the English deems the amount to be proceeds of disposition of the share; the French deems it « inclus dans le produit de disposition ». The effect is the same (the amount is in the proceeds, except to the extent already included). Recorded, not resolved.",
         conditions=[
             "s. 55(2) applies to the dividend (s. 55(2.1))",
             "the portion subject to Part IV tax and not refunded as a consequence of a dividend paid as part of the series is carved out",
@@ -562,7 +564,7 @@ DATA = [
         ],
         quote="If this subsection applies in respect of a stock dividend (a) the amount of the stock dividend is deemed for the purpose of subsection (2) to be a separate taxable dividend to the extent of the portion of the amount that does not exceed the amount of the income earned or realized by any corporation",
         formula=lesser(var("stockDividendAmount"), var("safeIncome")),
-        def_links=["ITA-248-STOCKDIV", "ITA-248-TAXDIV", "ITA-55-2.2", "ITA-55-1-SIDT", "ITA-248-CG"],
+        def_links=["ITA-248-STOCKDIV", "ITA-248-TAXDIV", "ITA-55-2.2", "ITA-55-1-SIDT", "ITA-248-CG", "ITA-248-DISP", "ITA-248-DIVIDEND"],
     ),
     rule(
         "ITA-55-2.3-B", "55(2.3)(b)", "55", "definition", ACT,
@@ -619,7 +621,7 @@ DATA = [
     # s. 55(3) to (3.5): the exclusions and their interpretation
     # =====================================================================
     rule(
-        "ITA-55-3-A", "55(3)(a)", "55", "exemption", ACT,
+        "ITA-55-3-A", "55(3)(a)", "55", "exemption", "a corporation that receives a dividend (the dividend recipient)",
         "Section 55(2) does not apply to a dividend received by a corporation (the “dividend recipient”) (a) on a redemption, acquisition or cancellation of a share by its issuing corporation to which s. 84(2) or (3) applies, if, as part of the transaction, event or series in which the dividend is received, there was not at any particular time (i) a disposition of property (other than money disposed of on paying a dividend or reducing paid-up capital, and property disposed of for proceeds not less than its fair market value) to a person or partnership that was an unrelated person immediately before that time; (ii) a significant increase (other than as a consequence of a disposition of shares for proceeds not less than their fair market value) in the total direct interest in any corporation of one or more unrelated persons or partnerships; (iii) a disposition to an unrelated person of (A) shares of the corporation that paid the dividend (the “dividend payer”) or (B) property (other than shares of the dividend recipient) more than 10% of whose fair market value was, at any time during the series, derived from any combination of shares and debt of the dividend payer; (iv) after the dividend was received, a disposition to an unrelated person of (A) shares of the dividend recipient or (B) property more than 10% of whose fair market value was, at any time during the series, derived from any combination of shares and debt of the dividend recipient; or (v) a significant increase in the total of all direct interests in the dividend payer of one or more unrelated persons. “Unrelated person” and the other interpretation rules for this paragraph are in s. 55(3.01) (ITA-55-3.01-A to -H).",
         conditions=[
             "the dividend is received on a redemption, acquisition or cancellation of a share by its issuing corporation to which s. 84(2) or (3) applies",
@@ -637,7 +639,7 @@ DATA = [
         def_links=["ITA-55-3.01-A", "ITA-248-DIVIDEND", "ITA-248-DISP", "ITA-248-PROP", "ITA-54-POD", "ITA-248-PUC"],
     ),
     rule(
-        "ITA-55-3-B", "55(3)(b)", "55", "exemption", ACT,
+        "ITA-55-3-B", "55(3)(b)", "55", "exemption", "a corporation that receives a dividend (the dividend recipient)",
         "Section 55(2) does not apply to a dividend received by a corporation (b) if the dividend was received (i) in the course of a reorganization in which (A) a distributing corporation made a distribution to one or more transferee corporations, and (B) the distributing corporation was wound up, or all its shares owned by each transferee corporation immediately before the distribution were redeemed or cancelled otherwise than on an exchange to which s. 51(1), 85(1) or 86(1) applies, and (ii) on a permitted redemption in relation to the distribution or on the winding-up of the distributing corporation. Section 55(3.1) (ITA-55-3.1-A to -D) takes some of these dividends back into s. 55(2).",
         conditions=[
             "the dividend is received in the course of a reorganization in which a distributing corporation made a distribution to one or more transferee corporations",
@@ -669,6 +671,9 @@ DATA = [
     rule(
         "ITA-55-3.01-C", "55(3.01)(c)", "55", "definition", ACT,
         "For the purposes of para. 55(3)(a), where there has been a winding-up of a corporation to which s. 88(1) applies, the parent is deemed to be the same corporation as, and a continuation of, the subsidiary. Section 88(1) is not encoded in this block (named gap).",
+        conditions=[
+            "there has been a winding-up of a corporation to which s. 88(1) applies",
+        ],
         overrides=[
             edge("deeming", "the parent on a s. 88(1) winding-up, as the same corporation as the subsidiary, for para. 55(3)(a)",
                  "(c) where there has been a winding-up of a corporation to which subsection 88(1) applies, the parent is deemed to be the same corporation as, and a continuation of, the subsidiary;",
@@ -741,6 +746,9 @@ DATA = [
     rule(
         "ITA-55-3.01-H", "55(3.01)(h)", "55", "definition", ACT,
         "For the purposes of para. 55(3)(a), a winding-up of a subsidiary wholly-owned corporation to which s. 88(1) applies, or an amalgamation to which s. 87(11) applies of a corporation with one or more subsidiary wholly-owned corporations, is deemed not to result in a significant increase in the total direct interest, or in the total of all direct interests, in the subsidiary or subsidiaries. Sections 87(11) and 88(1) are not encoded in this block (named gaps).",
+        conditions=[
+            "a winding-up of a subsidiary wholly-owned corporation to which s. 88(1) applies, or an amalgamation to which s. 87(11) applies of a corporation with one or more subsidiary wholly-owned corporations",
+        ],
         overrides=[
             edge("deeming", "the winding-up or amalgamation, as not a significant increase in direct interest",
                  "is deemed not to result in a significant increase in the total direct interest, or in the total of all direct interests, in the subsidiary or subsidiaries, as the case may be.",
@@ -751,7 +759,7 @@ DATA = [
     ),
     rule(
         "ITA-55-3.02", "55(3.02)", "55", "definition", ACT,
-        "For the purposes of the definition “distribution” in s. 55(1), where the transfer is by a specified corporation to an acquiror described in the definition “specified corporation”, the references in “distribution” to (a) “each type of property” are read as “property”, and (b) “property of that type” is read as “property”. The pro rata test then applies to all the property of the specified corporation taken together, not type by type.",
+        "For the purposes of the definition “distribution” in s. 55(1), where the transfer is by a specified corporation to an acquiror described in the definition “specified corporation”, the references in “distribution” to (a) “each type of property” are read as “property”, and (b) “property of that type” is read as “property”.",
         conditions=["the transfer is by a specified corporation to an acquiror described in the definition specified corporation"],
         overrides=[
             edge("exception", "55(1)",
@@ -832,7 +840,7 @@ DATA = [
     ),
     rule(
         "ITA-55-3.2-A", "55(3.2)(a)", "55", "definition", ACT,
-        "For the purpose of para. 55(3.1)(b), (a) in determining whether the vendor in subpara. 55(3.1)(b)(i) is at any time a specified shareholder of a transferee or distributing corporation, the references in the definition “specified shareholder” in s. 248(1) to “taxpayer” are read as “person or partnership”.",
+        "For the purpose of para. 55(3.1)(b), (a) in determining whether the vendor in subpara. 55(3.1)(b)(i) is at any time a specified shareholder of a transferee or distributing corporation, the references in the definition “specified shareholder” in s. 248(1) to “taxpayer” are read as “person or partnership”. Bilingual note: the French adds « avec les adaptations nécessaires » to the read-as; the English has no such words. Recorded, not resolved.",
         conditions=["only for para. 55(3.1)(b), and only for the vendor in subpara. (i)"],
         overrides=[
             edge("exception", "248(1)",
@@ -899,6 +907,9 @@ DATA = [
     rule(
         "ITA-55-3.2-F", "55(3.2)(f)", "55", "definition", ACT,
         "For the purpose of para. 55(3.1)(b), (f) where a share is redeemed, acquired or cancelled by the corporation on the exercise of a statutory right of dissent by its holder, the corporation is deemed not to have acquired the share. Statutory right of dissent arises under corporate law, outside the Act (named gap).",
+        conditions=[
+            "the share is redeemed, acquired or cancelled by the corporation pursuant to the exercise of a statutory right of dissent by its holder",
+        ],
         overrides=[
             edge("deeming", "the corporation, as not having acquired the dissenter's share",
                  "the corporation shall be deemed not to have acquired the share;",
@@ -909,6 +920,9 @@ DATA = [
     rule(
         "ITA-55-3.2-G", "55(3.2)(g)", "55", "definition", ACT,
         "For the purpose of para. 55(3.1)(b), (g) control of a corporation is deemed not to have been acquired by a person or group of persons where it is acquired solely because of (i) the incorporation of the corporation, or (ii) the acquisition by an individual of one or more shares for the sole purpose of qualifying as a director.",
+        conditions=[
+            "control is acquired solely because of the incorporation of the corporation, or the acquisition by an individual of shares for the sole purpose of qualifying as a director",
+        ],
         overrides=[
             edge("deeming", "the incorporation or director-qualifying acquisition, as not an acquisition of control",
                  "control of a corporation shall be deemed not to have been acquired by a person or group of persons where it is so acquired solely because of",
@@ -988,6 +1002,9 @@ DATA = [
     rule(
         "ITA-55-5-A", "55(5)(a)", "55", "definition", ACT,
         "For the purposes of s. 55, (a) where a dividend referred to in s. 55(2) was received by a corporation as part of a transaction, event or series, the portion of a capital gain attributable to any income expected to be earned or realized by a corporation after the safe-income determination time is deemed to be a portion of a capital gain attributable to anything other than income.",
+        conditions=[
+            "a dividend referred to in s. 55(2) was received by a corporation as part of a transaction, event or series",
+        ],
         overrides=[
             edge("deeming", "the portion of a capital gain attributable to expected post-determination income, as attributable to anything other than income",
                  "is deemed to be a portion of a capital gain attributable to anything other than income;",
@@ -1009,6 +1026,11 @@ DATA = [
             edge("deeming", "the income earned or realized by a resident non-private corporation for the period",
                  "the income earned or realized by a corporation for a period throughout which it was resident in Canada and not a private corporation shall be deemed to be the total of",
                  "deeming of a computed quantity; the target is a subject matter."),
+            edge("exception", "37.1",
+                 "determined on the assumption that no amounts were deductible by the corporation by reason of section 37.1 of this Act or paragraph 20(1)(gg) of the",
+                 "a read-without in subpara. (i): income is computed as if nothing were deductible under s. 37.1 or para. 20(1)(gg) of the 1952 Act. This edge names s. 37.1, the next para. 20(1)(gg) of the 1952 Act. Targets outside the block."),
+            edge("exception", "paragraph 20(1)(gg) of the Income Tax Act, chapter 148 of the Revised Statutes of Canada, 1952",
+                 "determined on the assumption that no amounts were deductible by the corporation by reason of section 37.1 of this Act or paragraph 20(1)(gg) of the"),
         ],
         quote="the income earned or realized by a corporation for a period throughout which it was resident in Canada and not a private corporation shall be deemed to be the total of",
         formula=add(var("incomeNoResearchDeduction"),
@@ -1030,6 +1052,14 @@ DATA = [
             edge("deeming", "the income earned or realized by a private corporation for the period",
                  "the income earned or realized by a corporation for a period throughout which it was a private corporation is deemed to be its income for the period otherwise determined on the assumption that",
                  "deeming of a computed quantity; the target is a subject matter."),
+            edge("exception", "37.1",
+                 "no amounts were deductible by the corporation under section 37.1 of this Act, as that section applies for taxation years that ended before 1995, or paragraph 20(1)(gg) of the",
+                 "subpara. (i) assumption, a read-without of s. 37.1 (for taxation years ending before 1995) and para. 20(1)(gg) of the 1952 Act. This edge names s. 37.1, the next para. 20(1)(gg). Targets outside the block."),
+            edge("exception", "paragraph 20(1)(gg) of the Income Tax Act, chapter 148 of the Revised Statutes of Canada, 1952",
+                 "no amounts were deductible by the corporation under section 37.1 of this Act, as that section applies for taxation years that ended before 1995, or paragraph 20(1)(gg) of the"),
+            edge("exception", "113",
+                 "any amount deductible under section 113 and included in the corporation’s capital dividend account (as defined in subsection 89(1)) under paragraph (h) of that definition was not included in the corporation’s income",
+                 "subpara. (ii) assumption: an amount deductible under s. 113 and added to the capital dividend account under para. (h) of that s. 89(1) definition is treated as not included in income. Target outside the block."),
         ],
         quote="the income earned or realized by a corporation for a period throughout which it was a private corporation is deemed to be its income for the period otherwise determined on the assumption that",
         def_links=["ITA-248-PRIVCORP"],
@@ -1070,6 +1100,9 @@ DATA = [
     rule(
         "ITA-55-5-E-II", "55(5)(e)(ii)", "55", "definition", ACT,
         "For the purposes of s. 55, in the same determinations, (e)(ii) where at any time a person is related to each beneficiary (other than a registered charity) under a trust who is or may (otherwise than because of the death of another beneficiary) be entitled to share in the income or capital of the trust, the person and the trust are deemed to be related at that time and, for this purpose, a person is deemed to be related to himself, herself or itself.",
+        conditions=[
+            "the person is related to each beneficiary (other than a registered charity) who is or may (otherwise than because of the death of another beneficiary) be entitled to share in the trust's income or capital",
+        ],
         overrides=[
             edge("deeming", "the person and the trust, as related",
                  "the person and the trust shall be deemed to be related at that time to each other",
@@ -1128,7 +1161,7 @@ DATA = [
         ],
         quote="a portion of the dividend is deemed to be a separate taxable dividend equal to the lesser of (A) the taxable part, and",
         formula=lesser(var("taxablePart"), var("safeIncome")),
-        def_links=["ITA-248-TAXDIV", "ITA-248-DIVIDEND", "ITA-55-1-SIDT", "ITA-248-CG"],
+        def_links=["ITA-248-TAXDIV", "ITA-248-DIVIDEND", "ITA-55-1-SIDT", "ITA-248-CG", "ITA-248-DISP"],
     ),
     rule(
         "ITA-55-5-F-II", "55(5)(f)(ii)", "55", "definition", ACT,
