@@ -65,3 +65,18 @@ A separate fresh-context run (Claude Opus 5.5) judged the 32 changed rules field
 | 7 | ITA-55-3.01-A | defLinks | ITA-248-DIVIDEND removed (surplus) |
 
 The five changed rules are re-judged by a third separate run.
+
+## Re-judgement of fix cycle 2
+
+A third separate fresh-context run (Claude Opus 5.5) judged the 5 rules fix cycle 2 changed, field by field, English and French: all 7 fixes applied; 3 of 5 rules right on every field (ITA-248-SPECSH, ITA-248-REGCHAR, ITA-55-3.01-A). Four minor findings on 2 rules, checked against the XML and sustained:
+
+## Fix cycle 3
+
+| # | Rule | Field | Outcome |
+|---|---|---|---|
+| 1 | ITA-248-TCP | french | French paras. (d) and (e) divergence recorded (« au cours de la période de 60 mois », look-through « à ce moment », against "at any particular time" and "at the particular time") |
+| 2 | ITA-248-TCP | defLinks | ITA-248-DISP added ("dispositions of such property", "a disposition by a non-resident person") |
+| 3 | ITA-248-TCP | statement | para. (e)(ii) summary keeps "directly or indirectly" |
+| 4 | ITA-55-2.3-B | defLinks | ITA-248-STOCKDIV added (the s. 55(2.3) chapeau, "in respect of a stock dividend") |
+
+Accounting after fix cycle 3: 14 D1 flags, none sustained: 11 are the ordinary word amount in formula phrases; ITA-248-TAXDIV, ITA-54-FSD, and ITA-55-3.01-A (dividend occurs only in the label dividend recipient, whose link the second re-judgement found surplus).

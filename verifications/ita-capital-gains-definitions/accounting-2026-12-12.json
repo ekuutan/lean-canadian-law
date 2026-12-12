@@ -181,6 +181,13 @@
    "target": "ITA-248-AMOUNT"
   },
   {
+   "rule": "ITA-55-3.01-A",
+   "field": "defLinks",
+   "check": "D1",
+   "evidence": "defined term 'dividend' is used in the provision text but its definition (ITA-248-DIVIDEND, ITA-248-STOCKDIV) is not linked",
+   "target": "ITA-248-DIVIDEND"
+  },
+  {
    "rule": "ITA-55-5-B",
    "field": "defLinks",
    "check": "D1",
@@ -209,5 +216,5 @@
    "target": "ITA-248-AMOUNT"
   }
  ],
- "unaccounted": 13
+ "unaccounted": 14
 }
