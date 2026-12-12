@@ -863,7 +863,7 @@ DATA = [
                  "a read-as of the s. 248(1) definition (ITA-248-SPECSH); the target is one definition among many under the provision 248(1), so the edge names the provision 248(1), which resolves to the s. 248(1) definition rules of this slice."),
         ],
         quote="in determining whether the vendor referred to in subparagraph 55(3.1)(b)(i) is at any time a specified shareholder of a transferee corporation or of a distributing corporation,",
-        def_links=["ITA-248-SPECSH"],
+        def_links=["ITA-248-SPECSH", "ITA-55-1-DIST"],
     ),
     rule(
         "ITA-55-3.2-B", "55(3.2)(b)", "55", "definition", ACT,

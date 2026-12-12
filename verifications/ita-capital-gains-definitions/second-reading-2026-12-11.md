@@ -169,3 +169,11 @@ Not sustained (2):
 
 - ITA-248-COSTAMT edges for the s. 13(7) read-as and read-without inside para. (a): that paragraph is not encoded, and the statement names the gap (fix cycle 4).
 - ITA-55-3.1-A to -D notwithstanding edge targeting s. 55(3)(b) while the words say "Notwithstanding subsection 55(3)": a deliberate choice recorded in the edge note and in the golden comparison (G4): the override operates on para. (b), the only exclusion s. 55(3.1) reverses.
+
+## Judge-prompt run (anthropic-claude-fable-5-1-2026-12-11.json and .md)
+
+A seventh run followed docs/judge-prompt.md itself, adapted only to target this branch and to write its files outside the repository: the judge (Claude Fable 5.1, same family) pinned the source, assembled its own packets per rule from the repository and the XML (with the golden cases and docs/error-patterns.md), re-ran the mechanical layer, recomputed F1 to F5, P1 to P3 and the interaction theorems by hand, and judged every rule with the twelve-step procedure, blind to earlier verdicts until its own were written. Result at e2a8d95: 632 field verdicts, 631 ok, 0 wrong, 1 missing, 0 contestable; 78 of 79 rules right on every field; every fix of cycles 1 to 6 re-judged and found right; it sided with the drafter on every earlier item not sustained.
+
+- Fix cycle 7: its one finding, ITA-55-3.2-A missing the link to ITA-55-1-DIST for "transferee corporation" and "distributing corporation" (as ITA-55-3.2-C and -H have), sustained and applied.
+- Three escalations to Layer 6, each a bilingual divergence the rules record as not resolved: s. 54 specified property (d); s. 55(3.4) with (3.3); s. 55(6)(b)(ii). Layer 6 needs a further model family, which was not available; under docs/lawyer-agent.md each stands as a recorded contestable point: the rule carries both readings, and no field turns on choosing one.
+- 39 gap calls, all outside the closure.

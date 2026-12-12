@@ -893,7 +893,7 @@ def rule_ITA_55_3_2_A : Rule :=
     quote := "in determining whether the vendor referred to in subparagraph 55(3.1)(b)(i) is at any time a specified shareholder of a transferee corporation or of a distributing corporation,",
     formula := none,
     amounts := [],
-    defLinks := ["ITA-248-SPECSH"] }
+    defLinks := ["ITA-248-SPECSH", "ITA-55-1-DIST"] }
 
 def rule_ITA_55_3_2_B : Rule :=
   { id := "ITA-55-3.2-B",

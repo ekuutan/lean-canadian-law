@@ -1,0 +1,4242 @@
+{
+ "header": {
+  "role": "lawyer agent, independent verification run (cross-check); same model family as the drafter, so filed as second-reading, not cross-family-judge",
+  "modelFamily": "Anthropic Claude",
+  "model": "Claude Fable 5.1 (claude-fable-5-1)",
+  "drafterFamily": "Anthropic Claude (Claude Opus 5.5), as recorded in the block's registry entry",
+  "sameFamilyAsDrafter": true,
+  "date": "2026-12-11",
+  "block": "ita-capital-gains-definitions",
+  "branch": "rules/ita-capital-gains-definitions (commit e2a8d95), not yet on main",
+  "sourceVersion": "Income Tax Act (I-3.3), Justice Canada XML snapshot 855cdfc (Laws Site Update 2026-11-16), lims:pit-date 2026-06-18, lims:current-date 2026-10-29, English (eng/acts/I-3.3.xml) and French (fra/lois/I-3.3.xml); pinned and matched to the block's record before judging",
+  "packetPath": "assembled per rule by the judge from results/ita-capital-gains-definitions-rules.json, tools/rules_ita-capital-gains-definitions.py (data, notes, GOLDEN and INTERACTIONS), the ss. 54, 54.2, 55 and 248(1) texts extracted from both XML files (scratchpad judge/text-en.txt, text-fr.txt), docs/error-patterns.md, docs/rule-shape.md, docs/design-plan.md and the registry entry; no case law, guidance or memory authority used",
+  "mechanicalLayer": {
+   "lake env lean CaLaw/Rules/CapitalGainsDefinitions.lean": "exit 0, no output",
+   "python tools/rules_ita-capital-gains-definitions.py": "79 rules (71 definitions), 90 override edges (29 resolved inside the block, 61 marked unencoded), 13 combination theorems; 10 definition links into ita-capital-gains-core; all quote, override-words and section checks pass",
+   "python tools/check_golden.py --committed-only": "GOLDEN CHECK PASSED (committed-only)",
+   "python tools/check_counts.py": "COUNTS CHECK PASSED",
+   "lake env lean tests/boundary/BoundaryCapitalGainsDefinitions.lean": "exit 0",
+   "lake env lean CaLaw/Rules/CapitalGainsDefinitionsProperties.lean": "exit 0",
+   "accounting": "not re-run (the block has no accounting vars file in tools/; the recorded artifact verifications/ita-capital-gains-definitions/accounting-2026-12-11.json exists and was not opened before the verdicts were written)",
+   "goldenByHand": "F1 to F5 and P1 to P3 and the three interaction theorems recomputed from the statutory text by the judge; all agree"
+  },
+  "fieldsJudged": [
+   "kind",
+   "actor",
+   "statement",
+   "conditions",
+   "amounts",
+   "formula",
+   "overrides",
+   "defLinks"
+  ],
+  "scope": "79 of 79 rules, eight fields each (632 field verdicts), bilingual pass on every rule, gap calls and escalations recorded",
+  "totals": {
+   "ok": 631,
+   "wrong": 0,
+   "missing": 1,
+   "contestable": 0
+  },
+  "byField": {
+   "kind": {
+    "ok": 79,
+    "wrong": 0,
+    "missing": 0,
+    "contestable": 0
+   },
+   "actor": {
+    "ok": 79,
+    "wrong": 0,
+    "missing": 0,
+    "contestable": 0
+   },
+   "statement": {
+    "ok": 79,
+    "wrong": 0,
+    "missing": 0,
+    "contestable": 0
+   },
+   "conditions": {
+    "ok": 79,
+    "wrong": 0,
+    "missing": 0,
+    "contestable": 0
+   },
+   "amounts": {
+    "ok": 79,
+    "wrong": 0,
+    "missing": 0,
+    "contestable": 0
+   },
+   "formula": {
+    "ok": 79,
+    "wrong": 0,
+    "missing": 0,
+    "contestable": 0
+   },
+   "overrides": {
+    "ok": 79,
+    "wrong": 0,
+    "missing": 0,
+    "contestable": 0
+   },
+   "defLinks": {
+    "ok": 78,
+    "wrong": 0,
+    "missing": 1,
+    "contestable": 0
+   }
+  },
+  "rulesRightOnEveryField": 78,
+  "findings": [
+   {
+    "rule": "ITA-55-3.2-A",
+    "field": "defLinks",
+    "verdict": "missing",
+    "reason": "The rule's quote reads “a specified shareholder of a transferee corporation or of a distributing corporation”; both terms are introduced for the section by the definition “distribution” (“referred to in this section as the “distributing corporation”” / “each of which is referred to in this section as a “transferee corporation””), and the sibling rules ITA-55-3.2-C and ITA-55-3.2-H link ITA-55-1-DIST for the same terms. The link to ITA-55-1-DIST is absent here. Minor (error pattern 17)."
+   }
+  ],
+  "escalationCount": 3,
+  "gapCallCount": 39,
+  "notChecked": [
+   "case law",
+   "guidance divergence",
+   "provisions outside the closure",
+   "versions after the pinned date"
+  ],
+  "disagreementsWithEarlierRuns": [
+   "ITA-55-3.2-A defLinks: runs 5 and 6 ok, this run missing (no link to ITA-55-1-DIST for transferee corporation / distributing corporation; sibling rules 3.2-C and 3.2-H link it). New finding.",
+   "Earlier contestable/missing calls the drafter did not sustain, where this run marks the field ok: run 5 as-if edges on ITA-55-1-PEX (a) and ITA-55-1-QP (d); run 5 exception edges for in-text carve-outs on ITA-55-3.01-E, ITA-55-5-E-I, ITA-55-3.2-C; run 6 cost amount para. (a) read-as/read-without edges; run 6 notwithstanding target 55(3)(b) on ITA-55-3.1-A to -D; run 4 ITA-248-STOCKDIV link to DIVIDEND, ITA-248-TIEC exception edge, ITA-248-AMOUNT typed formula, ITA-55-5-E-IV conditions.",
+   "Disposition only: this run escalates three recorded bilingual divergences (ITA-54-SP (d), ITA-55-3.4 with (3.3), ITA-55-6 (b)(ii)) to Layer 6; earlier runs asked for them to be recorded in the rules and no run adjudicated them. Field verdicts agree (ok).",
+   "Every fix applied in cycles 1 to 6 was re-judged on the fixed text and found right."
+  ]
+ },
+ "verdicts": [
+  {
+   "rule": "ITA-248-DIVIDEND",
+   "provision": "248(1)",
+   "anchor": "dividend includes a stock dividend (other than a stock dividend that is paid to a corporation or to a mutual fund trust by a non-resident corporation)",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree: « sauf s’ils sont versés à une société ou à une fiducie de fonds commun de placement par une société non-résidente » carries the same carve-out.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-248-TAXDIV",
+   "provision": "248(1)",
+   "anchor": "taxable dividend has the meaning assigned by subsection 89(1)",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree (« S’entend au sens du paragraphe 89(1) »).",
+   "gapCalls": [
+    {
+     "what": "the s. 89(1) definition of taxable dividend",
+     "where": "ITA s. 89(1), outside the block",
+     "limits": "statement (cross-reference only)"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-248-STOCKDIV",
+   "provision": "248(1)",
+   "anchor": "determined without reference to the definition dividend in this subsection",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "One read-without edge, kind exception, on the words “determined without reference to the definition dividend in this subsection”; the target shares the provision 248(1), so naming it in words and leaving it unencoded is right (an encoded edge would resolve to this rule's own provision)."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree (« déterminés compte non tenu de la définition de dividende au présent paragraphe »).",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-248-AMOUNT",
+   "provision": "248(1)",
+   "anchor": "notwithstanding paragraph (b), in any case where subsection 112(2.1), 112(2.2) or 112(2.4), or section 187.2 or 187.3 or subsection 258(3) or 258(5) applies to a stock dividend",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No typed formula; the three stock-dividend branches are prose in the statement, which the shape allows for a definition. The s. 55(2.2) read-as that this block types is linked from ITA-55-2.2."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree: « malgré l’alinéa b) » and the three branches a) to c) match; FR b) « pour l’application de la partie VI.1, le plus élevé ... et, à toute autre fin, le montant visé au sous-alinéa (i) » is the English (b).",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-248-PRIVCORP",
+   "provision": "248(1)",
+   "anchor": "private corporation has the meaning assigned by subsection 89(1)",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [
+    {
+     "what": "the s. 89(1) definition of private corporation",
+     "where": "ITA s. 89(1)",
+     "limits": "statement"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-248-PUBCORP",
+   "provision": "248(1)",
+   "anchor": "public corporation has the meaning assigned by subsection 89(1)",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [
+    {
+     "what": "the s. 89(1) definition of public corporation",
+     "where": "ITA s. 89(1)",
+     "limits": "statement"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-248-PUC",
+   "provision": "248(1)",
+   "anchor": "paid-up capital has the meaning assigned by subsection 89(1)",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [
+    {
+     "what": "the s. 89(1) definition of paid-up capital",
+     "where": "ITA s. 89(1)",
+     "limits": "statement"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-248-SPECSH",
+   "provision": "248(1)",
+   "anchor": "not less than 10% of the issued shares of any class of the capital stock of the corporation or of any other corporation that is related to the corporation",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Chapeau and paras. (a) to (e) carried in summary; para. (d) keeps both limbs (“would be carrying on a personal services business if the individual or any person related to the individual were ... a specified shareholder” and the 10% of assets or shares entitlement test). The s. 55(3.2)(a), (3.3), (3.4) and (5)(e) modifications are cross-referenced."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "Every percentage or count in the text is carried with the right value; the comparator words are in the statement or conditions."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Five deemings (paras. (a) to (e)) and the para. (e) notwithstanding over para. (b): six edges, one per trigger, all words in place; the notwithstanding target is a paragraph of the same definition and is rightly left unencoded."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree: « au moins 10 % des actions émises d’une catégorie donnée du capital-actions de la société ou de toute autre société qui est liée à celle-ci »; paras. a) to e) and « malgré l’alinéa b) » match.",
+   "gapCalls": [
+    {
+     "what": "related persons and arm's length (s. 251), personal services business (s. 125(7))",
+     "where": "ITA ss. 251, 125(7)",
+     "limits": "statement, conditions"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-248-SWOC",
+   "provision": "248(1)",
+   "anchor": "all the issued share capital of which (except directors’ qualifying shares) belongs to the corporation to which it is subsidiary",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-248-DSE",
+   "provision": "248(1)",
+   "anchor": "for which a designation by the Minister of Finance under section 262 is in effect",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [
+    {
+     "what": "the s. 262 designations",
+     "where": "ministerial designations outside the statute book",
+     "limits": "statement"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-248-TCP",
+   "provision": "248(1)",
+   "anchor": "taxable Canadian property of a taxpayer at any time in a taxation year means a property of the taxpayer that is",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Chapeau and a declared summary of paras. (a) to (k); the purpose limit on (g) to (k) (“for the purposes of section 2, subsection 107(2.001) and sections 128.1 and 150, and for the purpose of applying paragraphs 85(1)(i) and 97(2)(c) to a disposition by a non-resident person”) is carried in words."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Empty list; the paragraphs are alternatives, not conditions, and the (g) to (k) purpose limit is carried in the statement. Acceptable under the declared partial coverage; a reader lifting this rule later should move that limit into conditions."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "60 months, more than 50% (1/2) and 25% or more (1/4) are carried; the comparator words sit in the statement."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions diverge as the rule records: EN (d) and (e) test “at any particular time during the 60-month period” and (d) tests intermediaries “at the particular time”; FR reads « au cours de la période de 60 mois se terminant au moment donné » and « à ce moment ». Recorded in the statement; the shared meaning is not needed by any field the block types.",
+   "gapCalls": [
+    {
+     "what": "mutual fund corporation, mutual fund trust, Canadian resource property, timber resource property, designated insurance property",
+     "where": "s. 248(1) cross-references and s. 138(12), outside the block",
+     "limits": "statement"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-248-FA",
+   "provision": "248(1)",
+   "anchor": "foreign affiliate has the meaning assigned by subsection 95(1)",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [
+    {
+     "what": "the s. 95(1) definition of foreign affiliate",
+     "where": "ITA s. 95(1)",
+     "limits": "statement"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-248-FTS",
+   "provision": "248(1)",
+   "anchor": "flow-through share has the meaning assigned by subsection 66(15)",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [
+    {
+     "what": "the s. 66(15) definition of flow-through share",
+     "where": "ITA s. 66(15)",
+     "limits": "statement"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-248-CAPINT",
+   "provision": "248(1)",
+   "anchor": "capital interest of a taxpayer in a trust has the meaning assigned by subsection 108(1)",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [
+    {
+     "what": "the s. 108(1) definition of capital interest",
+     "where": "ITA s. 108(1)",
+     "limits": "statement"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-248-PERSTRUST",
+   "provision": "248(1)",
+   "anchor": "other than a trust that is, or was at any time after 1999, a unit trust",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree (« à l’exclusion d’une fiducie qui est, ou a été après 1999, une fiducie d’investissement à participation unitaire »).",
+   "gapCalls": [
+    {
+     "what": "graduated rate estate, unit trust",
+     "where": "s. 248(1) and s. 108(2), outside the block",
+     "limits": "statement"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-248-COSTAMT",
+   "provision": "248(1)",
+   "anchor": "except as expressly otherwise provided in this Act",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions diverge as the rule records: FR « sauf disposition contraire de la présente loi » has no counterpart of “expressly”. Recorded; the shared meaning (an express contrary provision displaces the definition) is the narrower EN reading and is what the edge carries.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-248-ACTBUS",
+   "provision": "248(1)",
+   "anchor": "other than a specified investment business or a personal services business",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [
+    {
+     "what": "specified investment business, personal services business",
+     "where": "ITA s. 125(7)",
+     "limits": "statement"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-248-NONRES",
+   "provision": "248(1)",
+   "anchor": "non-resident means not resident in Canada",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-248-TIEC",
+   "provision": "248(1)",
+   "anchor": "except that in no case may a taxpayer’s taxable income earned in Canada be less than nil",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree (« qui ne peut en aucun cas être négatif »).",
+   "gapCalls": [
+    {
+     "what": "Division D of Part I",
+     "where": "ITA ss. 115 to 116",
+     "limits": "statement"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-248-REGCHAR",
+   "provision": "248(1)",
+   "anchor": "a branch, section, parish, congregation or other division of an organization or foundation described in paragraph (a), that is resident in Canada and was either created or established in Canada and that receives donations on its own behalf",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions diverge as the rule records: FR b) names the parent only « au sens du paragraphe 149.1(1) » and attaches residence and creation to the division; the FR chapeau carries the application and registration clause for both paragraphs, as the rule's in-either-case reading does. Recorded, consistent with the text.",
+   "gapCalls": [
+    {
+     "what": "charitable organization, private foundation, public foundation",
+     "where": "ITA s. 149.1(1)",
+     "limits": "statement, conditions"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-54-ET",
+   "provision": "54",
+   "anchor": "means the amount determined by the formula",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Nine conditions carry A(a)'s fresh-start-date and March 22, 2011 limits and the s. 66.3(3) read-without, A(b)'s as-if and (i) to (iii), B(a)'s para. 38.1(a) exclusion and timing. Operative phrases accounted for: “other than a flow-through share that the taxpayer was obligated, before March 22, 2011, to acquire”, “more than 50% of the fair market value of the assets of the partnership”, “other than a capital gain referred to in paragraph 38.1(a)”."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "Every percentage or count in the text is carried with the right value; the comparator words are in the statement or conditions."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "excess(etCostShares + etAcbPartnerships, etB): the text writes “A − B” with no local floor words, so the floor is s. 257's, linked (ITA-257); B is a total of lesser-ofs over earlier times, carried as one variable and said so. Boundary: B above A gives nil (golden P3), B equal to A gives nil."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Three exception edges for the read-without of s. 66.3(3) and the as-if of subpara. 53(1)(e)(vii.1) and clauses 53(2)(c)(ii)(C) and (D); “deemed by subsection 66(18)” in (b)(ii) is a condition on another provision's deeming, not a deeming here."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Links the class, fresh-start date, flow-through share, adjusted cost base, capital gain, disposition, property and s. 257; every defined term in the formula's descriptions resolves."
+    }
+   },
+   "bilingual": "versions diverge as the rule records: A(b)(iii) FR « valeur marchande » against EN “fair market value”; FR A(b)(i)(B) « après le 15 août 2011 » is EN “on or after August 16, 2011” (same day). Shared meaning: fair market value. No other divergence.",
+   "gapCalls": [
+    {
+     "what": "s. 66.3(3), s. 53(1)(e)(vii.1), s. 53(2)(c)(ii)(C) and (D), s. 66(18), para. 38.1(a)",
+     "where": "ITA, outside the block",
+     "limits": "conditions, formula inputs"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-54-FTSCP",
+   "provision": "54",
+   "anchor": "if at any time more than 50% of the fair market value of the partnership’s assets is attributable to property included in a flow-through share class of property",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "Every percentage or count in the text is carried with the right value; the comparator words are in the statement or conditions."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree (« plus de 50 % de la juste valeur marchande des biens est attribuable, à un moment donné »).",
+   "gapCalls": [
+    {
+     "what": "identical property",
+     "where": "no general definition in the Act (s. 248(12) covers a narrow case only)",
+     "limits": "statement"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-54-FSD",
+   "provision": "54",
+   "anchor": "the day that is the later of",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree (« le dernier en date des jours suivants »; FR (ii) omits “if any” with no change of meaning).",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-54-SP",
+   "provision": "54",
+   "anchor": "an option to acquire specified property of the taxpayer",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions diverge and the shared meaning is contestable: EN (d) “an option to acquire specified property of the taxpayer” (recursive, and the optioned property must itself be capital property of the taxpayer); FR d) « une option portant sur l’acquisition d’un bien visé aux alinéas a), b) ou c) ou une option sur une telle option » (two levels, no capital-property requirement on the optioned property). Escalated.",
+   "gapCalls": [],
+   "escalations": [
+    {
+     "question": "Para. (d) of “specified property” (s. 54): which options are specified property?",
+     "readingA": "EN: “an option to acquire specified property of the taxpayer”: the optioned property must be specified property, hence capital property of the taxpayer, and the recursion reaches options of any depth.",
+     "readingB": "FR: « une option portant sur l’acquisition d’un bien visé aux alinéas a), b) ou c) ou une option sur une telle option »: the optioned property need only be a share, capital interest or partnership interest (not necessarily capital property of the taxpayer), and the chain stops at an option on such an option.",
+     "turnsOn": "Whether an option on a share held otherwise than as capital property, or a third-level option, is specified property for the s. 7, 110.6 and related provisions that use the term. The rule records both readings in statement and conditions, which is the right end state pending adjudication."
+    }
+   ],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-54.2",
+   "provision": "54.2",
+   "anchor": "the shares shall be deemed to be capital property of the person",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions diverge as the rule records: FR « une entreprise qu’elle exploitait activement » (ordinary words) against the defined term “active business”. Shared meaning: the business must in fact be actively carried on; the EN defined term also excludes specified investment and personal services businesses, which is the narrower reading and the one the link to ITA-248-ACTBUS carries.",
+   "gapCalls": [
+    {
+     "what": "all or substantially all",
+     "where": "case law",
+     "limits": "conditions"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-1-DIST",
+   "provision": "55(1)",
+   "anchor": "receives property of that type the fair market value of which is equal to or approximates the amount determined by the formula",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "distA x distRatioBC, with B/C supplied as one exact amount, as the expression type has no division by a variable; the statement says so and names “approximates” as a gap. Golden F4 (900,000 x 1/4 = 225,000) checked by hand."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree (« correspond exactement ou approximativement au résultat du calcul »).",
+   "gapCalls": [
+    {
+     "what": "fair market value; “equal to or approximates”",
+     "where": "case law",
+     "limits": "conditions, formula"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-1-PACQ",
+   "provision": "55(1)",
+   "anchor": "an acquisition of property by a person or partnership on, or as part of,",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-1-PEX",
+   "provision": "55(1)",
+   "anchor": "other than an exchange that resulted in an acquisition of control of the distributing corporation by any person or group of persons",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "(peA x peRatioBC) + peD matches “A x B/C + D” with B/C as one amount; the four descriptions are carried in the statement with their specified-class and dissent exclusions."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree in substance; the French numbers EN subparas. (b)(ii) and (iii) as clauses b)(ii)(A) and (B), as the rule records, and FR b) reads « en prévision d’une attribution » where EN reads “in contemplation of the distribution” (the definition's own distribution; no difference in effect).",
+   "gapCalls": [
+    {
+     "what": "acquisition of control (s. 256), statutory right of dissent",
+     "where": "ITA s. 256; corporate law",
+     "limits": "conditions, statement"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-1-PRED",
+   "provision": "55(1)",
+   "anchor": "of all the shares of its capital stock that were owned, immediately before the distribution, by a transferee corporation",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions diverge as the rule records: FR a) and b) read « des actions » without « l’ensemble », c) « de l’ensemble des actions ». Under the shared-meaning rule the narrower EN “all the shares” governs and the conditions carry it (“each paragraph requires the redemption ... of all the shares it describes”).",
+   "gapCalls": [
+    {
+     "what": "reorganization",
+     "where": "case law",
+     "limits": "conditions"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-1-QP",
+   "provision": "55(1)",
+   "anchor": "the new shares or the amended shares, as the case may be, and the exchanged shares are non-voting in respect of the election of the board of directors",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions diverge as the rule records on para. (e): FR « ni les actions échangées ou les actions modifiées, selon le cas, ni les nouvelles actions ne confèrent le droit d’élire » pairs exchanged and amended shares as alternatives. The rule records it; the EN reading (both exchanged and new or amended shares non-voting) is the narrower and is what the statement carries.",
+   "gapCalls": [
+    {
+     "what": "arm's length (s. 251), series of transactions or events (s. 248(10))",
+     "where": "ITA",
+     "limits": "conditions"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-1-SIDT",
+   "provision": "55(1)",
+   "anchor": "the time that is immediately after the earliest disposition or increase in interest described in any of subparagraphs 55(3)(a)(i) to 55(3)(a)(v)",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions diverge as the rule records: FR « le moment après » / « le moment avant » without “immediately”. Shared meaning: the EN “immediately” is the narrower, and the statement carries it.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-1-SCLASS",
+   "provision": "55(1)",
+   "anchor": "was not less than the fair market value of the consideration for which the shares of that class then outstanding were issued",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree (« était au moins égal à la juste valeur marchande »).",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-1-SCORP",
+   "provision": "55(1)",
+   "anchor": "if that definition were read without reference to paragraph (a) and subparagraph (b)(ii) of that definition",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "Every percentage or count in the text is carried with the right value; the comparator words are in the statement or conditions."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Two deemings (e) and (f) and the read-without of “permitted exchange” para. (a) and subpara. (b)(ii) as an exception edge, named in words because the target shares provision 55(1); the (f) words start at the paragraph letter to be unique in s. 55, as the note says."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree: FR b) « s’il était fait abstraction de l’alinéa a) et de la division b)(ii)(A) » names the same ownership alternative, as the edge note records.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-1-SWOC",
+   "provision": "55(1)",
+   "anchor": "other than directors’ qualifying shares and shares of a specified class",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-2",
+   "provision": "55(2)",
+   "anchor": "notwithstanding any other provision of this Act, the amount of the dividend (other than the portion of it, if any, subject to tax under Part IV that is not refunded",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "A deeming charge; deeming rules are carried as definition under the shape's convention, and the operative gate is the separate applicationGate rule ITA-55-2.1."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Carries the gate, the Part IV carve-out, the para. (b) s. 84(2) or (3) and except-to-the-extent limits, and the para. (c) fallback."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The notwithstanding edge (target outside the block) and the three deemings of paras. (a), (b) and (c), one edge each, words in place."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions diverge as the rule records on para. (b): FR « réputé être inclus dans le produit de disposition » against EN “to be proceeds of disposition”; same effect given the “except to the extent ... otherwise included” clause. No other divergence.",
+   "gapCalls": [
+    {
+     "what": "Part IV tax (s. 186), ss. 84(2) and (3), ss. 112 and 138(6)",
+     "where": "ITA",
+     "limits": "conditions"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-2.1",
+   "provision": "55(2.1)",
+   "anchor": "Subsection (2) applies to a taxable dividend received by a corporation resident in Canada",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "The text fixes when s. 55(2) applies (“Subsection (2) applies to a taxable dividend ... if”): an application gate, carried with a subjectTo edge to s. 55(2) sitting on the gate, as the shape directs."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Paras. (a), (b) with both subparas. and clauses (A) and (B), and (c) in the statute's own safe-income words, plus the conjunction, are carried."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree: « si les énoncés ci-après se vérifient » is conjunctive like the EN “if (a) ...; (b) ...; and (c)”; « diminuer sensiblement » is “significant reduction”; « est supérieur au » is “exceeds”.",
+   "gapCalls": [
+    {
+     "what": "significant, purpose, safe income beyond s. 55(5)",
+     "where": "case law",
+     "limits": "conditions"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-2.2",
+   "provision": "55(2.2)",
+   "anchor": "are to be determined as if paragraph (b) of the definition amount in subsection 248(1) read as follows:",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "greater(pucIncrease, fmvStockDividendShares) is the read-as para. (b); golden F2 checked (10 vs 500,000 gives 500,000; 600,000 vs 500,000 gives 600,000)."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "One exception edge for the read-as, target 248(1) resolving to the s. 248(1) definition rules of the slice, a disclosed convention of this block; the rule it changes is also linked."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree (« le plus élevé des montants suivants »).",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-2.3-A",
+   "provision": "55(2.3)(a)",
+   "anchor": "to the extent of the portion of the amount that does not exceed the amount of the income earned or realized by any corporation",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "lesser(stockDividendAmount, safeIncome) is “to the extent of the portion ... that does not exceed”; inputs named as the s. 55(2.2) amount and the s. 55(2.1)(c) safe income."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree (« jusqu’à concurrence de la partie du montant qui n’excède pas »).",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-2.3-B",
+   "provision": "55(2.3)(b)",
+   "anchor": "the amount of the separate taxable dividend referred to in paragraph (a) is deemed to reduce the amount of the income earned or realized by any corporation",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "safeIncome − lesser(stockDividendAmount, safeIncome): a bare subtraction, audited under error pattern 22; it cannot go negative for any inputs because the subtrahend never exceeds safeIncome, and the property safe_income_after_stock_dividend_nonneg is proved over the full range, so no s. 257 floor is needed."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree (« est réputé réduire »).",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-2.4",
+   "provision": "55(2.4)",
+   "anchor": "Subsection (2.3) applies in respect of a stock dividend if",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Kind applicationGate matches the text (see note)."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "subjectTo edges to both paragraphs of s. 55(2.3) (the gate reaches both) and an exception edge for the read-without of s. 55(2.1)(c), all words in place."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree (« est supérieure au montant » for “exceeds”; « compte non tenu de son alinéa c) » for the read-without).",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-2.5",
+   "provision": "55(2.5)",
+   "anchor": "increased by an amount equal to the amount, if any, by which the fair market value of the dividend received on the share exceeds the fair market value of the share",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "fmvShare + excess(fmvDividend, fmvShare) keeps the “if any” floor; golden P1 (5,000 and 1,000 gives 5,000) and the interaction (1,000 and 5,000 gives 5,000) checked by hand."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree: FR « l’excédent de la juste valeur marchande du dividende ... sur la juste valeur marchande de l’action » is a floored excess like the EN “amount, if any, by which ... exceeds”.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3-A",
+   "provision": "55(3)(a)",
+   "anchor": "Subsection 55(2) does not apply to any dividend received by a corporation",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "“Subsection 55(2) does not apply to any dividend ... (a) in the case of” takes a class of dividends out of the charge: an exemption, not a gate (contrast s. 55(2.1), which fixes when the charge applies)."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "The corporation receiving the dividend, which the chapeau names “the dividend recipient”; it bears the benefit of the exemption."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Eight conditions account for the operative phrases: the s. 84(2) or (3) trigger, “there was not at any particular time”, “unrelated person immediately before the particular time”, the (i)(A) and (B) carve-outs, the (ii) carve-out, “other than shares of the capital stock of the dividend recipient” in (iii)(B), the 10% tests, and “after the time the dividend was received” in (iv)."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "Every percentage or count in the text is carried with the right value; the comparator words are in the statement or conditions."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "One exception edge to s. 55(2) on the words of the chapeau; the para. (b) branch is on the sibling rule with the same words, as the note says."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree: « aucun des faits suivants ne s’est produit à un moment donné » is “there was not at any particular time”; the five subparagraphs and their carve-outs match, « plus de 10 % » for “more than 10%”.",
+   "gapCalls": [
+    {
+     "what": "significant; related persons (s. 251, as modified by s. 55(5)(e))",
+     "where": "case law; ITA s. 251",
+     "limits": "conditions"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3-B",
+   "provision": "55(3)(b)",
+   "anchor": "in the course of a reorganization in which (A) a distributing corporation made a distribution to one or more transferee corporations, and",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Same exemption chapeau as para. (a); the s. 55(3.1) take-back is carried on the s. 55(3.1) rules where its words sit."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "The corporation receiving the dividend, which the chapeau names “the dividend recipient”; it bears the benefit of the exemption."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree: FR (ii) adds the cross-references « visée à la division (i)(A) » and « visée à la division (i)(B) » without changing the meaning.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.01-A",
+   "provision": "55(3.01)(a)",
+   "anchor": "an unrelated person means a person (other than the dividend recipient) to whom the dividend recipient is not related or a partnership any member of which (other than the dividend recipient) is not related to the dividend recipient",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The text states no override, deeming, read-as or read-without; the empty list is right."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree (FR splits the two limbs into (i) and (ii)).",
+   "gapCalls": [
+    {
+     "what": "related persons",
+     "where": "ITA s. 251",
+     "limits": "statement"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.01-B",
+   "provision": "55(3.01)(b)",
+   "anchor": "is deemed to be the same corporation as, and a continuation of, each of the other corporations",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree (« plusieurs autres sociétés » for “2 or more other corporations”).",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.01-C",
+   "provision": "55(3.01)(c)",
+   "anchor": "where there has been a winding-up of a corporation to which subsection 88(1) applies, the parent is deemed to be the same corporation as, and a continuation of, the subsidiary",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [
+    {
+     "what": "s. 88(1) winding-up",
+     "where": "ITA s. 88(1)",
+     "limits": "conditions"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.01-D",
+   "provision": "55(3.01)(d)",
+   "anchor": "proceeds of disposition are to be determined without reference to",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Two exception edges, one per read-without target; the s. 54 target is a subparagraph of a definition encoded only in summary in the dependency, so it is named in words and not marked encoded (naming “54” would resolve to this slice's own s. 54 rules)."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree (« compte tenu : ni du sous-alinéa j)(i) ... ni de l’article 93 »).",
+   "gapCalls": [
+    {
+     "what": "s. 93",
+     "where": "ITA s. 93",
+     "limits": "overrides"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.01-E",
+   "provision": "55(3.01)(e)",
+   "anchor": "the person is deemed to have disposed of the property for proceeds of disposition that are less than its fair market value unless,",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.01-F",
+   "provision": "55(3.01)(f)",
+   "anchor": "is deemed not to be described in that subparagraph if the increase was the result of the issuance of shares of the capital stock of the corporation solely for money",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.01-G",
+   "provision": "55(3.01)(g)",
+   "anchor": "is deemed not to be described in those subparagraphs if",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree (« si, à la fois » for the five conjunctive subparagraphs).",
+   "gapCalls": [
+    {
+     "what": "control (s. 256), related persons (s. 251)",
+     "where": "ITA",
+     "limits": "conditions"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.01-H",
+   "provision": "55(3.01)(h)",
+   "anchor": "is deemed not to result in a significant increase in the total direct interest, or in the total of all direct interests, in the subsidiary or subsidiaries",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [
+    {
+     "what": "ss. 87(11) and 88(1)",
+     "where": "ITA",
+     "limits": "conditions"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.02",
+   "provision": "55(3.02)",
+   "anchor": "“each type of property” shall be read as “property”",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Two exception edges, one per read-as paragraph, target 55(1) resolving to the s. 55(1) definition rules of the slice (disclosed convention); the definition changed, distribution, is also linked."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree (« le passage « de chaque type de bien » est remplacé par « des biens » »).",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.1-A",
+   "provision": "55(3.1)(a)",
+   "anchor": "is not excluded from the application of subsection 55(2) where",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "The text re-fixes the application of s. 55(2) over the para. (3)(b) exclusion (“is not excluded from the application of subsection 55(2) where”): an application gate; the alternative shape (an exception edge on the exemption) is the strain the registry records, and the chosen one is defensible."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The notwithstanding edge names s. 55(3)(b) with words “Notwithstanding subsection 55(3)”, the override operating on para. (b) as the words “but for paragraph 55(3)(b)” make plain; the subjectTo edge to s. 55(2) sits on the gate as the shape directs."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree: « n’est pas exclu de l’application du paragraphe (2) si, selon le cas »; FR a) « un bien est devenu celui de la société cédante, d’une société qu’elle contrôle ou d’une société remplacée par l’une ou l’autre de ces sociétés » matches.",
+   "gapCalls": [
+    {
+     "what": "control (s. 256), related persons (s. 251)",
+     "where": "ITA",
+     "limits": "conditions"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.1-B",
+   "provision": "55(3.1)(b)",
+   "anchor": "the vendor (other than a qualified person in relation to the distribution) was, at any time during the course of the series, a specified shareholder of the distributing corporation or of the transferee corporation",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Kind applicationGate matches the text (see note)."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "Every percentage or count in the text is carried with the right value; the comparator words are in the statement or conditions."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree: « au moins 10 % » is “10% or more”; FR (iii) « lors d’une fusion de sociétés remplacées par la société cédante » is the EN amalgamation carve-out; FR (iii)(A) has the same « l’acquéreur » the rule flags in EN.",
+   "gapCalls": [
+    {
+     "what": "series (s. 248(10)), control (s. 256), related and arm's length (s. 251), substituted property (s. 248(5))",
+     "where": "ITA",
+     "limits": "conditions"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.1-C",
+   "provision": "55(3.1)(c)",
+   "anchor": "is greater than 10% of the fair market value, at the time of the distribution, of all the property (other than money and indebtedness that is not convertible into other property) received by the transferee corporation on the distribution",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Kind applicationGate matches the text (see note)."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "Every percentage or count in the text is carried with the right value; the comparator words are in the statement or conditions."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree (« représente plus de 10 % de la juste valeur marchande, au moment de l’attribution, des biens, sauf de l’argent et des dettes qui ne sont pas convertibles »).",
+   "gapCalls": [
+    {
+     "what": "ordinary course of business",
+     "where": "case law",
+     "limits": "conditions"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.1-D",
+   "provision": "55(3.1)(d)",
+   "anchor": "owned immediately before that time by the distributing corporation and not disposed of by it on the distribution",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Kind applicationGate matches the text (see note)."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Mirrors para. (c) with the distributing corporation in place of the transferee; the parallel carve-outs (money, non-convertible indebtedness, shares of the distributing corporation, property more than 10% attributable to such shares) are all kept (error pattern 27 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "Every percentage or count in the text is carried with the right value; the comparator words are in the statement or conditions."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree (« appartenant à la société cédante immédiatement avant ce moment et dont elle n’a pas disposé lors de l’attribution »).",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.2-A",
+   "provision": "55(3.2)(a)",
+   "anchor": "the references in the definition specified shareholder in subsection 248(1) to “taxpayer” shall be read as “person or partnership”",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "missing",
+     "reason": "The rule's quote reads “a specified shareholder of a transferee corporation or of a distributing corporation”; both terms are introduced for the section by the definition “distribution” (“referred to in this section as the “distributing corporation”” / “each of which is referred to in this section as a “transferee corporation””), and the sibling rules ITA-55-3.2-C and ITA-55-3.2-H link ITA-55-1-DIST for the same terms. The link to ITA-55-1-DIST is absent here. Minor (error pattern 17)."
+    }
+   },
+   "bilingual": "versions diverge as the rule records: FR adds « avec les adaptations nécessaires ». Recorded; no effect on any field.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.2-B",
+   "provision": "55(3.2)(b)",
+   "anchor": "shall be deemed to be the same corporation as, and a continuation of, each of the predecessor corporations",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.2-C",
+   "provision": "55(3.2)(c)",
+   "anchor": "shall be deemed, in respect of that acquisition, not to be related to the person from whom the particular person acquired the share unless",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree (« sous réserve de l’alinéa d) »; « sauf si, selon le cas »).",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.2-D",
+   "provision": "55(3.2)(d)",
+   "anchor": "the individual shall be deemed, in respect of that acquisition, to be related to the trust",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.2-E",
+   "provision": "55(3.2)(e)",
+   "anchor": "the corporation shall be deemed to have acquired the share at that time",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree (« sous réserve de l’alinéa f) »).",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.2-F",
+   "provision": "55(3.2)(f)",
+   "anchor": "the corporation shall be deemed not to have acquired the share",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [
+    {
+     "what": "statutory right of dissent",
+     "where": "corporate law",
+     "limits": "conditions"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.2-G",
+   "provision": "55(3.2)(g)",
+   "anchor": "control of a corporation shall be deemed not to have been acquired by a person or group of persons where it is so acquired solely because of",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.2-H",
+   "provision": "55(3.2)(h)",
+   "anchor": "is deemed to be a transferee corporation in relation to the distributing corporation",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree (« qui est à la fois actionnaire et actionnaire déterminé »).",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.3",
+   "provision": "55(3.3)",
+   "anchor": "shall be read as “or of any other corporation that is related to the corporation and that has a significant direct or indirect interest in any issued shares of the capital stock of the corporation”",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree on this subsection alone (« et qui a une participation directe ou indirecte importante dans des actions émises de son capital-actions »); the FR collision with s. 55(3.4) is recorded on ITA-55-3.4.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.4",
+   "provision": "55(3.4)",
+   "anchor": "is to be read as “not less than 10% of the issued shares of any class of the capital stock of the corporation, other than shares of a specified class (within the meaning of subsection 55(1))”",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "Every percentage or count in the text is carried with the right value; the comparator words are in the statement or conditions."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions diverge and the shared meaning is contestable: FR replaces a longer passage and its replacement ends « sauf des actions d’une catégorie exclue au sens du paragraphe 55(1), et de toute autre société qui est liée à cette société », turning the EN “or of any other corporation” into « et »; the FR replaced passage also overlaps the passage s. 55(3.3) replaces, so the two read-as rules collide in French where both apply. Escalated.",
+   "gapCalls": [],
+   "escalations": [
+    {
+     "question": "After s. 55(3.4) is applied, is the specified-shareholder test disjunctive (10% of the corporation or of a related corporation) as in English, and how do ss. 55(3.3) and (3.4) combine where both apply (subpara. 55(3.1)(b)(i); para. 55(3.2)(h) for subpara. 55(3.1)(b)(iii))?",
+     "readingA": "EN: s. 55(3.4) changes only the phrase “not less than 10% of the issued shares of any class of the capital stock of the corporation”, leaving “or of any other corporation that is related to the corporation” (itself narrowed by s. 55(3.3) where both apply) in place; the test stays disjunctive and the two read-as rules stack.",
+     "readingB": "FR: s. 55(3.4) replaces « au moins 10 % des actions émises d’une catégorie donnée du capital-actions de la société ou de toute autre société qui est liée à celle-ci » with a passage ending « et de toute autre société qui est liée à cette société », and that replaced passage contains the words s. 55(3.3) replaces, so where both apply the French texts cannot both be applied literally and the connector is « et ».",
+     "turnsOn": "Whether a holder of 10% of a related corporation's shares (but less than 10% of the corporation's non-specified-class shares) is a specified shareholder for the definition qualified person and for s. 55(3.1)(b); and the operative wording of the specified-shareholder test in French where ss. 55(3.3) and (3.4) both apply. The rule records both readings; the EN reading is the one the amounts and conditions carry."
+    }
+   ],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-3.5",
+   "provision": "55(3.5)",
+   "anchor": "that were related to each other immediately before the amalgamation, is deemed to be the same corporation as, and a continuation of, each of the predecessor corporations",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-4",
+   "provision": "55(4)",
+   "anchor": "those persons shall be deemed not to be related to each other or the corporation shall be deemed not to control the other corporation, as the case may be",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree in substance: FR « ce lien et ce contrôle sont réputés ne pas exister » folds the two deemings into one sentence; the rule's two edges carry both.",
+   "gapCalls": [
+    {
+     "what": "one of the main purposes",
+     "where": "case law",
+     "limits": "conditions"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-5-A",
+   "provision": "55(5)(a)",
+   "anchor": "is deemed to be a portion of a capital gain attributable to anything other than income",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-5-B",
+   "provision": "55(5)(b)",
+   "anchor": "the income earned or realized by a corporation for a period throughout which it was resident in Canada and not a private corporation shall be deemed to be the total of",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The residence and non-private status for the whole period, the two date windows and the clause (B) bad-debt or s. 20(4.3) precondition with the clause (C) fallback are carried."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "Every percentage or count in the text is carried with the right value; the comparator words are in the statement or conditions."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "Each “the amount, if any, by which ... exceeds” is an excess node, including the nested (ii)(A) and (B) excesses; (iv) uses 1/2 of the inclusions against 1/2 A + 1/3 B, (v) the full inclusions against A + 1/3 B, as the text; (i) and (iii) are added as supplied inputs. Golden F3 (30,000; 3,100; 4,500) and P2 (nil) recomputed by hand from the text. Clause (C) nil is carried by zero inputs, as the statement says."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "The deeming of the computed quantity and two exception edges for the s. 37.1 and para. 20(1)(gg) (1952 Act) assumptions in subpara. (i); the amounts in (ii) to (v) are formula structure, not overrides."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "private corporation, capital gain, s. 38 fractions (taxable capital gain, allowable capital loss), capital loss and allowable capital loss resolve; taxable capital gain has no separate rule in the dependency beyond ITA-38-AF, which is linked."
+    }
+   },
+   "bilingual": "versions agree: « l’excédent éventuel » carries each “amount, if any, by which”; « la moitié » and « le tiers » are the 1/2 and 1/3; the February 27 / October 17-18, 2000 dates and the clause (C) nil match.",
+   "gapCalls": [
+    {
+     "what": "para. 14(1)(b), ss. 20(4.2) and (4.3), s. 37.1, para. 20(1)(gg) of the 1952 Act",
+     "where": "ITA and the 1952 Act",
+     "limits": "formula inputs, overrides"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-5-C",
+   "provision": "55(5)(c)",
+   "anchor": "is deemed to be its income for the period otherwise determined on the assumption that",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree (« dans sa version applicable aux années d’imposition s’étant terminées avant 1995 »).",
+   "gapCalls": [
+    {
+     "what": "s. 113 deductions, capital dividend account para. (h) (s. 89(1))",
+     "where": "ITA",
+     "limits": "overrides"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-5-D",
+   "provision": "55(5)(d)",
+   "anchor": "is deemed to be the lesser of",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "lesser(taxFreeSurplusBalance, fmvAffiliateShares) is the text's lesser-of; property affiliate_income_le_surplus fixes the direction over the full range."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree (« la moins élevée des sommes suivantes »; « compte non tenu de son paragraphe 5905(5.6) »).",
+   "gapCalls": [
+    {
+     "what": "tax-free surplus balance (Reg. 5905(5.5)), Reg. 5905(5.6)",
+     "where": "Income Tax Regulations",
+     "limits": "formula inputs, overrides"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-5-E-I",
+   "provision": "55(5)(e)(i)",
+   "anchor": "except in the case where the dividend was received or paid, as part of a transaction or event or a series of transactions or events, by a corporation of which a share of the capital stock is a qualified small business corporation share or a share of the capital stock of a family farm or fishing corporation",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Links specified shareholder for the para. (e) chapeau's second determination (carried once, on the first subparagraph, like a shared edge note) and dividend."
+    }
+   },
+   "bilingual": "versions agree (« des personnes sont réputées n’avoir entre elles aucun lien de dépendance et ne pas être liées entre elles si l’une est le frère ou la soeur de l’autre, sauf dans le cas où »).",
+   "gapCalls": [
+    {
+     "what": "qualified small business corporation share, share of the capital stock of a family farm or fishing corporation",
+     "where": "ITA s. 110.6(1)",
+     "limits": "conditions"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-5-E-II",
+   "provision": "55(5)(e)(ii)",
+   "anchor": "the person and the trust shall be deemed to be related at that time to each other and, for this purpose, a person shall be deemed to be related to himself, herself or itself",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree in substance: FR « d’une fiducie qui a ou peut avoir droit ... à une part du revenu ou du capital de la fiducie » attaches the relative clause to the beneficiary in sense, as the EN does; « à cette fin, une personne est réputée être liée à elle-même » is the second deeming.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-5-E-III",
+   "provision": "55(5)(e)(iii)",
+   "anchor": "a trust and a person shall be deemed not to be related to each other unless",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions diverge as the rule records: FR « ne sont réputées être liées entre elles que si » limits when the two are deemed related rather than deeming them unrelated. Recorded; in the determinations para. (e) governs the two formulations converge, so no field turns on it.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-5-E-IV",
+   "provision": "55(5)(e)(iv)",
+   "anchor": "this Act shall be read without reference to subsection 251(3) and paragraph 251(5)(b)",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "The provision attaches no condition beyond its own words; the empty list is right."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "No encoded definition is used by the rule's words; the empty list is right."
+    }
+   },
+   "bilingual": "versions agree (« il n’est pas tenu compte du paragraphe 251(3) ni de l’alinéa 251(5)b) »).",
+   "gapCalls": [
+    {
+     "what": "ss. 251(3) and 251(5)(b)",
+     "where": "ITA s. 251",
+     "limits": "overrides"
+    }
+   ],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-5-F-I",
+   "provision": "55(5)(f)(i)",
+   "anchor": "a portion of the dividend is deemed to be a separate taxable dividend equal to the lesser of (A) the taxable part, and",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "lesser(taxablePart, safeIncome); golden F1 (100,000 and 30,000 gives 30,000; 100,000 and 150,000 gives 100,000) recomputed by hand."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "“unless subsection (2.3) applies” as exception edges to both paragraphs of s. 55(2.3), and the subpara. (i) deeming; the direction (para. (f) yields to s. 55(2.3)) follows the words."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree (« sauf si le paragraphe (2.3) s’applique »; « égal au moins élevé des montants suivants »).",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-5-F-II",
+   "provision": "55(5)(f)(ii)",
+   "anchor": "the amount, if any, by which the taxable part exceeds the portion referred to in subparagraph (i) is deemed to be a separate taxable dividend",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "excess(taxablePart, lesser(taxablePart, safeIncome)) keeps the “if any” floor; F1 (70,000 and 0) and the interaction (the two parts sum to the taxable part) recomputed by hand."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions agree: FR « l’excédent de la partie imposable sur la fraction » is a floored excess like “the amount, if any, by which ... exceeds”.",
+   "gapCalls": [],
+   "escalations": [],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  },
+  {
+   "rule": "ITA-55-6",
+   "provision": "55(6)",
+   "anchor": "if the definition permitted exchange were read without reference to paragraph (a) and subparagraph (b)(ii) of that definition",
+   "fields": {
+    "kind": {
+     "verdict": "ok",
+     "reason": "Matches the text: a provision that fixes what a term or computed amount means, or deems, is carried as definition under the shape's convention."
+    },
+    "actor": {
+     "verdict": "ok",
+     "reason": "“the Act” for a definition or deeming rule, as the shape directs."
+    },
+    "statement": {
+     "verdict": "ok",
+     "reason": "Compared sentence by sentence against the English text at the anchor and against the French; every operative phrase of the provision, including its carve-outs and purpose limits, is either in the statement or in conditions, and nothing is narrowed (error pattern 23 checked)."
+    },
+    "conditions": {
+     "verdict": "ok",
+     "reason": "Each condition string corresponds to a limit, carve-out or precondition written in the provision's own text; none is invented and none that the text states is absent."
+    },
+    "amounts": {
+     "verdict": "ok",
+     "reason": "The provision carries no dollar amount, percentage or fraction; the empty list is right."
+    },
+    "formula": {
+     "verdict": "ok",
+     "reason": "No computation to type; prose is right for this provision."
+    },
+    "overrides": {
+     "verdict": "ok",
+     "reason": "Every deeming, notwithstanding, read-as and read-without in the text has its own edge, the words sit in this provision and point the way the words point; no edge is surplus."
+    },
+    "defLinks": {
+     "verdict": "ok",
+     "reason": "Every defined term the rule's words use that is encoded in the block or its dependency is linked; the contrary-intention question (does the using provision signal another sense?) is answered no by the text; no link is surplus."
+    }
+   },
+   "bilingual": "versions diverge and the shared meaning is contestable: EN disregards subpara. (b)(ii) of “permitted exchange” (the ownership alternative only, so the (b)(iii) value test still applies); FR (b)(ii) disregards « son sous-alinéa b)(ii) », which in the French definition holds both alternatives as clauses (A) and (B), leaving only b)(i). Escalated.",
+   "gapCalls": [],
+   "escalations": [
+    {
+     "question": "Para. 55(6)(b)(ii): which parts of the definition “permitted exchange” are disregarded in testing the exchange of the reorganization share?",
+     "readingA": "EN: “read without reference to paragraph (a) and subparagraph (b)(ii) of that definition”: only the acquiror-owns-all-shares alternative is removed, and the exchange must still meet subpara. (b)(i) and the (b)(iii) value test.",
+     "readingB": "FR: « compte tenu ni de son alinéa a) ni de son sous-alinéa b)(ii) »: the French sous-alinéa b)(ii) contains both the ownership clause (A) and the value-test clause (B), so only b)(i) (no non-participant owns acquiror shares) remains.",
+     "turnsOn": "Whether a reorganization share is deemed listed on a designated stock exchange (for s. 116(6) and the definition taxable Canadian property) when the exchange fails the (b)(iii) value test; the French is wider. The parallel French text of “specified corporation” b) disregards only « la division b)(ii)(A) », which supports the English as the intended meaning, but that is context, not a shared-meaning determination. The rule records both readings."
+    }
+   ],
+   "guidanceNotes": [],
+   "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+   ]
+  }
+ ]
+}
