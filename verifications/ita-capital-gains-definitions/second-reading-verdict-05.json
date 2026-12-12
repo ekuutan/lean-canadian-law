@@ -1,0 +1,1307 @@
+{
+ "reader": "Claude Opus 5.5 (claude-opus-5-5)",
+ "date": "2026-12-11",
+ "rulesJudged": 79,
+ "verdicts": [
+  {
+   "id": "ITA-248-DIVIDEND",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-248-TAXDIV",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-248-STOCKDIV",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-248-AMOUNT",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-248-PRIVCORP",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-248-PUBCORP",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-248-PUC",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-248-SPECSH",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-248-SWOC",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-248-DSE",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-248-TCP",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-248-FA",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-248-FTS",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-248-CAPINT",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-248-PERSTRUST",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-248-COSTAMT",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-248-ACTBUS",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-248-NONRES",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-248-TIEC",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-248-REGCHAR",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "missing",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-54-ET",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-54-FTSCP",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-54-FSD",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-54-SP",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-54.2",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "contestable"
+   }
+  },
+  {
+   "id": "ITA-55-1-DIST",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-1-PACQ",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-1-PEX",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "contestable",
+    "conditions": "ok",
+    "overrides": "missing",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-1-PRED",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-1-QP",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "missing",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-1-SIDT",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-1-SCLASS",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-1-SCORP",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-1-SWOC",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-2",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-2.1",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-2.2",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-2.3-A",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-2.3-B",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-2.4",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "missing",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-2.5",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3-A",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3-B",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.01-A",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.01-B",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.01-C",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.01-D",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.01-E",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "contestable",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.01-F",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.01-G",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.01-H",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.02",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "contestable",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.1-A",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.1-B",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.1-C",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.1-D",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.2-A",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.2-B",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.2-C",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "contestable",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.2-D",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.2-E",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.2-F",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.2-G",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.2-H",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.3",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.4",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-3.5",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-4",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-5-A",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-5-B",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-5-C",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-5-D",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-5-E-I",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "contestable",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-5-E-II",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-5-E-III",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "contestable"
+   }
+  },
+  {
+   "id": "ITA-55-5-E-IV",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-5-F-I",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-5-F-II",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  },
+  {
+   "id": "ITA-55-6",
+   "fields": {
+    "kind": "ok",
+    "actor": "ok",
+    "statement": "ok",
+    "conditions": "ok",
+    "overrides": "ok",
+    "formula": "ok",
+    "amounts": "ok",
+    "defLinks": "ok",
+    "quote": "ok",
+    "french": "ok"
+   }
+  }
+ ],
+ "findings": [
+  {
+   "id": "ITA-54.2",
+   "field": "french",
+   "class": "contestable",
+   "severity": "minor",
+   "anchor": "an active business carried on by that person / « une entreprise qu’elle exploitait activement »",
+   "problem": "The English uses the s. 248(1) defined term active business (which excludes a specified investment business and a personal services business). The French does not use the defined term « entreprise exploitée activement »; it says « une entreprise qu’elle exploitait activement », so whether the s. 248(1) exclusions govern is less clear in French. The rule links ITA-248-ACTBUS and records no bilingual note.",
+   "fix": "Add a bilingual note to the statement recording that the French does not use the defined term. Recorded, not resolved."
+  },
+  {
+   "id": "ITA-248-REGCHAR",
+   "field": "conditions",
+   "class": "missing",
+   "severity": "minor",
+   "anchor": "that is resident in Canada and was either created or established in Canada",
+   "problem": "The conditions list the para. (b) donations test and the registration test, but not the residence and creation-or-establishment test that both paragraphs impose. That test appears only in the statement.",
+   "fix": "Add a condition: the organization, foundation or division is resident in Canada and was created or established in Canada."
+  },
+  {
+   "id": "ITA-55-1-PEX",
+   "field": "overrides",
+   "class": "missing",
+   "severity": "minor",
+   "anchor": "to which subsection 51(1) or 86(1) applies or would, if the shares were capital property to the holder thereof, apply",
+   "problem": "Para. (a) contains an as-if assumption (that the shares are capital property to the holder), which brings in exchanges that s. 51(1) or 86(1) would not otherwise cover. It has no edge, though the block gives edges to its other as-if and read-without assumptions (for example ITA-55-1-SCORP and ITA-55-6).",
+   "fix": "Add an as-if edge (typed as the house types as-if): target the capital property status of the exchanged shares (s. 51(1) and 86(1)), with words \"would, if the shares were capital property to the holder thereof, apply\"."
+  },
+  {
+   "id": "ITA-55-1-PEX",
+   "field": "statement",
+   "class": "contestable",
+   "severity": "minor",
+   "anchor": "is equal to or approximates the amount determined by the formula (A × B/C) + D",
+   "problem": "The typed formula gives only the pro rata target value. The \"equal to or approximates\" closeness test is not stated and is not named as a gap. ITA-55-1-DIST names the same gap for the same words.",
+   "fix": "Add to the statement: the closeness test \"equal to or approximates\" is not stated by the formula (named gap)."
+  },
+  {
+   "id": "ITA-55-1-QP",
+   "field": "overrides",
+   "class": "missing",
+   "severity": "minor",
+   "anchor": "the exchanged shares would be shares of a specified class if they were not convertible into, or exchangeable for, other shares",
+   "problem": "Para. (d) applies the specified class test as if the exchanged shares were not convertible or exchangeable. It is a counterfactual (as-if) assumption with no edge.",
+   "fix": "Add an as-if edge: target the convertibility or exchangeability of the exchanged shares, for the specified class test (para. (b) of ITA-55-1-SCLASS), with words \"if they were not convertible into, or exchangeable for, other shares\"."
+  },
+  {
+   "id": "ITA-55-2.4",
+   "field": "defLinks",
+   "class": "missing",
+   "severity": "minor",
+   "anchor": "subsection (2) would apply to the dividend",
+   "problem": "The gate uses \"dividend\" (and stock dividend). ITA-248-DIVIDEND is not linked, while the sibling rules (ITA-55-2.3-A, ITA-55-2.3-B, ITA-55-2.5) link it.",
+   "fix": "Add ITA-248-DIVIDEND to defLinks."
+  },
+  {
+   "id": "ITA-55-3.02",
+   "field": "overrides",
+   "class": "contestable",
+   "severity": "minor",
+   "anchor": "(a) “each type of property” shall be read as “property”; and (b) “property of that type” shall be read as “property”",
+   "problem": "The subsection makes two separate read-as substitutions, one in para. (a) and one in para. (b), but one edge carries both. Elsewhere the block gives each read-without its own edge (ITA-55-3.01-D, ITA-55-5-E-IV).",
+   "fix": "Split into two exception edges on 55(1), one per paragraph, with words limited to each substitution (check that each occurs once)."
+  },
+  {
+   "id": "ITA-55-3.01-E",
+   "field": "overrides",
+   "class": "contestable",
+   "severity": "minor",
+   "anchor": "unless, under the income tax laws of the country in which the person is resident",
+   "problem": "The unless carve-out from the deeming is carried only in conditions, with no edge. ITA-55-5-E-III gives its unless clause exception edges, so the block treats the two cases inconsistently.",
+   "fix": "Either add an exception edge for the unless clause (target: the para. (e) deeming, which is foreign-law recognition at not less than fair market value), or document one convention for internal carve-outs that name no provision."
+  },
+  {
+   "id": "ITA-55-5-E-I",
+   "field": "overrides",
+   "class": "contestable",
+   "severity": "minor",
+   "anchor": "except in the case where the dividend was received or paid",
+   "problem": "The except carve-out from the sibling deeming is carried only in conditions (the edge note says so), with no exception edge, which is inconsistent with ITA-55-5-E-III.",
+   "fix": "Add an exception edge for the qualified small business corporation share / family farm or fishing corporation carve-out, or apply one documented convention to all internal carve-outs."
+  },
+  {
+   "id": "ITA-55-3.2-C",
+   "field": "overrides",
+   "class": "contestable",
+   "severity": "minor",
+   "anchor": "unless (i) the particular person acquired all the shares of the capital stock of the distributing corporation",
+   "problem": "The unless carve-out (subparas. (i) and (ii)) appears only in conditions. The deeming edge's words end at \"unless\", but the carve-out has no edge of its own.",
+   "fix": "Add an exception edge for the subpara. (i) and (ii) carve-out, or document the convention, as for ITA-55-3.01-E."
+  },
+  {
+   "id": "ITA-55-5-E-III",
+   "field": "french",
+   "class": "contestable",
+   "severity": "minor",
+   "anchor": "a trust and a person shall be deemed not to be related to each other unless / « une fiducie et une personne ne sont réputées être liées entre elles que si »",
+   "problem": "The English deems the trust and the person NOT related unless an exception applies. Read literally, the French limits only when they are DEEMED related (\"are deemed related only if\"). It does not plainly deem them unrelated where they would otherwise be related under s. 251. This is a possible divergence in meaning, and the rule records no bilingual note.",
+   "fix": "Add a bilingual note to the statement recording the French formulation. Recorded, not resolved."
+  }
+ ],
+ "fieldTotals": {
+  "ok": 779,
+  "wrong": 0,
+  "missing": 4,
+  "contestable": 7
+ },
+ "rulesRightOnEveryField": 69,
+ "notChecked": [
+  "Typed formulas checked by reading only; none were evaluated or run through tools/comparators.py or tools/boundary.py",
+  "For rules with no typed formula or no amounts, 'ok' on formula/amounts means the field is correctly empty for that provision",
+  "Provisions outside the block that the rules cite (ss. 51, 84, 86, 88, 89(1), 110.6, 112, 251, 256, Regulations 5905) were not checked: their text was not supplied",
+  "Uniqueness of quotes and override words was checked within each section's supplied text only, not across the whole Act"
+ ],
+ "summary": "All 79 rules cover the block scope: the 4 remaining s. 54 definitions, s. 54.2, every subsection and paragraph of s. 55, and the 20 s. 248(1) entries. No provision is missing. Every quote and every override's words is a verbatim, unique substring of its section text. Kinds, gate edges (subjectTo on the gate provision), the 55(2)/(3)/(3.1) override chain, the deeming counts per provision and all typed formulas (excess floors including the s. 257 floor on the exemption threshold, lesser/greater direction, B/C carried as one variable) check out against the text. The recorded bilingual notes are accurate, including the s. 55(6) French over-breadth. No finding is an error. The 11 minor findings are: as-if assumptions without edges (permitted exchange para. (a), qualified person para. (d)); one edge carrying two read-as substitutions (55(3.02)); internal unless/except carve-outs kept only in conditions (55(3.01)(e), 55(3.2)(c), 55(5)(e)(i)), inconsistent with 55(5)(e)(iii); one missing condition (registered charity residence); one missing defLink (55(2.4)); one unnamed approximation gap (permitted exchange); and two unrecorded French divergences (54.2 active business, 55(5)(e)(iii))."
+}

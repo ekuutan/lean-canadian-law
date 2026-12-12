@@ -394,6 +394,7 @@
   "actor": "the Act",
   "statement": "In the Income Tax Act, a “registered charity” at any time is (a) a charitable organization, private foundation or public foundation, within the meanings of s. 149.1(1), that is resident in Canada and was created or established in Canada, or (b) a branch, section, parish, congregation or other division of such an organization or foundation that is resident in Canada, was created or established in Canada and receives donations on its own behalf; in either case, one that has applied to the Minister in prescribed form for registration and that is at that time registered as a charitable organization, private foundation or public foundation. s. 149.1(1) is not encoded in this block (named gap). Bilingual note on para. (b): the English makes the division one of an organization or foundation described in para. (a), so the parent must itself be resident in Canada and created or established in Canada; the French b) names the parent only « au sens du paragraphe 149.1(1) », with the residence and creation tests attached to the division. Recorded, not resolved. The French places the application and registration clause in the chapeau, governing both paragraphs, which matches the in-either-case reading carried here.",
   "conditions": [
+   "the organization or foundation (para. (a)), or the division (para. (b)), is resident in Canada and was created or established in Canada",
    "para. (b): the division receives donations on its own behalf",
    "the organization, foundation or division has applied to the Minister in prescribed form for registration and is at that time registered"
   ],
@@ -552,7 +553,7 @@
   "section": "54.2",
   "kind": "definition",
   "actor": "the Act",
-  "statement": "Where any person has disposed of property that consisted of all or substantially all of the assets used in an active business carried on by that person to a corporation for consideration that included shares of the corporation, the shares are deemed to be capital property of the person. “All or substantially all” is not defined in the Act (named gap).",
+  "statement": "Where any person has disposed of property that consisted of all or substantially all of the assets used in an active business carried on by that person to a corporation for consideration that included shares of the corporation, the shares are deemed to be capital property of the person. “All or substantially all” is not defined in the Act (named gap). Bilingual note: the French reads « une entreprise qu’elle exploitait activement », the ordinary words, not the defined term « entreprise exploitée activement » that the English active business points to. Recorded, not resolved.",
   "conditions": [
    "the property disposed of consisted of all or substantially all of the assets used in an active business carried on by the person",
    "the disposition was to a corporation for consideration that included shares of that corporation"
@@ -630,7 +631,7 @@
   "section": "55",
   "kind": "definition",
   "actor": "the Act",
-  "statement": "In s. 55, a “permitted exchange”, in relation to a distribution by a distributing corporation, is (a) an exchange of shares for shares of the distributing corporation to which s. 51(1) or 86(1) applies, or would apply if the shares were capital property to the holder, other than an exchange that resulted in an acquisition of control of the distributing corporation by any person or group of persons; and (b) an exchange of shares of the distributing corporation by one or more of its shareholders (each a “participant”) for shares of another corporation (the “acquiror”) in contemplation of the distribution where (i) no share of the acquiror outstanding immediately after the exchange (other than directors' qualifying shares) is owned at that time by anyone other than a participant, and either (ii) the acquiror owns, immediately before the distribution, all the shares of the distributing corporation that were owned immediately before the exchange by a participant, or (iii) the fair market value, immediately before the distribution, of each participant's shares of the acquiror is equal to or approximates (A x B/C) + D, where A is the fair market value immediately before the distribution of all the acquiror's outstanding shares (other than shares issued to participants for shares of a specified class all of which the acquiror acquired on the exchange), B is the fair market value immediately before the exchange of the participant's shares of the distributing corporation (other than shares of a specified class none or all of which the acquiror acquired on the exchange), C is the fair market value immediately before the exchange of all the distributing corporation's outstanding shares (other than shares of a specified class none or all of which the acquiror acquired on the exchange, and shares to be redeemed, acquired or cancelled on the exercise of a statutory right of dissent), and D is the fair market value immediately before the distribution of all the shares the acquiror issued to the participant for shares of a specified class all of which the acquiror acquired on the exchange. Formula (subpara. (b)(iii)): peA x peRatioBC + peD, with B/C carried as one exact amount. Acquisition of control (s. 256) and statutory right of dissent are not encoded in this block (named gaps). French numbering: the French text numbers the English subparas. (b)(ii) and (b)(iii) as clauses b)(ii)(A) and (B) under one subpara. b)(ii) (« l’un des faits suivants se vérifie »); cross-references to this definition differ in consequence (see ITA-55-6).",
+  "statement": "In s. 55, a “permitted exchange”, in relation to a distribution by a distributing corporation, is (a) an exchange of shares for shares of the distributing corporation to which s. 51(1) or 86(1) applies, or would apply if the shares were capital property to the holder, other than an exchange that resulted in an acquisition of control of the distributing corporation by any person or group of persons; and (b) an exchange of shares of the distributing corporation by one or more of its shareholders (each a “participant”) for shares of another corporation (the “acquiror”) in contemplation of the distribution where (i) no share of the acquiror outstanding immediately after the exchange (other than directors' qualifying shares) is owned at that time by anyone other than a participant, and either (ii) the acquiror owns, immediately before the distribution, all the shares of the distributing corporation that were owned immediately before the exchange by a participant, or (iii) the fair market value, immediately before the distribution, of each participant's shares of the acquiror is equal to or approximates (A x B/C) + D, where A is the fair market value immediately before the distribution of all the acquiror's outstanding shares (other than shares issued to participants for shares of a specified class all of which the acquiror acquired on the exchange), B is the fair market value immediately before the exchange of the participant's shares of the distributing corporation (other than shares of a specified class none or all of which the acquiror acquired on the exchange), C is the fair market value immediately before the exchange of all the distributing corporation's outstanding shares (other than shares of a specified class none or all of which the acquiror acquired on the exchange, and shares to be redeemed, acquired or cancelled on the exercise of a statutory right of dissent), and D is the fair market value immediately before the distribution of all the shares the acquiror issued to the participant for shares of a specified class all of which the acquiror acquired on the exchange. Formula (subpara. (b)(iii)): peA x peRatioBC + peD, with B/C carried as one exact amount. Acquisition of control (s. 256) and statutory right of dissent are not encoded in this block (named gaps). French numbering: the French text numbers the English subparas. (b)(ii) and (b)(iii) as clauses b)(ii)(A) and (B) under one subpara. b)(ii) (« l’un des faits suivants se vérifie »); cross-references to this definition differ in consequence (see ITA-55-6). As in the definition distribution, the formula gives the subpara. (b)(iii) target; equal to or approximates is a closeness test the formula does not state (named gap).",
   "conditions": [
    "para. (a): s. 51(1) or 86(1) applies, or would apply if the shares were capital property to the holder",
    "para. (a): the exchange did not result in an acquisition of control of the distributing corporation by any person or group of persons",
@@ -1080,7 +1081,8 @@
   "defLinks": [
    "ITA-248-STOCKDIV",
    "ITA-248-PUC",
-   "ITA-55-2.2"
+   "ITA-55-2.2",
+   "ITA-248-DIVIDEND"
   ]
  },
  {
@@ -1421,8 +1423,15 @@
    {
     "kind": "exception",
     "target": "55(1)",
-    "words": "the references in the definition distribution to (a) “each type of property” shall be read as “property”; and (b) “property of that type” shall be read as “property”.",
-    "note": "a read-as that displaces the type-by-type test in the definition distribution (ITA-55-1-DIST) for a specified corporation's transfer to an acquiror. The target 55(1) resolves to the s. 55(1) definition rules; the definition affected is distribution.",
+    "words": "(a) “each type of property” shall be read as “property”;",
+    "note": "a read-as that displaces the type-by-type test in the definition distribution (ITA-55-1-DIST) for a specified corporation's transfer to an acquiror. The target 55(1) resolves to the s. 55(1) definition rules; the definition affected is distribution. This edge carries para. (a), the next para. (b).",
+    "targetEncoded": true
+   },
+   {
+    "kind": "exception",
+    "target": "55(1)",
+    "words": "(b) “property of that type” shall be read as “property”.",
+    "note": "",
     "targetEncoded": true
    }
   ],
@@ -2309,7 +2318,7 @@
   "section": "55",
   "kind": "definition",
   "actor": "the Act",
-  "statement": "For the purposes of s. 55, in the same determinations, (e)(iii) a trust and a person are deemed not to be related to each other unless they are deemed related by para. 55(3.2)(d) or subpara. 55(5)(e)(ii), or the person is a corporation controlled by the trust.",
+  "statement": "For the purposes of s. 55, in the same determinations, (e)(iii) a trust and a person are deemed not to be related to each other unless they are deemed related by para. 55(3.2)(d) or subpara. 55(5)(e)(ii), or the person is a corporation controlled by the trust. Bilingual note: the English deems a trust and a person not to be related unless one of the listed deemings applies; the French reads « ne sont réputées être liées entre elles que si », which literally limits when they are deemed related rather than deeming them unrelated. Recorded, not resolved.",
   "conditions": [
    "the deeming does not apply where para. 55(3.2)(d) or subpara. 55(5)(e)(ii) deems them related, or the person is a corporation controlled by the trust"
   ],

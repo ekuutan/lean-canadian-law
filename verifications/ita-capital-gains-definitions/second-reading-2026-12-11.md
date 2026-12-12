@@ -136,3 +136,21 @@ A separate run on a different model (Claude Fable 5.1, same family), briefed to 
 - G4 s. 55(3.1): deviates. The golden case put the notwithstanding edge on s. 55(3) and a gate edge to s. 55(3)(b); the encoding puts the notwithstanding edge on s. 55(3)(b) (the paragraph the override operates on) and a subjectTo edge to s. 55(2) (the provision the gate reapplies), on four rules (a) to (d). Resolved against the text: "Notwithstanding subsection 55(3), a dividend to which subsection 55(2) would, but for paragraph 55(3)(b), apply is not excluded from the application of subsection 55(2)".
 - G5 s. 55(5)(f): holds (exception edges to s. 55(2.3), two deemings, lesser and excess formulas).
 - G6 s. 54 exemption threshold: deviates twice. The golden case said no floor; the encoding floors at nil under s. 257 (error pattern 22). The golden case said no edges; the encoding carries three exception edges for "computed without reference to subsection 66.3(3)" and "computed as if subparagraph 53(1)(e)(vii.1) and clauses 53(2)(c)(ii)(C) and (D) did not apply", added on the second reading's finding. Both resolved against the text.
+
+## Fix cycle 5: a fifth reading, per-field verdicts (second-reading-verdict-05.json)
+
+A fifth separate fresh-context run (Claude Opus 5.5), on the data after fix cycle 4 and the adversarial-review fixes, wrote a verdict for every field of every rule (790 field verdicts): 779 ok, 0 wrong, 4 missing, 7 contestable; 69 of 79 rules right on every field; no error. This run re-judges fix cycle 4 and the audit fixes, which no reader had re-judged before. Each item was checked against the XML.
+
+Sustained and applied (6):
+
+- ITA-54.2 french: the French uses the ordinary words « une entreprise qu’elle exploitait activement », not the defined term; recorded.
+- ITA-248-REGCHAR conditions: the residence and creation test added as a condition.
+- ITA-55-1-PEX statement: "equal to or approximates" named as a gap, as in ITA-55-1-DIST.
+- ITA-55-2.4 defLinks: ITA-248-DIVIDEND added.
+- ITA-55-3.02 overrides: the two read-as substitutions now carry one edge each.
+- ITA-55-5-E-III french: the French « ne sont réputées être liées entre elles que si » recorded.
+
+Not sustained (5), with reasons:
+
+- ITA-55-1-PEX "or would, if the shares were capital property to the holder thereof, apply" and ITA-55-1-QP "would be shares of a specified class if they were not convertible": counterfactual facts that borrow another provision's test; no provision's text or effect is displaced, so there is no override to edge (contrast s. 55(2.4)(c), which reads s. 55(2.1) without its para. (c)).
+- ITA-55-3.01-E "unless, under the income tax laws ...", ITA-55-5-E-I "except in the case where ...", ITA-55-3.2-C "unless (i) ...": carve-outs written inside the provision's own text, which docs/rule-shape.md places in conditions ("including extent limits ... and carve-outs written inside the provision's own text"); ITA-55-5-E-III differs because its unless clause names other encoded provisions.
