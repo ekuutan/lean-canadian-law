@@ -1,0 +1,58 @@
+[
+ {
+  "id": "ITA-55-5-C",
+  "fields": {
+   "kind": {"verdict": "ok", "note": ""},
+   "actor": {"verdict": "ok", "note": ""},
+   "statement": {"verdict": "ok", "note": "Matches EN/FR 55(5)(c). It drops 'by the corporation' after 'deductible' in (i). That does not matter, since the computation is of the corporation's own income."},
+   "conditions": {"verdict": "missing", "note": "minor. Subpara. (i) is a parallel assumption under the same chapeau as (ii) (EN: 'on the assumption that (i) no amounts were deductible by the corporation under section 37.1 of this Act, as that section applies for taxation years that ended before 1995, or paragraph 20(1)(gg) of the ...'). Only (ii) is listed as a condition; (i) appears only in the edges. Fix: add condition 'subpara. (i): income otherwise determined is computed on the assumption that no amounts were deductible by the corporation under s. 37.1 (as it applies for taxation years ending before 1995) or para. 20(1)(gg) of the 1952 Act'."},
+   "amounts": {"verdict": "ok", "note": ""},
+   "formula": {"verdict": "ok", "note": "null; the gap is named in the statement."},
+   "overrides": {"verdict": "contestable", "note": "The deeming edge is right. The two exception edges for subpara. (i) encode an assumption ('on the assumption that (i) no amounts were deductible ... under section 37.1') as read-without edges. The assumption in (ii), which has the same form, is a condition instead, and rule-shape puts assumptions about amounts in conditions. Because (i) names provisions, reading it as a read-without of those provisions is defensible, and it matches sibling ITA-55-5-B. Fix: either keep the edges and also add the (i) condition, or drop the two edges and carry (i) as a condition only. Make the same choice in ITA-55-5-B."},
+   "defLinks": {"verdict": "ok", "note": "ITA-248-PRIVCORP. The capital dividend account (89(1)) and s. 113 are named as gaps in the statement."}
+  },
+  "bilingual": "No material divergence. FR 55(5)(c) « est réputé être son revenu pour la période qui serait déterminé par ailleurs si, à la fois : (i) aucun montant n'était déductible par elle en vertu de l'article 37.1 ... (ii) tout montant déductible en vertu de l'article 113 et inclus au compte de dividendes en capital ... n'était pas inclus dans le revenu » matches EN."
+ },
+ {
+  "id": "ITA-248-SPECSH",
+  "fields": {
+   "kind": {"verdict": "ok", "note": ""},
+   "actor": {"verdict": "ok", "note": ""},
+   "statement": {"verdict": "wrong", "note": "minor. The summary drops the time limit 'at that time' in paras. (b), (c) and (e), and on the (d) deeming. EN (b): 'all such shares owned by the trust at that time that the fair market value at that time of the beneficial interest'. (c): 'property of the partnership at that time that the fair market value at that time of the member's interest'. (d): 'shall be deemed to be a specified shareholder of the corporation at that time'. (e): 'each share of the capital stock of a corporation owned at that time by the trust'. Fix: put 'at that time' back into the (b), (c), (d) and (e) summaries: shares held and FMV measured at that time, and deemed a specified shareholder at that time. Also, (d) 'performs services for a corporation' should read 'on behalf of a corporation' (EN 'performs services on behalf of a corporation'). The s. 55 cross-references are accurate. The 55(3.2)(a) reference could be narrowed to the vendor 'referred to in subparagraph 55(3.1)(b)(i)'."},
+   "conditions": {"verdict": "missing", "note": "minor. Conditions carry only the base test. The triggers of the deeming paragraphs are conditions written in the definition's own text, but they appear only in the statement. EN (d): 'if the individual, or any person or partnership with whom the individual does not deal at arm's length, is, or by virtue of any arrangement may become, entitled, directly or indirectly, to not less than 10% of the assets or the shares of any class of the capital stock of the corporation or any corporation related thereto', plus the PSB counterfactual 'that would be carrying on a personal services business if the individual or any person related to the individual were at that time a specified shareholder'. EN (e): 'where a beneficiary's share of the income or capital of the trust depends on the exercise by any person of, or the failure by any person to exercise, any discretionary power'. Fix: add one condition for the (d) trigger and one for the (e) trigger."},
+   "amounts": {"verdict": "missing", "note": "minor. Only the base 10% is recorded. Para. (d) has its own threshold: EN 'entitled, directly or indirectly, to not less than 10% of the assets or the shares of any class'. Fix: add ['entitlement_fraction', 1, 10] (comparator 'not less than')."},
+   "formula": {"verdict": "ok", "note": "null; prose definition."},
+   "overrides": {"verdict": "contestable", "note": "The five deeming edges are correct and verbatim. The notwithstanding edge (EN 'notwithstanding paragraph (b), where a beneficiary's share of the income or capital of the trust depends') targets a paragraph of this same definition. That is a priority rule inside the provision's own text, not an override of another provision, and rule-shape puts carve-outs written in a provision's own text in conditions. Preferred fix: drop the edge and add the condition 'para. (e) applies notwithstanding para. (b) where the beneficiary's share depends on a discretionary power'. If the house keeps notwithstanding edges within one definition, record that convention in rule-shape and apply it the same way in ITA-248-AMOUNT."},
+   "defLinks": {"verdict": "ok", "note": "ITA-248-PROP (property of the partnership). The definition uses no other term defined in the block."}
+  },
+  "bilingual": "No material divergence. FR (b) « toutes les actions appartenant, à ce moment, à la fiducie » lacks the EN 'such' ('all such shares'), which makes no difference in context. FR (d) « pour le compte d'une société » matches EN 'on behalf of'."
+ },
+ {
+  "id": "ITA-54-ET",
+  "fields": {
+   "kind": {"verdict": "ok", "note": ""},
+   "actor": {"verdict": "ok", "note": ""},
+   "statement": {"verdict": "ok", "note": "Matches the text. It keeps the limits on who (issued to the taxpayer), which property (included in the class before the particular time) and which time (fresh-start date at that time, or at the particular time; an earlier time that is before the particular time and after the first acquisition). The FR 'valeur marchande' divergence is recorded."},
+   "conditions": {"verdict": "ok", "note": "Complete for A(a), A(b)(i)-(iii) and B(a); the dates and the 50% test match the text. 'included at any time before the particular time in the class' sits only in the statement, which is acceptable."},
+   "amounts": {"verdict": "ok", "note": "partnership_asset_fmv_fraction 1/2 for 'more than 50%'."},
+   "formula": {"verdict": "ok", "note": "excess(A(a)+A(b), B) matches A - B with the s. 257 nil floor. B is carried as one variable, and the rule states that limit."},
+   "overrides": {"verdict": "ok", "note": "The three exception edges are real read-without and as-if disapplications of other provisions (66.3(3); 53(1)(e)(vii.1); 53(2)(c)(ii)(C) and (D)). Words verbatim."},
+   "defLinks": {"verdict": "ok", "note": ""}
+  },
+  "bilingual": "The recorded divergence (A(b)(iii) FR « valeur marchande » vs EN 'fair market value') is real. Other differences were checked and do not change meaning. EN A(b)(i)(B) 'on or after August 16, 2011' vs FR « après le 15 août 2011 » are equivalent. EN B 'the total, if any' vs FR « le total des sommes » (no « s'il y a lieu »). FR A(b) « qui a été incluse avant le moment donné » omits 'at any time'."
+ },
+ {
+  "id": "ITA-248-AMOUNT",
+  "fields": {
+   "kind": {"verdict": "ok", "note": ""},
+   "actor": {"verdict": "ok", "note": ""},
+   "statement": {"verdict": "wrong", "note": "minor. The para. (a) summary drops the valuation time: EN '(ii) the fair market value of the share or shares paid as a stock dividend at the time of payment' (same in (b)(ii)). Fix: 'the fair market value, at the time of payment, of the shares paid as the dividend'. Optional: the cross-reference to s. 55(2.2) could also say that the re-reading governs the recipient's entitlement to a deduction under s. 112(1) or (2) or 138(6) (EN 55(2.2) 'and the dividend recipient's entitlement to a deduction under subsection 112(1) or (2) or 138(6)')."},
+   "conditions": {"verdict": "missing", "note": "minor. The single condition restates the 'except that' but does not list the triggers for each case that the definition's own text sets. EN (a): 'in any case where subsection 112(2.1), 112(2.2) or 112(2.4), or section 187.2 or 187.3 or subsection 258(3) or 258(5) applies to a stock dividend'. (b): 'in any case where section 191.1 applies to a stock dividend, ... for the purposes of Part VI.1 ... and for any other purpose the amount referred to in subparagraph (i)'. (c): 'in any other case'. Fix: replace the condition with three conditions, one per paragraph, each carrying its trigger, and keep the Part VI.1 / other-purpose split."},
+   "amounts": {"verdict": "ok", "note": ""},
+   "formula": {"verdict": "ok", "note": "null; the three cases are carried in prose and the gap is stated. The typed greater-of is in ITA-55-2.2."},
+   "overrides": {"verdict": "contestable", "note": "The edge words are verbatim ('notwithstanding paragraph (b), in any case where subsection 112(2.1), 112(2.2) or 112(2.4)'), but the target is para. (b) of this same definition. That is a priority rule within one provision, which rule-shape puts in conditions ('carve-outs written inside the provision's own text'), not an override of another provision. Preferred fix: drop the edge and add the condition 'para. (a) applies notwithstanding para. (b)'. Otherwise, document the convention of notwithstanding edges within one definition and apply it the same way everywhere (ITA-248-SPECSH has the same issue)."},
+   "defLinks": {"verdict": "ok", "note": "STOCKDIV, PUC and DIVIDEND are the block terms used."}
+  },
+  "bilingual": "No material divergence. FR (c) « le montant d'un dividende en actions versé par une société » adds 'paid by a corporation', and FR « découlant du dividende » stands for EN 'by reason of the payment of the dividend'. Neither changes the meaning."
+ }
+]

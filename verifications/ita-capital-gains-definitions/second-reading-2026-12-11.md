@@ -217,3 +217,24 @@ Not sustained (1):
 - ITA-55-2.5 deeming edge: "is to be determined as if the fair market value of the share ... was increased" fixes, for clause 55(2.1)(b)(ii)(A), the value another provision uses: the effect of a deeming. The as-if edges rejected in fix cycle 5 (PEX, QP) were hypotheticals inside the rule's own test. Run 8 raised the same point.
 
 After the fixes: 89 override edges (29 resolved, 60 marked unencoded); lake build 74 jobs; slice, properties and boundary exit 0; checker, golden and counts pass; comparators 1 flag and accounting 14 flags, unchanged; design rules 0 errors. Fix cycle 9 has not been re-read.
+
+## Fix cycle 10: a targeted re-read of fix cycle 9 on Claude Opus 5.5 (second-reading-verdict-10.json)
+
+A tenth separate fresh-context run, on Claude Opus 5.5 (same family; same packet as run 9, with ITA-55-5-B and ITA-55-2.2 as context only), judged the four rules fix cycle 9 changed (ITA-55-5-C, ITA-248-SPECSH, ITA-54-ET, ITA-248-AMOUNT) at 8501966: 32 field verdicts, 23 ok, 2 wrong, 4 missing, 3 contestable; no error (all minor); ITA-54-ET clean, so the fix-cycle-9 time index there stands. No unrecorded material French divergence. Each item was checked against the XML.
+
+Sustained and applied (6):
+
+- statement, ITA-248-SPECSH (wrong, minor): the summary of paras. (b), (c), (d) and (e) dropped "at that time" (shares owned by the trust or partnership property "at that time", fair market value "at that time", "a specified shareholder of the corporation at that time", "owned at that time by the trust"), and (d) read "performs services for" for "performs services on behalf of". Restored.
+- conditions, ITA-248-SPECSH: the para. (d) and (e) triggers added. amounts: para. (d)'s own 10% threshold added (entitlement_fraction).
+- statement, ITA-248-AMOUNT (wrong, minor): "at the time of payment" restored on the fair market value of the shares paid as the dividend.
+- conditions, ITA-248-AMOUNT: one condition per paragraph (the provisions that trigger (a), s. 191.1 for (b) with its Part VI.1 split, and "in any other case").
+- conditions, ITA-55-5-C: the subpara. (i) assumption added as a condition, as (ii) is; the same added to ITA-55-5-B for consistency. The read-without edges stay.
+
+Not sustained (3):
+
+- the "notwithstanding paragraph (b)" edges on ITA-248-SPECSH and ITA-248-AMOUNT: tools/accounting.py check T1 requires every override trigger phrase in a rule's text to be covered by an edge's recorded words, so the edge is what accounts for "notwithstanding"; moving it to a condition would raise a T flag. The condition now also says para. (a) applies notwithstanding para. (b).
+- ITA-55-5-C overrides (contestable): the reader itself calls the read-without edges defensible and matching ITA-55-5-B; kept.
+
+The lesson repeats run 8's: summaries of long multi-paragraph definitions lose time and capacity qualifiers ("at that time", "on behalf of", "at the time of payment"). Runs 9 and 10 found five of them that runs 1 to 8 missed.
+
+After the fixes: lake build 74 jobs; slice, properties and boundary exit 0; checker, golden and counts pass; comparators 1 flag and accounting 14 flags, unchanged; design rules 0 errors. Fix cycle 10 has not been re-read.
