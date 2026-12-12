@@ -1,0 +1,534 @@
+[
+ {
+  "id": "ITA-248-AMOUNT",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "wrong",
+    "note": "MINOR. Dropped qualifier. EN: 'the amount by which the paid-up capital of the corporation that paid the dividend is increased by reason of the payment of the dividend' (FR: 'l augmentation, decoulant du versement du dividende, du capital verse de la societe qui a verse le dividende'). Statement says only 'the paid-up capital increase', losing whose paid-up capital and the causal link to payment. Fix: use the full phrase."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material unrecorded divergence found."
+ },
+ {
+  "id": "ITA-248-SPECSH",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material unrecorded divergence found."
+ },
+ {
+  "id": "ITA-248-TCP",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "wrong",
+    "note": "MINOR. Para (c) EN: 'if the taxpayer is an insurer, its designated insurance property for the year' (FR: 'ses biens d assurance designes pour l annee'). Statement: 'an insurer's designated insurance property' drops 'for the year'. Fix: add 'for the year'."
+   },
+   "conditions": {
+    "verdict": "contestable",
+    "note": "MINOR. Empty although the provision attaches tests (60-month look-back, more than 50%, 25% or more, non-resident exclusions, and the para (g)-(k) extension limited to named purposes); all live only in the statement. ITA-55-6 lists its purpose limit as a condition. Suggest listing at least: 'paras (g) to (k) are included only for the purposes of s. 2, 107(2.001), 128.1 and 150 and for paras 85(1)(i) and 97(2)(c) as applied to a disposition by a non-resident person'."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "Recorded divergence on paras (d)/(e) ('at any particular time', intermediaries 'at that time') checked and accurate. FR (d)/(e) 'est derivee' vs EN 'was derived' is tense only. Nothing further."
+ },
+ {
+  "id": "ITA-54-SP",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "contestable",
+    "note": "MINOR. Statement opens 'In Subdivision c'; the packet text for this definition carries no scope phrase (extraction may have dropped the section intro). Not verifiable from the packet; keep only if the structural layer shows the definition is introduced by 'In this Subdivision'."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "Recorded EN/FR divergence on para (d) checked against FR 'une option portant sur l acquisition d un bien vise aux alineas a), b) ou c) ou une option sur une telle option'; accurate. FR chapeau 'Immobilisation d un contribuable qui constitue' also binds the option, same as EN."
+ },
+ {
+  "id": "ITA-55-1-PEX",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "wrong",
+    "note": "MINOR. Dropped qualifiers in the (iii) formula. EN B: 'all the shares of the capital stock of the distributing corporation (...) owned at that time by the participant' (FR: 'appartenant alors au participant'); statement B omits 'owned at that time'. EN C exclusion: 'shares to be redeemed, acquired or cancelled by the distributing corporation pursuant to the exercise of a statutory right of dissent by the holder of the share'; statement omits 'by the distributing corporation' and 'by the holder of the share'. Fix: restore both phrases."
+   },
+   "conditions": {
+    "verdict": "contestable",
+    "note": "MINOR. Conditions say 'either subpara (ii) or subpara (iii) is met' but state neither test; (ii) 'the acquiror owns, immediately before the distribution, all the shares ... of the distributing corporation that was owned immediately before the exchange by a participant' and the (iii) closeness test 'equal to or approximates' appear only in the statement/formula. Add them as conditions."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "Recorded numbering difference (FR b)(ii)(A)/(B)) accurate. FR (iii) 'correspond exactement ou approximativement' = EN 'equal to or approximates'. Nothing further."
+ },
+ {
+  "id": "ITA-55-1-PRED",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "Recorded divergence (FR (a),(b) lack 'l ensemble des'; (c) has it) confirmed in FR text. Nothing further."
+ },
+ {
+  "id": "ITA-55-2",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "missing",
+    "note": "MINOR. 'dividend recipient' is defined in s. 55(2.1) ('in subsections (2) to (2.2) and (2.4) referred to as the dividend recipient'; FR 'beneficiaire de dividende') and the provision also refers to 'the series referred to in subsection (2.1)'. ITA-55-2.1 is in the block and named in the statement but not in defLinks. Fix: add ITA-55-2.1."
+   }
+  },
+  "bilingual": "Recorded para (b) divergence (proceeds vs 'inclus dans le produit de disposition') confirmed. Nothing further."
+ },
+ {
+  "id": "ITA-55-3.01-D",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "contestable",
+    "note": "MINOR. Empty. The limit 'For the purposes of paragraph 55(3)(a)' lives only in the statement. ITA-55-6 lists its purpose limit as a condition. Suggest: 'applies only for the purposes of para. 55(3)(a)'."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material unrecorded divergence found."
+ },
+ {
+  "id": "ITA-55-3.02",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "wrong",
+    "note": "MINOR. EN: 'where the transfer referred to in that definition is by a specified corporation to an acquiror described in the definition specified corporation' (FR: 'le transfert vise a cette definition'). Statement and condition say 'the transfer' only, dropping that it is the transfer referred to in the definition distribution. Fix: 'where the transfer referred to in the definition distribution is by a specified corporation to an acquiror described in ...'."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material unrecorded divergence found."
+ },
+ {
+  "id": "ITA-55-3.1-C",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "wrong",
+    "note": "MINOR. EN: 'acquired, as part of the series of transactions or events that includes the receipt of the dividend'. Statement says 'as part of the series' (and the same shorthand in (ii)(B)), dropping that the series is the one that includes the receipt of the dividend. Fix: restore the phrase at first use."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "Unrecorded. EN para (c): 'the dividend was received by a transferee corporation from a distributing corporation'; FR: 'le dividende a ete recu par une societe cessionnaire d une societe cedante' with no 'from' (payer not stated; 'd une' reads as 'in relation to'). Also EN (ii)(B) 'was, at any time after the distribution and before the end of the series, attributable' vs FR 'est attribuable, apres l attribution et avant la fin de la serie' (no 'at any time'); likely equivalent. Record both; statement follows EN."
+ },
+ {
+  "id": "ITA-55-3.1-D",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "wrong",
+    "note": "MINOR. Same as ITA-55-3.1-C: EN 'acquired, as part of the series of transactions or events that includes the receipt of the dividend'; statement says 'as part of the series'. Fix: restore the phrase."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "Unrecorded. EN (ii)(B) 'at any time after the distribution and before the end of the series' vs FR 'est attribuable, apres l attribution et avant la fin de la serie' (no 'at any time'); likely equivalent. FR (d) chapeau matches EN."
+ },
+ {
+  "id": "ITA-55-5-B",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "wrong",
+    "note": "MINOR. Subparas (iv)/(v)(A). EN: 'amounts each of which is an amount required by paragraph 14(1)(b) to be included in computing the corporation's income in respect of a business carried on by the corporation' (FR: 'relativement a une entreprise qu elle exploite'). Statement 'the para. 14(1)(b) inclusions' drops 'in respect of a business carried on by the corporation'. Fix: restore. Also the (B) trigger drops 'in respect of a debt established by it to have become a bad debt' (kept only in a condition)."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material unrecorded divergence found."
+ },
+ {
+  "id": "ITA-55-5-C",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material unrecorded divergence found."
+ },
+ {
+  "id": "ITA-55-6",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "Recorded divergence on para (b)(ii) confirmed in FR: 'compte tenu ni de son alinea a) ni de son sous-alinea b)(ii)'. Nothing further."
+ }
+]

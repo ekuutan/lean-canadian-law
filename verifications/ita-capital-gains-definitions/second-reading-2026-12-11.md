@@ -259,3 +259,26 @@ The audit's other points, each checked:
 - docs/error-patterns.md standing rule: two new entries (28, a summary drops a limiting qualifier; 29, an assumption about an amount encoded as an override edge). The block's other sustained findings fit existing entries (17 and 19 links, 18 edges, 23 statement paraphrase, 24 bilingual) or are placements under rule-shape.md's conventions.
 
 After the fixes: lake build 74 jobs; slice, properties and boundary exit 0; checker, golden and counts pass; comparators 1 flag; accounting 14 flags (shipped tool) and 18 (corrected packets), none sustained; design rules 0 errors.
+
+## Fix cycle 13: an eleventh reading of the 14 rules changed in fix cycles 10 to 12 (second-reading-verdict-11.json)
+
+A separate fresh-context run on Claude Sonnet 5.5 (a different model from the drafter's; packet only, as run 9) judged the 14 rules fix cycles 10 to 12 changed (ITA-248-SPECSH, -AMOUNT, -TCP, ITA-54-SP, ITA-55-1-PEX, -1-PRED, ITA-55-2, -3.01-D, -3.02, -3.1-C, -3.1-D, -5-B, -5-C, -6) at d36abd6, with a brief to walk every limiting qualifier paragraph by paragraph: 112 field verdicts, 100 ok, 7 wrong, 1 missing, 4 contestable; no error (all minor); 4 rules right on every field (ITA-248-SPECSH, ITA-55-1-PRED, ITA-55-5-C, ITA-55-6), so the fixes of cycles 10 to 12 on those rules stand. Each item was checked against the XML.
+
+Sustained and applied (10):
+
+- ITA-248-AMOUNT statement: "the paid-up capital increase" spelled out once as "the amount by which the paid-up capital of the corporation that paid the dividend is increased by reason of the payment of the dividend".
+- ITA-248-TCP statement: "an insurer's designated insurance property for the year" ("for the year" restored). Conditions: the purpose limit on paras. (g) to (k) added (raised before in run 8 and not sustained then; two readers now, and ITA-55-6 carries its purpose limit the same way).
+- ITA-55-1-PEX statement: B is the fair market value of the shares "owned at that time by the participant"; C's dissent exclusion restored to "redeemed, acquired or cancelled by the distributing corporation ... by the holder of the share". Conditions: the subpara. (b)(ii) and (b)(iii) tests added.
+- ITA-55-3.01-D conditions: "only for the purposes of para. 55(3)(a)".
+- ITA-55-3.02 statement: "the transfer referred to in that definition".
+- ITA-55-3.1-C and -3.1-D statements: "as part of the series of transactions or events that includes the receipt of the dividend" restored in subpara. (i).
+- ITA-55-5-B statement: the para. 14(1)(b) amounts are those included "in respect of a business carried on by the corporation", and clause (B)'s s. 20(4.2) deduction is one "in respect of a debt established by it to have become a bad debt".
+
+Not sustained (4):
+
+- ITA-54-SP "In Subdivision c": the s. 54 chapeau reads "In this Subdivision" (XML); the packet text had dropped it.
+- ITA-55-2 defLinks to ITA-55-2.1 for "dividend recipient": the block checker accepts only definition rules as defLinks, and ITA-55-2.1 is an applicationGate; the statement already names s. 55(2.1). Tried and reverted.
+- Bilingual, ITA-55-3.1-C payer: the French « reçu par une société cessionnaire d'une société cédante » states the payer (« d' », from); no divergence.
+- Bilingual, ITA-55-3.1-C and -D "at any time" in (ii)(B): the French « est attribuable, après l'attribution et avant la fin de la série » has no « à un moment donné »; the reader judged it probably equivalent. Recorded here, not escalated.
+
+After the fixes: lake build 74 jobs; slice, properties and boundary exit 0; checker, golden and counts pass; comparators 1 flag; accounting 14 flags (shipped tool) and 18 (corrected packets), unchanged; qualifier sweep on corrected packets 28 flags, no new ones (two on ITA-55-1-PEX cleared); design rules 0 errors.
