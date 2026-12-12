@@ -154,3 +154,18 @@ Not sustained (5), with reasons:
 
 - ITA-55-1-PEX "or would, if the shares were capital property to the holder thereof, apply" and ITA-55-1-QP "would be shares of a specified class if they were not convertible": counterfactual facts that borrow another provision's test; no provision's text or effect is displaced, so there is no override to edge (contrast s. 55(2.4)(c), which reads s. 55(2.1) without its para. (c)).
 - ITA-55-3.01-E "unless, under the income tax laws ...", ITA-55-5-E-I "except in the case where ...", ITA-55-3.2-C "unless (i) ...": carve-outs written inside the provision's own text, which docs/rule-shape.md places in conditions ("including extent limits ... and carve-outs written inside the provision's own text"); ITA-55-5-E-III differs because its unless clause names other encoded provisions.
+
+## Fix cycle 6: a sixth reading on a third model (second-reading-verdict-06.json)
+
+A sixth separate fresh-context run, on Claude Fable 5.1 (a third model of the same family; it had not read the rules before), wrote a verdict for every field of every rule after fix cycle 5: 790 field verdicts, 774 ok, 0 wrong, 3 missing, 13 contestable; 68 of 79 rules right on every field; no error. It verified all 14 recorded bilingual notes against the French text and found no unrecorded divergence. Each item was checked against the XML.
+
+Sustained and applied (11):
+
+- defLinks (3): ITA-248-COSTAMT (adjusted cost base), ITA-248-AMOUNT (dividend), ITA-55-2.2 (dividend).
+- statement (1): ITA-248-SPECSH now says the s. 55(3.2)(a), (3.3) and (3.4) read-as rules apply only for the purposes each names.
+- conditions (7): in-text carve-outs moved from the statement into conditions on ITA-54-ET (B's time window), ITA-55-3-A, ITA-55-3.1-B, -C and -D; gap notes moved out of conditions into the statement on ITA-55-3.1-A, -3.1-B and ITA-55-3.01-G.
+
+Not sustained (2):
+
+- ITA-248-COSTAMT edges for the s. 13(7) read-as and read-without inside para. (a): that paragraph is not encoded, and the statement names the gap (fix cycle 4).
+- ITA-55-3.1-A to -D notwithstanding edge targeting s. 55(3)(b) while the words say "Notwithstanding subsection 55(3)": a deliberate choice recorded in the edge note and in the golden comparison (G4): the override operates on para. (b), the only exclusion s. 55(3.1) reverses.
