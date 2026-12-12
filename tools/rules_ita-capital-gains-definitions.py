@@ -172,12 +172,22 @@ DATA = [
         "ITA-248-STOCKDIV", "248(1)", "248", "definition", ACT,
         "In the Income Tax Act, “stock dividend” includes any dividend (determined without reference to the definition “dividend” in s. 248(1)) paid by a corporation to the extent that it is paid by the issuance of shares of any class of its capital stock.",
         conditions=["only to the extent the dividend is paid by the issuance of shares of the paying corporation's own capital stock"],
+        overrides=[
+            edge("exception", "248(1)",
+                 "determined without reference to the definition dividend in this subsection",
+                 "a read-without: the definition dividend (ITA-248-DIVIDEND, provision 248(1)) is disregarded in deciding what a dividend is for this definition."),
+        ],
         quote="stock dividend includes any dividend (determined without reference to the definition dividend in this subsection) paid by a corporation to the extent that it is paid by the issuance of shares of any class of the capital stock of the corporation;",
     ),
     rule(
         "ITA-248-AMOUNT", "248(1)", "248", "definition", ACT,
         "In the Income Tax Act, “amount” means money, rights or things expressed in terms of the amount of money or the value in terms of money of the right or thing, except that the amount of a stock dividend is fixed by the paragraphs of the definition: (a) where s. 112(2.1), (2.2) or (2.4), s. 187.2 or 187.3, or s. 258(3) or (5) applies, the greater of the paid-up capital increase and the fair market value of the shares paid as the dividend, notwithstanding para. (b); (b) where s. 191.1 applies, that greater amount for the purposes of Part VI.1 and the paid-up capital increase for any other purpose; (c) in any other case, the paid-up capital increase. Para. (b) is the one s. 55(2.2) (ITA-55-2.2) has read differently for the purposes of s. 55(2), (2.1), (2.3) and (2.4).",
         conditions=["the stock dividend rules in paras. (a) to (c) displace the general meaning for the amount of a stock dividend"],
+        overrides=[
+            edge("notwithstanding", "248(1)",
+                 "notwithstanding paragraph (b), in any case where subsection 112(2.1), 112(2.2) or 112(2.4)",
+                 "para. (a) prevails over para. (b) of the same definition for stock dividends to which s. 112(2.1), (2.2) or (2.4), s. 187.2 or 187.3, or s. 258(3) or (5) applies. Para. (b) is the paragraph s. 55(2.2) re-reads. Target is para. (b) of the definition amount (provision 248(1))."),
+        ],
         quote="amount means money, rights or things expressed in terms of the amount of money or the value in terms of money of the right or thing, except that,",
         def_links=["ITA-248-STOCKDIV", "ITA-248-PUC"],
     ),
@@ -198,12 +208,32 @@ DATA = [
     ),
     rule(
         "ITA-248-SPECSH", "248(1)", "248", "definition", ACT,
-        "In the Income Tax Act, a “specified shareholder” of a corporation in a taxation year is a taxpayer who owns, directly or indirectly, at any time in the year, not less than 10% of the issued shares of any class of the capital stock of the corporation or of any other corporation that is related to the corporation. Paras. (a) to (d) of the definition deem ownership (through non-arm's length persons, trusts and partnerships) and deem certain individuals specified shareholders; they are carried here in summary only. For s. 55, the definition is read as modified by s. 55(3.2)(a) (ITA-55-3.2-A), s. 55(3.3) (ITA-55-3.3) and s. 55(3.4) (ITA-55-3.4), and the relationship tests within it by s. 55(5)(e) (ITA-55-5-E-I to ITA-55-5-E-IV).",
+        "In the Income Tax Act, a “specified shareholder” of a corporation in a taxation year is a taxpayer who owns, directly or indirectly, at any time in the year, not less than 10% of the issued shares of any class of the capital stock of the corporation or of any other corporation that is related to the corporation. Paras. (a) to (e) of the definition are deeming rules, carried here in summary with one edge each: (a) a taxpayer is deemed to own each share owned at that time by a person with whom the taxpayer does not deal at arm's length; (b) each beneficiary of a trust is deemed to own the proportion of the trust's shares that the fair market value of the beneficiary's beneficial interest is of all beneficial interests; (c) each member of a partnership is deemed to own the proportion of the partnership's shares of any class that the fair market value of the member's interest is of all members' interests; (d) an individual who performs services for a corporation that would be carrying on a personal services business if the individual or a related person were a specified shareholder is deemed a specified shareholder where the individual, or a person or partnership not dealing at arm's length with the individual, is or may become entitled, directly or indirectly, to the share of the corporation's assets or shares that para. (d) states; and (e), notwithstanding para. (b), where a beneficiary's share of the trust's income or capital depends on the exercise or non-exercise of a discretionary power by any person, the beneficiary is deemed to own each share owned by the trust. For s. 55, the definition is read as modified by s. 55(3.2)(a) (ITA-55-3.2-A), s. 55(3.3) (ITA-55-3.3) and s. 55(3.4) (ITA-55-3.4), and the relationship tests within it by s. 55(5)(e) (ITA-55-5-E-I to ITA-55-5-E-IV).",
         conditions=[
             "ownership of not less than 10% of the issued shares of any class, directly or indirectly, at any time in the year",
             "the shares may be of the corporation or of any other corporation related to the corporation",
         ],
         quote="specified shareholder of a corporation in a taxation year means a taxpayer who owns, directly or indirectly, at any time in the year, not less than 10% of the issued shares of any class of the capital stock of the corporation or of any other corporation that is related to the corporation",
+        overrides=[
+            edge("deeming", "shares owned by a non-arm's length person, as owned by the taxpayer",
+                 "a taxpayer shall be deemed to own each share of the capital stock of a corporation owned at that time by a person with whom the taxpayer does not deal at arm’s length",
+                 "para. (a) deeming; the target is a subject matter."),
+            edge("deeming", "a proportion of the trust's shares, as owned by each beneficiary",
+                 "each beneficiary of a trust shall be deemed to own that proportion of all such shares owned by the trust at that time",
+                 "para. (b) deeming; the target is a subject matter."),
+            edge("deeming", "a proportion of the partnership's shares, as owned by each member",
+                 "each member of a partnership shall be deemed to own that proportion of all the shares of any class of the capital stock of a corporation that are property of the partnership at that time",
+                 "para. (c) deeming; the target is a subject matter."),
+            edge("deeming", "the service-providing individual, as a specified shareholder",
+                 "were at that time a specified shareholder of the corporation shall be deemed to be a specified shareholder of the corporation at that time",
+                 "para. (d) deeming; the target is a subject matter."),
+            edge("notwithstanding", "248(1)",
+                 "notwithstanding paragraph (b), where a beneficiary’s share of the income or capital of the trust depends",
+                 "para. (e) prevails over para. (b) of the same definition for a discretionary trust. Target is para. (b) of the definition specified shareholder; edges aimed at a s. 248(1) definition name the provision 248(1), which resolves to the s. 248(1) definition rules of this slice."),
+            edge("deeming", "each share owned by a discretionary trust, as owned by the beneficiary",
+                 "the beneficiary shall be deemed to own each share of the capital stock of a corporation owned at that time by the trust",
+                 "para. (e) deeming; the target is a subject matter."),
+        ],
         amounts=[("ownership_fraction", 1, 10)],
     ),
     rule(
@@ -218,9 +248,9 @@ DATA = [
     ),
     rule(
         "ITA-248-TCP", "248(1)", "248", "definition", ACT,
-        "In the Income Tax Act, “taxable Canadian property” of a taxpayer at any time in a taxation year is a property of the taxpayer described in paras. (a) to (e) of the definition: among them real or immovable property situated in Canada, property of a business carried on in Canada, and (para. (d)) a share of a corporation (other than a mutual fund corporation) that is not listed on a designated stock exchange, or an interest in a partnership or trust, more than 50% of whose fair market value was derived from the listed Canadian property at any time in the preceding 60 months. Only the chapeau and this summary are encoded; the paragraphs are not encoded rule by rule. Section 55(6) (ITA-55-6) deems a reorganization share listed for the purposes of this definition.",
+        "In the Income Tax Act, “taxable Canadian property” of a taxpayer at any time in a taxation year is a property of the taxpayer described in paras. (a) to (f) of the definition, and, for the purposes of s. 2, s. 107(2.001), ss. 128.1 and 150, and paras. 85(1)(i) and 97(2)(c) as applied to a disposition by a non-resident person, also the property in paras. (g) to (k) (Canadian resource property, timber resource property, an income interest in a trust resident in Canada, a right under an agreement referred to in para. 96(1.1)(a), a life insurance policy in Canada). Paras. (a) to (f), in summary: (a) real or immovable property situated in Canada; (b) property used or held in, included in Class 14.1 in respect of, or described in an inventory of, a business carried on in Canada (other than insurance-business property and, for a non-resident, certain ships and aircraft); (c) an insurer's designated insurance property; (d) a share of a corporation (other than a mutual fund corporation) not listed on a designated stock exchange, an interest in a partnership, or an interest in a trust (other than a unit of a mutual fund trust or an income interest in a trust resident in Canada), if at any time in the 60-month period ending at that time more than 50% of its fair market value was derived directly or indirectly (otherwise than through entities whose shares or interests were not themselves taxable Canadian property at that time) from real or immovable property in Canada, Canadian resource properties, timber resource properties, or options, interests or rights in them; (e) a listed share, a share of a mutual fund corporation or a unit of a mutual fund trust, if at any time in that 60-month period 25% or more of the issued shares of any class or units were owned by the taxpayer, non-arm's length persons, or partnerships in which either holds an interest, and more than 50% of its fair market value was derived from para. (d)(i) to (iv) property; (f) an option in respect of, an interest in, or a civil-law right in, property in paras. (a) to (e). Only the chapeau and this summary are encoded; the paragraphs are not encoded rule by rule. Section 55(6) (ITA-55-6) deems a reorganization share listed for the purposes of this definition.",
         quote="taxable Canadian property of a taxpayer at any time in a taxation year means a property of the taxpayer that is",
-        def_links=["ITA-248-DSE"],
+        def_links=["ITA-248-DSE", "ITA-248-NONRES", "ITA-248-PROP"],
     ),
     rule(
         "ITA-248-FA", "248(1)", "248", "definition", ACT,
@@ -242,6 +272,7 @@ DATA = [
         "In the Income Tax Act, a “personal trust” is a trust (other than a trust that is, or was at any time after 1999, a unit trust) that is (a) a graduated rate estate, or (b) a trust in which no beneficial interest was acquired for consideration payable directly or indirectly to the trust or to any person or partnership that has made a contribution to the trust by way of transfer, assignment or other disposition of property.",
         conditions=["a trust that is, or was at any time after 1999, a unit trust is excluded"],
         quote="personal trust means a trust (other than a trust that is, or was at any time after 1999, a unit trust) that is",
+        def_links=["ITA-248-PROP", "ITA-248-DISP"],
     ),
     rule(
         "ITA-248-COSTAMT", "248(1)", "248", "definition", ACT,
@@ -271,7 +302,11 @@ DATA = [
     ),
     rule(
         "ITA-248-REGCHAR", "248(1)", "248", "definition", ACT,
-        "In the Income Tax Act, a “registered charity” at any time is (a) a charitable organization, private foundation or public foundation, within the meanings of s. 149.1(1), that is resident in Canada and was created or established in Canada, or (b) a branch, section, parish, congregation or other division of such an organization or foundation that is resident in Canada and was created or established in Canada, in either case that is registered with the Minister and whose registration has not been revoked. The registration condition is carried in this statement from the rest of the definition; s. 149.1(1) is not encoded in this block (named gap).",
+        "In the Income Tax Act, a “registered charity” at any time is (a) a charitable organization, private foundation or public foundation, within the meanings of s. 149.1(1), that is resident in Canada and was created or established in Canada, or (b) a branch, section, parish, congregation or other division of such an organization or foundation that is resident in Canada, was created or established in Canada and receives donations on its own behalf; in either case, one that has applied to the Minister in prescribed form for registration and that is at that time registered as a charitable organization, private foundation or public foundation. s. 149.1(1) is not encoded in this block (named gap).",
+        conditions=[
+            "para. (b): the division receives donations on its own behalf",
+            "the organization, foundation or division has applied to the Minister in prescribed form for registration and is at that time registered",
+        ],
         quote="registered charity at any time means",
     ),
     # =====================================================================
@@ -279,7 +314,7 @@ DATA = [
     # =====================================================================
     rule(
         "ITA-54-ET", "54", "54", "definition", ACT,
-        "In Subdivision c, the “exemption threshold” of a taxpayer at a particular time in respect of a flow-through share class of property is A - B, where A is the total of (a) the costs to the taxpayer, computed without reference to s. 66.3(3), of flow-through shares included at any time before the particular time in the class and issued by a corporation to the taxpayer on or after the taxpayer's fresh-start date in respect of the class (other than shares the taxpayer was obligated, before March 22, 2011, to acquire under a flow-through share agreement with the corporation) (etCostShares), and (b) the adjusted cost bases to the taxpayer of partnership interests included at any time before the particular time in the class, computed as if subpara. 53(1)(e)(vii.1) and clauses 53(2)(c)(ii)(C) and (D) did not apply to amounts incurred by the partnership in respect of a flow-through share it holds directly or indirectly, where the three conditions of subparas. (b)(i) to (iii) are met (etAcbPartnerships); and B is the total, if any, of all amounts each of which is the lesser of (a) the capital gains (other than those referred to in para. 38.1(a)) from dispositions of property in the class at an earlier time that is before the particular time and after the taxpayer first acquired a flow-through share or partnership interest described in A, and (b) the exemption threshold immediately before that earlier time (etB). Formula: excess(etCostShares + etAcbPartnerships, etB). The text writes A - B without “if any” on the result; it is an algebraic formula, so s. 257 (ITA-257) deems a negative result nil. B is a total over earlier times, each a lesser-of, carried as one variable: the expression type has no sum over a set.",
+        "In Subdivision c, the “exemption threshold” of a taxpayer at a particular time in respect of a flow-through share class of property is A - B, where A is the total of (a) the costs to the taxpayer, computed without reference to s. 66.3(3), of flow-through shares included at any time before the particular time in the class and issued by a corporation to the taxpayer on or after the taxpayer's fresh-start date in respect of the class (other than shares the taxpayer was obligated, before March 22, 2011, to acquire under a flow-through share agreement with the corporation) (etCostShares), and (b) the adjusted cost bases to the taxpayer of partnership interests included at any time before the particular time in the class, computed as if subpara. 53(1)(e)(vii.1) and clauses 53(2)(c)(ii)(C) and (D) did not apply to amounts incurred by the partnership in respect of a flow-through share it holds directly or indirectly, where the three conditions of subparas. (b)(i) to (iii) are met (etAcbPartnerships); and B is the total, if any, of all amounts each of which is the lesser of (a) the capital gains (other than those referred to in para. 38.1(a)) from dispositions of property in the class at an earlier time that is before the particular time and after the taxpayer first acquired a flow-through share or partnership interest described in A, and (b) the exemption threshold immediately before that earlier time (etB). Formula: excess(etCostShares + etAcbPartnerships, etB). The text writes A - B without “if any” on the result; it is an algebraic formula, so s. 257 (ITA-257) deems a negative result nil. B is a total over earlier times, each a lesser-of, carried as one variable: the expression type has no sum over a set. Bilingual note: in A(b)(iii) the French text says « valeur marchande » where the English says fair market value (the French elsewhere, as in the flow-through share class of property, says « juste valeur marchande »); read as fair market value. Recorded, not resolved.",
         conditions=[
             "A(a) counts only flow-through shares issued to the taxpayer on or after the taxpayer's fresh-start date in respect of the class",
             "A(a) excludes a flow-through share the taxpayer was obligated, before March 22, 2011, to acquire under a flow-through share agreement with the corporation",
@@ -289,6 +324,16 @@ DATA = [
             "A(b)(ii): at any time after the acquisition or contribution, the taxpayer is deemed by s. 66(18) to have made or incurred an outlay or expense in respect of a flow-through share held by the partnership, directly or indirectly",
             "A(b)(iii): at any time between the acquisition or contribution and the particular time, more than 50% of the fair market value of the partnership's assets is attributable to property included in a flow-through share class of property",
             "B(a) excludes a capital gain referred to in para. 38.1(a)",
+        ],
+        overrides=[
+            edge("exception", "66.3(3)",
+                 "computed without reference to subsection 66.3(3)",
+                 "a read-without in A(a): the cost of a flow-through share is computed without s. 66.3(3). Target outside the block."),
+            edge("exception", "53(1)(e)(vii.1)",
+                 "computed as if subparagraph 53(1)(e)(vii.1) and clauses 53(2)(c)(ii)(C) and (D) did not apply",
+                 "an as-if in A(b): the partnership interest's adjusted cost base is computed as if these ACB adjustments did not apply to amounts incurred in respect of a flow-through share. This edge names subpara. 53(1)(e)(vii.1), the next names clauses 53(2)(c)(ii)(C) and (D). Targets outside the block."),
+            edge("exception", "53(2)(c)(ii)(C) and (D)",
+                 "computed as if subparagraph 53(1)(e)(vii.1) and clauses 53(2)(c)(ii)(C) and (D) did not apply"),
         ],
         quote="of a taxpayer at a particular time in respect of a flow-through share class of property, means the amount determined by the formula",
         formula=excess(add(var("etCostShares"), var("etAcbPartnerships")), var("etB")),
@@ -318,7 +363,7 @@ DATA = [
     ),
     rule(
         "ITA-54-SP", "54", "54", "definition", ACT,
-        "In Subdivision c, “specified property” of a taxpayer is capital property of the taxpayer that is (a) a share, (b) a capital interest in a trust, (c) an interest in a partnership, or (d) an option to acquire specified property of the taxpayer. Bilingual note on para. (d): the English text reads an option to acquire specified property of the taxpayer (recursive), the French text reads an option to acquire a property described in para. (a), (b) or (c), or an option on such an option (« une option portant sur l’acquisition d’un bien visé aux alinéas a), b) ou c) ou une option sur une telle option »). The two readings coincide for options on shares, trust capital interests and partnership interests and for options on such options; the French text reaches options of any depth only through its second limb, and the English text requires the optioned property to be the taxpayer's own capital property. Recorded, not resolved.",
+        "In Subdivision c, “specified property” of a taxpayer is capital property of the taxpayer that is (a) a share, (b) a capital interest in a trust, (c) an interest in a partnership, or (d) an option to acquire specified property of the taxpayer. Bilingual note on para. (d): the English text reads an option to acquire specified property of the taxpayer (recursive), the French text reads an option to acquire a property described in para. (a), (b) or (c), or an option on such an option (« une option portant sur l’acquisition d’un bien visé aux alinéas a), b) ou c) ou une option sur une telle option »). The two readings coincide for an option on property in paras. (a) to (c) and for an option on such an option. They differ in two ways: the French text stops at an option on such an option (two levels), while the English recursion reaches options of any depth; and the English text requires the optioned property to be specified property, that is capital property, of the taxpayer, while the French requires only that it be property described in para. (a), (b) or (c). Recorded, not resolved.",
         conditions=[
             "the property is capital property of the taxpayer",
             "para. (d) EN: an option to acquire specified property of the taxpayer; FR: an option to acquire a property described in para. (a), (b) or (c), or an option on such an option",
@@ -367,7 +412,7 @@ DATA = [
     ),
     rule(
         "ITA-55-1-PEX", "55(1)", "55", "definition", ACT,
-        "In s. 55, a “permitted exchange”, in relation to a distribution by a distributing corporation, is (a) an exchange of shares for shares of the distributing corporation to which s. 51(1) or 86(1) applies, or would apply if the shares were capital property to the holder, other than an exchange that resulted in an acquisition of control of the distributing corporation by any person or group of persons; and (b) an exchange of shares of the distributing corporation by one or more of its shareholders (each a “participant”) for shares of another corporation (the “acquiror”) in contemplation of the distribution where (i) no share of the acquiror outstanding immediately after the exchange (other than directors' qualifying shares) is owned at that time by anyone other than a participant, and either (ii) the acquiror owns, immediately before the distribution, all the shares of the distributing corporation that were owned immediately before the exchange by a participant, or (iii) the fair market value, immediately before the distribution, of each participant's shares of the acquiror is equal to or approximates (A x B/C) + D, where A is the fair market value immediately before the distribution of all the acquiror's outstanding shares (other than shares issued to participants for shares of a specified class all of which the acquiror acquired on the exchange), B is the fair market value immediately before the exchange of the participant's shares of the distributing corporation (other than shares of a specified class none or all of which the acquiror acquired on the exchange), C is the fair market value immediately before the exchange of all the distributing corporation's outstanding shares (other than shares of a specified class none or all of which the acquiror acquired on the exchange, and shares to be redeemed, acquired or cancelled on the exercise of a statutory right of dissent), and D is the fair market value immediately before the distribution of all the shares the acquiror issued to the participant for shares of a specified class all of which the acquiror acquired on the exchange. Formula (subpara. (b)(iii)): peA x peRatioBC + peD, with B/C carried as one exact amount. Acquisition of control (s. 256) and statutory right of dissent are not encoded in this block (named gaps).",
+        "In s. 55, a “permitted exchange”, in relation to a distribution by a distributing corporation, is (a) an exchange of shares for shares of the distributing corporation to which s. 51(1) or 86(1) applies, or would apply if the shares were capital property to the holder, other than an exchange that resulted in an acquisition of control of the distributing corporation by any person or group of persons; and (b) an exchange of shares of the distributing corporation by one or more of its shareholders (each a “participant”) for shares of another corporation (the “acquiror”) in contemplation of the distribution where (i) no share of the acquiror outstanding immediately after the exchange (other than directors' qualifying shares) is owned at that time by anyone other than a participant, and either (ii) the acquiror owns, immediately before the distribution, all the shares of the distributing corporation that were owned immediately before the exchange by a participant, or (iii) the fair market value, immediately before the distribution, of each participant's shares of the acquiror is equal to or approximates (A x B/C) + D, where A is the fair market value immediately before the distribution of all the acquiror's outstanding shares (other than shares issued to participants for shares of a specified class all of which the acquiror acquired on the exchange), B is the fair market value immediately before the exchange of the participant's shares of the distributing corporation (other than shares of a specified class none or all of which the acquiror acquired on the exchange), C is the fair market value immediately before the exchange of all the distributing corporation's outstanding shares (other than shares of a specified class none or all of which the acquiror acquired on the exchange, and shares to be redeemed, acquired or cancelled on the exercise of a statutory right of dissent), and D is the fair market value immediately before the distribution of all the shares the acquiror issued to the participant for shares of a specified class all of which the acquiror acquired on the exchange. Formula (subpara. (b)(iii)): peA x peRatioBC + peD, with B/C carried as one exact amount. Acquisition of control (s. 256) and statutory right of dissent are not encoded in this block (named gaps). French numbering: the French text numbers the English subparas. (b)(ii) and (b)(iii) as clauses b)(ii)(A) and (B) under one subpara. b)(ii) (« l’un des faits suivants se vérifie »); cross-references to this definition differ in consequence (see ITA-55-6).",
         conditions=[
             "para. (a): s. 51(1) or 86(1) applies, or would apply if the shares were capital property to the holder",
             "para. (a): the exchange did not result in an acquisition of control of the distributing corporation by any person or group of persons",
@@ -388,30 +433,30 @@ DATA = [
             "each paragraph requires the redemption or purchase for cancellation of all the shares it describes",
         ],
         quote="in relation to a distribution by a distributing corporation, means (a) a redemption or purchase for cancellation by the distributing corporation, as part of the reorganization in which the distribution was made,",
-        def_links=["ITA-55-1-DIST", "ITA-55-1-SCLASS", "ITA-248-SWOC"],
+        def_links=["ITA-55-1-DIST", "ITA-55-1-SCLASS", "ITA-248-SWOC", "ITA-248-PROP"],
     ),
     rule(
         "ITA-55-1-QP", "55(1)", "55", "definition", ACT,
-        "In s. 55, a “qualified person”, in relation to a distribution, is a person or partnership with whom the distributing corporation deals at arm's length at all times during the series of transactions or events that includes the distribution, if (a) at any time before the distribution, either (i) all the shares of each class of the distributing corporation that includes shares causing that person or partnership to be a specified shareholder of it (the “exchanged shares”) are, in the circumstances of para. (a) of “permitted exchange”, exchanged solely for shares of a specified class of the distributing corporation (the “new shares”), or (ii) the terms of all the exchanged shares are amended (the “amended shares”) and the amended shares are shares of a specified class; (b) immediately before the exchange or amendment, the exchanged shares are listed on a designated stock exchange; (c) immediately after, the new or amended shares are so listed; (d) the exchanged shares would be shares of a specified class if they were not convertible into or exchangeable for other shares; (e) the new or amended shares and the exchanged shares are non-voting for the election of the board of directors except on a failure or default under their terms; and (f) no holder of the new or amended shares is entitled on their redemption, cancellation or acquisition by the distributing corporation or a non-arm's length person to an amount (other than a premium for early redemption) greater than the fair market value of the consideration for which the exchanged shares were issued plus unpaid dividends on the new or amended shares. Arm's length (s. 251) and series of transactions (s. 248(10)) are not encoded in this block (named gaps). For this definition, “specified shareholder” is read as in s. 55(3.4) (ITA-55-3.4).",
+        "In s. 55, a “qualified person”, in relation to a distribution, is a person or partnership with whom the distributing corporation deals at arm's length at all times during the series of transactions or events that includes the distribution, if (a) at any time before the distribution, either (i) all the shares of each class of the distributing corporation that includes shares causing that person or partnership to be a specified shareholder of it (the “exchanged shares”) are, in the circumstances of para. (a) of “permitted exchange”, exchanged solely for shares of a specified class of the distributing corporation (the “new shares”), or (ii) the terms of all the exchanged shares are amended (the “amended shares”) and the amended shares are shares of a specified class; (b) immediately before the exchange or amendment, the exchanged shares are listed on a designated stock exchange; (c) immediately after, the new or amended shares are so listed; (d) the exchanged shares would be shares of a specified class if they were not convertible into or exchangeable for other shares; (e) the new or amended shares and the exchanged shares are non-voting for the election of the board of directors except on a failure or default under their terms; and (f) no holder of the new or amended shares is entitled on their redemption, cancellation or acquisition by the distributing corporation or a non-arm's length person to an amount (other than a premium for early redemption) greater than the fair market value of the consideration for which the exchanged shares were issued plus unpaid dividends on the new or amended shares. Arm's length (s. 251) and series of transactions (s. 248(10)) are not encoded in this block (named gaps). For this definition, “specified shareholder” is read as in s. 55(3.4) (ITA-55-3.4). Bilingual note on para. (e): the English requires the new or amended shares, and the exchanged shares, to be non-voting; the French pairs the exchanged shares with the amended shares as alternatives (« ni les actions échangées ou les actions modifiées, selon le cas, ni les nouvelles actions »), so on the amendment route the French does not separately require the pre-amendment shares to be non-voting. Recorded, not resolved.",
         conditions=[
             "the distributing corporation deals at arm's length with the person or partnership at all times during the series that includes the distribution",
             "all of paras. (a) to (f) are met",
         ],
         quote="in relation to a distribution, means a person or partnership with whom the distributing corporation deals at arm’s length at all times during the course of the series of transactions or events that includes the distribution if",
-        def_links=["ITA-55-1-DIST", "ITA-55-1-PEX", "ITA-55-1-SCLASS", "ITA-248-SPECSH", "ITA-248-DSE"],
+        def_links=["ITA-55-1-DIST", "ITA-55-1-PEX", "ITA-55-1-SCLASS", "ITA-248-SPECSH", "ITA-248-DSE", "ITA-248-DIVIDEND"],
     ),
     rule(
         "ITA-55-1-SIDT", "55(1)", "55", "definition", ACT,
         "In s. 55, the “safe-income determination time” for a transaction or event or a series of transactions or events is the earlier of (a) the time immediately after the earliest disposition or increase in interest described in any of subparas. 55(3)(a)(i) to (v) that resulted from the transaction, event or series, and (b) the time immediately before the earliest time that a dividend is paid as part of the transaction, event or series.",
         quote="for a transaction or event or a series of transactions or events means the time that is the earlier of",
-        def_links=["ITA-248-DISP"],
+        def_links=["ITA-248-DISP", "ITA-248-DIVIDEND"],
     ),
     rule(
         "ITA-55-1-SCLASS", "55(1)", "55", "definition", ACT,
         "In s. 55, a “specified class” is a class of shares of a distributing corporation where (a) the paid-up capital of the class immediately before the beginning of the series of transactions or events that includes a distribution by the distributing corporation was not less than the fair market value of the consideration for which the shares of the class then outstanding were issued; (b) neither the terms of the shares nor any agreement in respect of them make them convertible into or exchangeable for shares other than shares of a specified class or shares of a transferee corporation in relation to the distributing corporation; (c) no holder is entitled on redemption, cancellation or acquisition by the corporation or a non-arm's length person to an amount (other than a premium for early redemption) greater than the fair market value of the consideration for which the shares were issued plus unpaid dividends on them; and (d) the shares are non-voting for the election of the board of directors except on a failure or default under their terms.",
         conditions=["all of paras. (a) to (d) are met"],
         quote="means a class of shares of the capital stock of a distributing corporation where (a) the paid-up capital in respect of the class immediately before the beginning of the series of transactions or events that includes a distribution by the distributing corporation was not less than the fair market value of the consideration for which the shares of that class then outstanding were issued,",
-        def_links=["ITA-55-1-DIST", "ITA-248-PUC"],
+        def_links=["ITA-55-1-DIST", "ITA-248-PUC", "ITA-248-DIVIDEND"],
     ),
     rule(
         "ITA-55-1-SCORP", "55(1)", "55", "definition", ACT,
@@ -425,8 +470,11 @@ DATA = [
                  "a corporation that is formed by an amalgamation of two or more other corporations is deemed to be the same corporation as, and a continuation of, each of the other corporations",
                  "para. (e) deeming; the target is a subject matter."),
             edge("deeming", "the parent on a s. 88(1) winding-up, as the same corporation as the subsidiary, for paras. (c) and (d)",
-                 "the parent is deemed to be the same corporation as, and a continuation of, the subsidiary;",
-                 "para. (f) deeming; the target is a subject matter."),
+                 "and (f) where there has been a winding-up of a corporation to which subsection 88(1) applies, the parent is deemed to be the same corporation as, and a continuation of, the subsidiary",
+                 "para. (f) deeming; the target is a subject matter. The words begin at the paragraph letter so they occur once in s. 55 (s. 55(3.01)(c) has the same sentence)."),
+            edge("exception", "55(1)",
+                 "if that definition were read without reference to paragraph (a) and subparagraph (b)(ii) of that definition",
+                 "a read-without of the definition permitted exchange (ITA-55-1-PEX) for para. (b): only the participant-ownership test of subpara. (b)(i) and the subpara. (b)(iii) value test remain. French numbering: the French definition numbers the English subparas. (b)(ii) and (iii) as clauses b)(ii)(A) and (B), and this paragraph's French text disregards « la division b)(ii)(A) », the same test."),
         ],
         quote="in relation to a distribution means a distributing corporation (a) that is a public corporation or a specified wholly-owned corporation of a public corporation,",
         amounts=[("no_distribution_window_years", 3, 1)],
@@ -452,7 +500,7 @@ DATA = [
         ],
         overrides=[
             edge("notwithstanding", "any other provision of this Act",
-                 "notwithstanding any other provision of this Act",
+                 "notwithstanding any other provision of this Act, the amount of the dividend",
                  "the charge prevails over the rest of the Act, including the dividend deductions in s. 112 and 138(6); target outside the block."),
             edge("deeming", "the dividend amount, as not a dividend received by the dividend recipient",
                  "not to be a dividend received by the dividend recipient;",
@@ -465,7 +513,7 @@ DATA = [
                  "para. (c) deeming; the target is a subject matter."),
         ],
         quote="If this subsection applies to a taxable dividend received by a dividend recipient, notwithstanding any other provision of this Act, the amount of the dividend",
-        def_links=["ITA-248-TAXDIV", "ITA-248-DIVIDEND", "ITA-54-POD", "ITA-54-CP", "ITA-248-DISP"],
+        def_links=["ITA-248-TAXDIV", "ITA-248-DIVIDEND", "ITA-54-POD", "ITA-54-CP", "ITA-248-DISP", "ITA-55-2.2"],
     ),
     rule(
         "ITA-55-2.1", "55(2.1)", "55", "applicationGate", ACT,
@@ -483,16 +531,16 @@ DATA = [
                  "s. 55(2.1) gates the application of s. 55(2); the edge sits on s. 55(2.1) where the gating words appear."),
         ],
         quote="Subsection (2) applies to a taxable dividend received by a corporation resident in Canada (in subsections (2) to (2.2) and (2.4) referred to as the dividend recipient ) as part of a transaction or event or a series of transactions or events if",
-        def_links=["ITA-248-TAXDIV", "ITA-248-DIVIDEND", "ITA-55-1-SIDT", "ITA-248-CG", "ITA-54-CP", "ITA-248-COSTAMT", "ITA-248-DISP", "ITA-248-PROP"],
+        def_links=["ITA-248-TAXDIV", "ITA-248-DIVIDEND", "ITA-55-1-SIDT", "ITA-248-CG", "ITA-54-CP", "ITA-248-COSTAMT", "ITA-248-DISP", "ITA-248-PROP", "ITA-55-2.2"],
     ),
     rule(
         "ITA-55-2.2", "55(2.2)", "55", "definition", ACT,
         "For the purpose of applying s. 55(2), (2.1), (2.3) and (2.4), the amount of a stock dividend, and the dividend recipient's entitlement to a deduction under s. 112(1) or (2) or 138(6) in respect of that amount, are determined as if para. (b) of the definition “amount” in s. 248(1) read: in the case of a stock dividend paid by a corporation, the greater of (i) the amount by which the paid-up capital of the paying corporation is increased by reason of the payment of the dividend, and (ii) the fair market value of the share or shares issued as a stock dividend at the time of payment. Formula: greater(pucIncrease, fmvStockDividendShares).",
         conditions=["only for the purposes of s. 55(2), (2.1), (2.3) and (2.4)"],
         overrides=[
-            edge("exception", "paragraph (b) of the definition amount in subsection 248(1)",
+            edge("exception", "248(1)",
                  "are to be determined as if paragraph (b) of the definition amount in subsection 248(1) read as follows:",
-                 "a read-as: for these purposes the stock dividend amount is the greater of the paid-up capital increase and the fair market value of the shares issued, displacing para. (b) of “amount” (ITA-248-AMOUNT, encoded in summary). Target is a paragraph of a definition, not a rule provision, so it is not marked encoded."),
+                 "a read-as: for these purposes the stock dividend amount is the greater of the paid-up capital increase and the fair market value of the shares issued, displacing para. (b) of the definition amount (ITA-248-AMOUNT, provision 248(1)). Typed exception, as the house types a read-as that replaces another provision's words (the s. 118.6 read-as in ita-non-refundable-credits); s. 55(2.5) is typed deeming because it deems a value of a subject matter, not the text of a provision."),
         ],
         quote="For the purpose of applying subsections (2), (2.1), (2.3) and (2.4), the amount of a stock dividend and the dividend recipient’s entitlement to a deduction under subsection 112(1) or (2) or 138(6) in respect of the amount of that dividend are to be determined as if paragraph (b) of the definition",
         formula=greater(var("pucIncrease"), var("fmvStockDividendShares")),
@@ -529,7 +577,7 @@ DATA = [
         ],
         quote="the amount of the separate taxable dividend referred to in paragraph (a) is deemed to reduce the amount of the income earned or realized by any corporation",
         formula=sub(var("safeIncome"), lesser(var("stockDividendAmount"), var("safeIncome"))),
-        def_links=["ITA-55-2.3-A", "ITA-55-1-SIDT", "ITA-248-TAXDIV", "ITA-248-CG"],
+        def_links=["ITA-55-2.3-A", "ITA-55-1-SIDT", "ITA-248-TAXDIV", "ITA-248-CG", "ITA-55-2.2", "ITA-248-DIVIDEND"],
     ),
     rule(
         "ITA-55-2.4", "55(2.4)", "55", "applicationGate", ACT,
@@ -546,9 +594,12 @@ DATA = [
                  "s. 55(2.4) gates the application of s. 55(2.3); the edge sits on s. 55(2.4) where the gating words appear. The gate reaches both paragraphs of s. 55(2.3); this edge names para. (a) and the next names para. (b)."),
             edge("subjectTo", "55(2.3)(b)",
                  "Subsection (2.3) applies in respect of a stock dividend if"),
+            edge("exception", "55(2.1)",
+                 "if subsection (2.1) were read without reference to its paragraph (c)",
+                 "a read-without of s. 55(2.1)(c) (the safe-income test) for the hypothetical test in para. (c) only."),
         ],
         quote="Subsection (2.3) applies in respect of a stock dividend if (a) a dividend recipient holds a share upon which it receives the stock dividend;",
-        def_links=["ITA-248-STOCKDIV", "ITA-248-PUC"],
+        def_links=["ITA-248-STOCKDIV", "ITA-248-PUC", "ITA-55-2.2"],
     ),
     rule(
         "ITA-55-2.5", "55(2.5)", "55", "definition", ACT,
@@ -603,6 +654,7 @@ DATA = [
         "ITA-55-3.01-A", "55(3.01)(a)", "55", "definition", ACT,
         "For the purposes of para. 55(3)(a), an “unrelated person” is a person (other than the dividend recipient) to whom the dividend recipient is not related, or a partnership any member of which (other than the dividend recipient) is not related to the dividend recipient. Related persons (s. 251, as read under s. 55(5)(e)) are not encoded in this block (named gap).",
         quote="an unrelated person means a person (other than the dividend recipient) to whom the dividend recipient is not related or a partnership any member of which (other than the dividend recipient) is not related to the dividend recipient;",
+        def_links=["ITA-248-DIVIDEND"],
     ),
     rule(
         "ITA-55-3.01-B", "55(3.01)(b)", "55", "definition", ACT,
@@ -619,10 +671,10 @@ DATA = [
         "For the purposes of para. 55(3)(a), where there has been a winding-up of a corporation to which s. 88(1) applies, the parent is deemed to be the same corporation as, and a continuation of, the subsidiary. Section 88(1) is not encoded in this block (named gap).",
         overrides=[
             edge("deeming", "the parent on a s. 88(1) winding-up, as the same corporation as the subsidiary, for para. 55(3)(a)",
-                 "where there has been a winding-up of a corporation to which subsection 88(1) applies, the parent is deemed to be the same corporation as, and a continuation of, the subsidiary; (d)",
-                 "deeming; the target is a subject matter. The words run to the next paragraph letter so they are unique in the section text (s. 55(1) specified corporation (f) has the same sentence)."),
+                 "(c) where there has been a winding-up of a corporation to which subsection 88(1) applies, the parent is deemed to be the same corporation as, and a continuation of, the subsidiary;",
+                 "deeming; the target is a subject matter. The words begin at the paragraph letter so they occur once in s. 55 (the definition specified corporation (f) has the same sentence)."),
         ],
-        quote="where there has been a winding-up of a corporation to which subsection 88(1) applies, the parent is deemed to be the same corporation as, and a continuation of, the subsidiary; (d) proceeds of disposition",
+        quote="(c) where there has been a winding-up of a corporation to which subsection 88(1) applies, the parent is deemed to be the same corporation as, and a continuation of, the subsidiary;",
     ),
     rule(
         "ITA-55-3.01-D", "55(3.01)(d)", "55", "definition", ACT,
@@ -647,7 +699,7 @@ DATA = [
         ],
         overrides=[
             edge("notwithstanding", "any other provision of this Act",
-                 "notwithstanding any other provision of this Act, where a non-resident person disposes of a property",
+                 "notwithstanding any other provision of this Act, where",
                  "target outside the block."),
             edge("deeming", "the non-resident's disposition, as one for proceeds less than fair market value",
                  "the person is deemed to have disposed of the property for proceeds of disposition that are less than its fair market value",
@@ -669,6 +721,7 @@ DATA = [
                  "deeming; the target is a subject matter (an event's classification)."),
         ],
         quote="a significant increase in the total direct interest in a corporation that would, but for this paragraph, be described in subparagraph (3)(a)(ii) is deemed not to be described in that subparagraph",
+        def_links=["ITA-248-DIVIDEND"],
     ),
     rule(
         "ITA-55-3.01-G", "55(3.01)(g)", "55", "definition", ACT,
@@ -683,7 +736,7 @@ DATA = [
                  "deeming; the target is a subject matter (an event's classification)."),
         ],
         quote="a disposition of property that would, but for this paragraph, be described in subparagraph (3)(a)(i), or a significant increase in the total direct interest in a corporation that would, but for this paragraph, be described in subparagraph (3)(a)(ii), is deemed not to be described in those subparagraphs if",
-        def_links=["ITA-248-DISP", "ITA-248-PROP"],
+        def_links=["ITA-248-DISP", "ITA-248-PROP", "ITA-248-DIVIDEND"],
     ),
     rule(
         "ITA-55-3.01-H", "55(3.01)(h)", "55", "definition", ACT,
@@ -747,7 +800,7 @@ DATA = [
     ),
     rule(
         "ITA-55-3.1-C", "55(3.1)(c)", "55", "applicationGate", ACT,
-        "Notwithstanding s. 55(3), a dividend to which s. 55(2) would apply but for para. 55(3)(b) is not excluded from s. 55(2) where (c) the dividend was received by a transferee corporation from a distributing corporation that, immediately after the reorganization in which a distribution was made and the dividend received, was not related to the transferee corporation, and the total fair market value, at acquisition, of properties that (i) were acquired as part of the series by a person (other than the transferee corporation) not related to the transferee corporation, or who ceased to be related as part of the series, or by a partnership, otherwise than (A) by a disposition in the ordinary course of business or before the distribution solely for money or non-convertible indebtedness, (B) on a permitted acquisition, or (C) on an amalgamation of corporations related to each other immediately before it, and (ii) are properties (other than money, non-convertible indebtedness, shares of the transferee corporation, and property more than 10% of whose fair market value is attributable to such shares) that (A) the transferee corporation received on the distribution, (B) more than 10% of whose fair market value was, after the distribution and before the end of the series, attributable to clause (A) or (C) property, or (C) to which the fair market value of clause (A) property was at any time in the series wholly or partly attributable, is greater than 10% of the fair market value, at the time of the distribution, of all the property (other than money and non-convertible indebtedness) the transferee corporation received on the distribution. Section 55(3.5) (ITA-55-3.5) treats an amalgamation of related corporations as a continuation for this paragraph. “Ordinary course of business” is a case-law term (named gap).",
+        "Notwithstanding s. 55(3), a dividend to which s. 55(2) would apply but for para. 55(3)(b) is not excluded from s. 55(2) where (c) the dividend was received by a transferee corporation from a distributing corporation that, immediately after the reorganization in which a distribution was made and the dividend received, was not related to the transferee corporation, and the total fair market value, at acquisition, of properties that (i) were acquired as part of the series by a person (other than the transferee corporation) not related to the transferee corporation, or who ceased to be related as part of the series, or by a partnership, otherwise than (A) by a disposition in the ordinary course of business or before the distribution solely for money or non-convertible indebtedness, (B) on a permitted acquisition, or (C) on an amalgamation of corporations related to each other immediately before it, and (ii) are properties (other than money, non-convertible indebtedness, shares of the transferee corporation, and property more than 10% of whose fair market value is attributable to such shares) that (A) the transferee corporation received on the distribution, (B) more than 10% of whose fair market value was, after the distribution and before the end of the series, attributable to clause (A) or (C) property (other than money and non-convertible indebtedness), or (C) to which the fair market value of clause (A) property was at any time in the series wholly or partly attributable, is greater than 10% of the fair market value, at the time of the distribution, of all the property (other than money and non-convertible indebtedness) the transferee corporation received on the distribution. Section 55(3.5) (ITA-55-3.5) treats an amalgamation of related corporations as a continuation for this paragraph. “Ordinary course of business” is a case-law term (named gap).",
         conditions=[
             "the dividend is one to which s. 55(2) would apply but for para. 55(3)(b)",
             "the distributing corporation was not related to the transferee corporation immediately after the reorganization",
@@ -763,7 +816,7 @@ DATA = [
     ),
     rule(
         "ITA-55-3.1-D", "55(3.1)(d)", "55", "applicationGate", ACT,
-        "Notwithstanding s. 55(3), a dividend to which s. 55(2) would apply but for para. 55(3)(b) is not excluded from s. 55(2) where (d) the dividend was received by a distributing corporation that, immediately after the reorganization in which a distribution was made and the dividend received, was not related to the transferee corporation that paid the dividend, and the total fair market value, at acquisition, of properties that (i) were acquired as part of the series by a person (other than the distributing corporation) not related to the distributing corporation, or who ceased to be related as part of the series, or by a partnership, otherwise than (A) by a disposition in the ordinary course of business or before the distribution solely for money or non-convertible indebtedness, (B) on a permitted acquisition, or (C) on an amalgamation of corporations related to each other immediately before it, and (ii) are properties (other than money, non-convertible indebtedness, shares of the distributing corporation, and property more than 10% of whose fair market value is attributable to such shares) that (A) the distributing corporation owned immediately before the distribution and did not dispose of on it, (B) more than 10% of whose fair market value was, after the distribution and before the end of the series, attributable to clause (A) or (C) property, or (C) to which the fair market value of clause (A) property was at any time in the series wholly or partly attributable, is greater than 10% of the fair market value, at the time of the distribution, of all the property (other than money and non-convertible indebtedness) the distributing corporation owned immediately before that time and did not dispose of on the distribution. Section 55(3.5) (ITA-55-3.5) applies to this paragraph as to para. (c).",
+        "Notwithstanding s. 55(3), a dividend to which s. 55(2) would apply but for para. 55(3)(b) is not excluded from s. 55(2) where (d) the dividend was received by a distributing corporation that, immediately after the reorganization in which a distribution was made and the dividend received, was not related to the transferee corporation that paid the dividend, and the total fair market value, at acquisition, of properties that (i) were acquired as part of the series by a person (other than the distributing corporation) not related to the distributing corporation, or who ceased to be related as part of the series, or by a partnership, otherwise than (A) by a disposition in the ordinary course of business or before the distribution solely for money or non-convertible indebtedness, (B) on a permitted acquisition, or (C) on an amalgamation of corporations related to each other immediately before it, and (ii) are properties (other than money, non-convertible indebtedness, shares of the distributing corporation, and property more than 10% of whose fair market value is attributable to such shares) that (A) the distributing corporation owned immediately before the distribution and did not dispose of on it, (B) more than 10% of whose fair market value was, after the distribution and before the end of the series, attributable to clause (A) or (C) property (other than money and non-convertible indebtedness), or (C) to which the fair market value of clause (A) property was at any time in the series wholly or partly attributable, is greater than 10% of the fair market value, at the time of the distribution, of all the property (other than money and non-convertible indebtedness) the distributing corporation owned immediately before that time and did not dispose of on the distribution. Section 55(3.5) (ITA-55-3.5) applies to this paragraph as to para. (c).",
         conditions=[
             "the dividend is one to which s. 55(2) would apply but for para. 55(3)(b)",
             "the distributing corporation was not related to the paying transferee corporation immediately after the reorganization",
@@ -782,9 +835,9 @@ DATA = [
         "For the purpose of para. 55(3.1)(b), (a) in determining whether the vendor in subpara. 55(3.1)(b)(i) is at any time a specified shareholder of a transferee or distributing corporation, the references in the definition “specified shareholder” in s. 248(1) to “taxpayer” are read as “person or partnership”.",
         conditions=["only for para. 55(3.1)(b), and only for the vendor in subpara. (i)"],
         overrides=[
-            edge("exception", "the definition specified shareholder in subsection 248(1)",
+            edge("exception", "248(1)",
                  "the references in the definition specified shareholder in subsection 248(1) to “taxpayer” shall be read as “person or partnership”;",
-                 "a read-as of the s. 248(1) definition (ITA-248-SPECSH); the target is one definition among many under the provision 248(1), so the edge names the definition and is not marked encoded."),
+                 "a read-as of the s. 248(1) definition (ITA-248-SPECSH); the target is one definition among many under the provision 248(1), so the edge names the provision 248(1), which resolves to the s. 248(1) definition rules of this slice."),
         ],
         quote="in determining whether the vendor referred to in subparagraph 55(3.1)(b)(i) is at any time a specified shareholder of a transferee corporation or of a distributing corporation,",
         def_links=["ITA-248-SPECSH"],
@@ -877,24 +930,24 @@ DATA = [
     ),
     rule(
         "ITA-55-3.3", "55(3.3)", "55", "definition", ACT,
-        "In determining whether a person is a specified shareholder of a corporation for the purposes of subpara. 55(3.1)(b)(i) and para. 55(3.2)(h), the reference in the definition “specified shareholder” in s. 248(1) to “or of any other corporation that is related to the corporation” is read as “or of any other corporation that is related to the corporation and that has a significant direct or indirect interest in any issued shares of the capital stock of the corporation”.",
+        "In determining whether a person is a specified shareholder of a corporation for the purposes of subpara. 55(3.1)(b)(i) and para. 55(3.2)(h), the reference in the definition “specified shareholder” in s. 248(1) to “or of any other corporation that is related to the corporation” is read as “or of any other corporation that is related to the corporation and that has a significant direct or indirect interest in any issued shares of the capital stock of the corporation”. See the bilingual note on ITA-55-3.4: in French the passage this subsection replaces is also inside the passage s. 55(3.4) replaces.",
         conditions=["only for subpara. 55(3.1)(b)(i) and para. 55(3.2)(h)"],
         overrides=[
-            edge("exception", "the definition specified shareholder in subsection 248(1)",
+            edge("exception", "248(1)",
                  "the reference in the definition specified shareholder in subsection 248(1) to “or of any other corporation that is related to the corporation” shall be read as",
-                 "a read-as narrowing the related-corporation limb of ITA-248-SPECSH; not marked encoded (one definition among many under 248(1))."),
+                 "a read-as narrowing the related-corporation limb of ITA-248-SPECSH; the target is the provision 248(1), which resolves to the s. 248(1) definition rules of this slice."),
         ],
         quote="In determining whether a person is a specified shareholder of a corporation for the purposes of subparagraph 55(3.1)(b)(i) and paragraph 55(3.2)(h),",
         def_links=["ITA-248-SPECSH"],
     ),
     rule(
         "ITA-55-3.4", "55(3.4)", "55", "definition", ACT,
-        "In determining whether a person is a specified shareholder of a corporation for the purposes of the definition “qualified person” in s. 55(1), subpara. 55(3.1)(b)(i) and para. 55(3.2)(h) as it applies for subpara. 55(3.1)(b)(iii), the reference in the definition “specified shareholder” in s. 248(1) to “not less than 10% of the issued shares of any class of the capital stock of the corporation” is read as that phrase followed by “other than shares of a specified class (within the meaning of subsection 55(1))”.",
+        "In determining whether a person is a specified shareholder of a corporation for the purposes of the definition “qualified person” in s. 55(1), subpara. 55(3.1)(b)(i) and para. 55(3.2)(h) as it applies for subpara. 55(3.1)(b)(iii), the reference in the definition “specified shareholder” in s. 248(1) to “not less than 10% of the issued shares of any class of the capital stock of the corporation” is read as that phrase followed by “other than shares of a specified class (within the meaning of subsection 55(1))”. Bilingual note: the French text replaces a longer passage, « au moins 10 % des actions émises d’une catégorie donnée du capital-actions de la société ou de toute autre société qui est liée à celle-ci », with one ending « et de toute autre société qui est liée à cette société »: “or” becomes « et », and the replaced French passage overlaps the passage s. 55(3.3) replaces (« ou de toute autre société qui est liée à celle-ci »), so in French the two read-as rules collide where both apply (subpara. 55(3.1)(b)(i), and para. 55(3.2)(h) as it applies for subpara. 55(3.1)(b)(iii)); in English they change separate phrases and stack. Recorded, not resolved.",
         conditions=["only for the definition qualified person, subpara. 55(3.1)(b)(i), and para. 55(3.2)(h) as it applies for subpara. 55(3.1)(b)(iii)"],
         overrides=[
-            edge("exception", "the definition specified shareholder in subsection 248(1)",
+            edge("exception", "248(1)",
                  "in the definition specified shareholder in subsection 248(1) is to be read as",
-                 "a read-as excluding specified-class shares from the 10% count of ITA-248-SPECSH; not marked encoded (one definition among many under 248(1))."),
+                 "a read-as excluding specified-class shares from the 10% count of ITA-248-SPECSH; the target is the provision 248(1), which resolves to the s. 248(1) definition rules of this slice."),
         ],
         quote="In determining whether a person is a specified shareholder of a corporation for the purposes of the definition qualified person in subsection (1), subparagraph (3.1)(b)(i) and paragraph (3.2)(h) as it applies for the purpose of subparagraph (3.1)(b)(iii),",
         amounts=[("ownership_fraction", 1, 10)],
@@ -906,7 +959,7 @@ DATA = [
         conditions=["the predecessor corporations were related to each other immediately before the amalgamation"],
         overrides=[
             edge("deeming", "a corporation formed by amalgamation of related corporations, as the same corporation as each predecessor, for paras. 55(3.1)(c) and (d)",
-                 "that were related to each other immediately before the amalgamation, is deemed to be the same corporation as, and a continuation of, each of the predecessor corporations.",
+                 "is deemed to be the same corporation as, and a continuation of, each of the predecessor corporations.",
                  "deeming; the target is a subject matter."),
         ],
         quote="For the purposes of paragraphs (3.1)(c) and (d), a corporation formed by an amalgamation of two or more corporations",
@@ -992,6 +1045,9 @@ DATA = [
             edge("deeming", "the income earned or realized by a foreign affiliate for the period",
                  "for a period ending at a time when the affiliate was a foreign affiliate of another corporation is deemed to be the lesser of",
                  "deeming of a computed quantity; the target is a subject matter."),
+            edge("exception", "Income Tax Regulations s. 5905(5.6)",
+                 "if the Income Tax Regulations were read without reference to their subsection 5905(5.6)",
+                 "a read-without in subpara. (i); target outside the statute (the Regulations)."),
         ],
         quote="for a period ending at a time when the affiliate was a foreign affiliate of another corporation is deemed to be the lesser of",
         formula=lesser(var("taxFreeSurplusBalance"), var("fmvAffiliateShares")),
@@ -1097,7 +1153,7 @@ DATA = [
     # =====================================================================
     rule(
         "ITA-55-6", "55(6)", "55", "definition", ACT,
-        "A share (the “reorganization share”) is deemed, for the purposes of s. 116(6) and the definition “taxable Canadian property” in s. 248(1), to be listed on a designated stock exchange if (a) a dividend to which s. 55(2) does not apply because of para. 55(3)(b) is received in the course of a reorganization; (b) in contemplation of the reorganization (i) the reorganization share is issued to a taxpayer by a public corporation in exchange for another share of that corporation (the “old share”) owned by the taxpayer, and (ii) the taxpayer exchanges the reorganization share for a share of another public corporation (the “new share”) in an exchange that would be a permitted exchange if that definition were read without para. (a) and subpara. (b)(ii); (c) immediately before the exchange, the old share (i) is listed on a designated stock exchange and (ii) is not taxable Canadian property of the taxpayer; and (d) the new share is listed on a designated stock exchange. Section 116(6) is not encoded in this block (named gap).",
+        "A share (the “reorganization share”) is deemed, for the purposes of s. 116(6) and the definition “taxable Canadian property” in s. 248(1), to be listed on a designated stock exchange if (a) a dividend to which s. 55(2) does not apply because of para. 55(3)(b) is received in the course of a reorganization; (b) in contemplation of the reorganization (i) the reorganization share is issued to a taxpayer by a public corporation in exchange for another share of that corporation (the “old share”) owned by the taxpayer, and (ii) the taxpayer exchanges the reorganization share for a share of another public corporation (the “new share”) in an exchange that would be a permitted exchange if that definition were read without para. (a) and subpara. (b)(ii); (c) immediately before the exchange, the old share (i) is listed on a designated stock exchange and (ii) is not taxable Canadian property of the taxpayer; and (d) the new share is listed on a designated stock exchange. Section 116(6) is not encoded in this block (named gap). Bilingual note on para. (b)(ii): the English disregards para. (a) and subpara. (b)(ii) of the definition permitted exchange, the ownership alternative only, so the subpara. (b)(iii) value test still applies; the French definition numbers those two alternatives as clauses b)(ii)(A) and (B), and the French para. (b)(ii) disregards « son sous-alinéa b)(ii) » whole, both alternatives, leaving only b)(i). The French definition société déterminée b) disregards only « la division b)(ii)(A) », matching the English. The French s. 55(6) is wider than the English. Recorded, not resolved.",
         conditions=[
             "all of paras. (a) to (d) are met",
             "only for the purposes of s. 116(6) and the definition taxable Canadian property",
@@ -1106,6 +1162,9 @@ DATA = [
             edge("deeming", "the reorganization share, as listed on a designated stock exchange",
                  "is deemed, for the purposes of subsection 116(6) and the definition taxable Canadian property in subsection 248(1), to be listed on a designated stock exchange if",
                  "deeming; the target is a subject matter."),
+            edge("exception", "55(1)",
+                 "if the definition permitted exchange were read without reference to paragraph (a) and subparagraph (b)(ii) of that definition",
+                 "a read-without of the definition permitted exchange (ITA-55-1-PEX) for para. (b)(ii); see the bilingual note in the statement."),
         ],
         quote="is deemed, for the purposes of subsection 116(6) and the definition taxable Canadian property in subsection 248(1), to be listed on a designated stock exchange if",
         def_links=["ITA-248-TCP", "ITA-248-DSE", "ITA-248-PUBCORP", "ITA-55-1-PEX", "ITA-248-DIVIDEND"],

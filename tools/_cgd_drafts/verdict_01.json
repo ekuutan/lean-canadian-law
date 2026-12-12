@@ -1,0 +1,232 @@
+{
+  "reader": "Claude Opus 5.5 (claude-opus-5-5)",
+  "date": "2026-12-11",
+  "rulesJudged": 79,
+  "findings": [
+    {
+      "id": "ITA-248-SPECSH",
+      "field": "statement",
+      "severity": "error",
+      "problem": "Statement says 'Paras. (a) to (d) of the definition deem ownership ... and deem certain individuals specified shareholders'. The definition has five paragraphs; para. (e) ('notwithstanding paragraph (b), where a beneficiary's share of the income or capital of the trust depends on the exercise by any person of, or the failure by any person to exercise, any discretionary power, the beneficiary shall be deemed to own each share of the capital stock of a corporation owned at that time by the trust') is omitted and the paragraph range is mis-cited.",
+      "fix": "Replace 'Paras. (a) to (d)' with 'Paras. (a) to (e)' and add: '(e), notwithstanding (b), deems a beneficiary of a discretionary trust to own each share owned by the trust'."
+    },
+    {
+      "id": "ITA-248-SPECSH",
+      "field": "overrides",
+      "severity": "error",
+      "problem": "No override edges, though the definition deems five times ('(a) a taxpayer shall be deemed to own', '(b) each beneficiary of a trust shall be deemed to own', '(c) each member of a partnership shall be deemed to own', '(d) ... shall be deemed to be a specified shareholder of the corporation', '(e) ... the beneficiary shall be deemed to own') and para. (e) opens 'notwithstanding paragraph (b)'. s. 55(3.2)(a), (3.3), (3.4) and (5)(e) all operate on this definition, so the deemed-ownership rules are load-bearing.",
+      "fix": "Add five deeming edges (targets: shares owned by a non-arm's length person; trust shares pro rata to beneficial interest FMV; partnership shares pro rata to member interest FMV; service individual as specified shareholder; discretionary-trust shares) with the verbatim deeming words, and a notwithstanding edge, words 'notwithstanding paragraph (b)', target 'para. (b) of the definition specified shareholder' (248(1))."
+    },
+    {
+      "id": "ITA-248-AMOUNT",
+      "field": "overrides",
+      "severity": "error",
+      "problem": "Para. (a) reads 'notwithstanding paragraph (b), in any case where subsection 112(2.1) ... applies to a stock dividend, the amount of the stock dividend is the greater of ...'. No notwithstanding edge is recorded, although para. (b) is exactly the paragraph s. 55(2.2) re-reads, so the (a)-over-(b) priority matters to this block.",
+      "fix": "Add {kind: notwithstanding, target: 'para. (b) of the definition amount in s. 248(1)' (provision 248(1)), words: 'notwithstanding paragraph (b)', note: 'para. (a) prevails over para. (b) for stock dividends to which s. 112(2.1), (2.2), (2.4), 187.2, 187.3, 258(3) or (5) applies'}."
+    },
+    {
+      "id": "ITA-248-STOCKDIV",
+      "field": "overrides",
+      "severity": "minor",
+      "problem": "The definition reads 'any dividend (determined without reference to the definition dividend in this subsection)'; a read-without needs an edge and none is recorded (the draft records read-withouts as exception edges elsewhere, e.g. ITA-55-3.01-D, ITA-55-5-E-IV).",
+      "fix": "Add {kind: exception, target: '248(1)' (definition dividend, ITA-248-DIVIDEND), words: 'determined without reference to the definition dividend in this subsection'}."
+    },
+    {
+      "id": "ITA-248-TCP",
+      "field": "statement",
+      "severity": "error",
+      "problem": "Statement says TCP is property 'described in paras. (a) to (e)'. The definition runs to para. (f) ('an option in respect of, or an interest in, or for civil law a right in, a property described in any of paragraphs (a) to (e)') and then 'for the purposes of section 2, subsection 107(2.001) and sections 128.1 and 150, and for the purpose of applying paragraphs 85(1)(i) and 97(2)(c) ... includes (g) to (k)'. The para. (d) summary also drops '(other than a unit of a mutual fund trust or an income interest in a trust resident in Canada)' and the look-through carve-out, so it is wider than the text. Para. (e) (listed shares: 25% non-arm's length ownership and >50% FMV test), the branch a s. 55(6) deemed-listed share falls into, is not described at all.",
+      "fix": "Change to 'described in paras. (a) to (f), with paras. (g) to (k) added for ss. 2, 107(2.001), 128.1, 150 and 85(1)(i)/97(2)(c)'; in the (d) summary add the trust-unit and income-interest exclusion; add one clause for (e): a listed share, mutual fund corporation share or mutual fund trust unit is TCP only if, within 60 months, 25% or more was owned by the taxpayer and non-arm's length persons/partnerships and more than 50% of its FMV derived from (d)(i)-(iv) property."
+    },
+    {
+      "id": "ITA-248-TCP",
+      "field": "defLinks",
+      "severity": "minor",
+      "problem": "Para. (b)(ii) uses 'non-resident' and the chapeau uses 'property'; both have encoded definitions (ITA-248-NONRES, ITA-248-PROP) but are not linked.",
+      "fix": "Add ITA-248-NONRES and ITA-248-PROP to defLinks."
+    },
+    {
+      "id": "ITA-248-REGCHAR",
+      "field": "statement",
+      "severity": "error",
+      "problem": "Statement omits two conditions the text states: para. (b) requires a division 'that receives donations on its own behalf', and the closing words require that the organization 'has applied to the Minister in prescribed form for registration'. It adds 'whose registration has not been revoked', which is not in the text ('that is at that time registered').",
+      "fix": "Rewrite the tail: '(b) ... that is resident in Canada, was created or established in Canada and receives donations on its own behalf; in either case, that has applied to the Minister in prescribed form for registration and is at that time registered as a charitable organization, private foundation or public foundation.' Drop 'whose registration has not been revoked'. Add both as conditions."
+    },
+    {
+      "id": "ITA-248-PERSTRUST",
+      "field": "defLinks",
+      "severity": "minor",
+      "problem": "Para. (b)(ii) uses 'property' and 'disposition' ('transfer, assignment or other disposition of property'); ITA-248-PROP and ITA-248-DISP are encoded but not linked.",
+      "fix": "Add ITA-248-PROP and ITA-248-DISP."
+    },
+    {
+      "id": "ITA-54-ET",
+      "field": "overrides",
+      "severity": "minor",
+      "problem": "Two counterfactual computations carry no edge: A(a) 'computed without reference to subsection 66.3(3)' and A(b) 'computed as if subparagraph 53(1)(e)(vii.1) and clauses 53(2)(c)(ii)(C) and (D) did not apply'. The draft records equivalent read-withouts as edges elsewhere (ITA-55-3.01-D, ITA-55-5-E-IV).",
+      "fix": "Add exception edges: target '66.3(3)', words 'computed without reference to subsection 66.3(3)'; targets '53(1)(e)(vii.1)' and '53(2)(c)(ii)(C) and (D)', words 'computed as if subparagraph 53(1)(e)(vii.1) and clauses 53(2)(c)(ii)(C) and (D) did not apply'; all targetEncoded false."
+    },
+    {
+      "id": "ITA-54-ET",
+      "field": "french",
+      "severity": "minor",
+      "problem": "A(b)(iii): English 'more than 50% of the fair market value of the assets of the partnership'; French 'plus de 50 % de la valeur marchande des actifs' (no 'juste'). Not recorded. (A(b)(i)(B) 'on or after August 16, 2011' vs 'apres le 15 aout 2011' is equivalent.)",
+      "fix": "Record in the statement: 'FR A(b)(iii) says valeur marchande, not juste valeur marchande; read as fair market value (cf. FTSCP (b)).'"
+    },
+    {
+      "id": "ITA-54-SP",
+      "field": "french",
+      "severity": "error",
+      "problem": "The bilingual record says 'the French text reaches options of any depth only through its second limb'. That is wrong: 'une option sur une telle option' reaches only an option on an option to acquire (a)-(c) property (depth two). The English recursion ('an option to acquire specified property of the taxpayer') reaches options of any depth. The record's other point (the English text requires the optioned property to be the taxpayer's own capital property; the French requires only a property described in (a), (b) or (c)) is correct.",
+      "fix": "Replace that sentence with: 'The French text stops at an option on such an option (two levels); the English recursion reaches options of any depth. The English text also requires the optioned property to be specified property (capital property) of the taxpayer; the French requires only that it be property described in para. (a), (b) or (c).'"
+    },
+    {
+      "id": "ITA-55-1-QP",
+      "field": "french",
+      "severity": "minor",
+      "problem": "Para. (e): English 'the new shares or the amended shares, as the case may be, and the exchanged shares are non-voting', so the exchanged shares must always be non-voting. French 'ni les actions echangees ou les actions modifiees, selon le cas, ni les nouvelles actions' pairs exchanged/amended as alternatives, so on the amendment route the pre-amendment shares need not be non-voting. Not recorded.",
+      "fix": "Add a bilingual note to the statement recording the different pairing in para. (e)."
+    },
+    {
+      "id": "ITA-55-1-QP",
+      "field": "defLinks",
+      "severity": "minor",
+      "problem": "Para. (f) uses 'unpaid dividends on the new shares'; ITA-248-DIVIDEND is not linked.",
+      "fix": "Add ITA-248-DIVIDEND."
+    },
+    {
+      "id": "ITA-55-1-SCLASS",
+      "field": "defLinks",
+      "severity": "minor",
+      "problem": "Para. (c) uses 'the amount of any unpaid dividends on the shares'; ITA-248-DIVIDEND not linked.",
+      "fix": "Add ITA-248-DIVIDEND."
+    },
+    {
+      "id": "ITA-55-1-SIDT",
+      "field": "defLinks",
+      "severity": "minor",
+      "problem": "Para. (b) uses 'the earliest time that a dividend is paid'; ITA-248-DIVIDEND not linked.",
+      "fix": "Add ITA-248-DIVIDEND."
+    },
+    {
+      "id": "ITA-55-1-PRED",
+      "field": "defLinks",
+      "severity": "minor",
+      "problem": "Para. (b) uses 'the transfer of property received by the transferee corporation'; ITA-248-PROP not linked.",
+      "fix": "Add ITA-248-PROP."
+    },
+    {
+      "id": "ITA-55-1-SCORP",
+      "field": "overrides",
+      "severity": "minor",
+      "problem": "Para. (b) applies 'the definition permitted exchange ... if that definition were read without reference to paragraph (a) and subparagraph (b)(ii) of that definition'. This read-without of an encoded rule (ITA-55-1-PEX) has no edge.",
+      "fix": "Add {kind: exception, target: '55(1)' (permitted exchange paras. (a) and (b)(ii), ITA-55-1-PEX), words: 'if that definition were read without reference to paragraph (a) and subparagraph (b)(ii) of that definition'}."
+    },
+    {
+      "id": "ITA-55-1-SCORP",
+      "field": "overrides",
+      "severity": "minor",
+      "problem": "The para. (f) deeming words 'the parent is deemed to be the same corporation as, and a continuation of, the subsidiary;' occur twice in s. 55 (also in s. 55(3.01)(c)), so the edge cannot be placed on its provision by substring check. The draft lengthened the 3.01(c) words for this reason but not these.",
+      "fix": "Use words 'and (f) where there has been a winding-up of a corporation to which subsection 88(1) applies, the parent is deemed to be the same corporation as, and a continuation of, the subsidiary', which occur once."
+    },
+    {
+      "id": "ITA-55-2",
+      "field": "overrides",
+      "severity": "minor",
+      "problem": "Notwithstanding edge words 'notwithstanding any other provision of this Act' occur twice in s. 55 (also s. 55(3.01)(e)); the edge is not uniquely anchored to s. 55(2).",
+      "fix": "Use words 'notwithstanding any other provision of this Act, the amount of the dividend' (unique); ITA-55-3.01-E can then shorten its words to 'notwithstanding any other provision of this Act, where'."
+    },
+    {
+      "id": "ITA-55-2.2",
+      "field": "overrides",
+      "severity": "minor",
+      "problem": "'are to be determined as if paragraph (b) of the definition amount in subsection 248(1) read as follows' is an as-if/read-as, which the block elsewhere carries as a deeming (ITA-55-2.5, same 'is to be determined as if' form); here it is typed exception. targetEncoded is false although ITA-248-AMOUNT (provision 248(1)) is in the slice, whereas ITA-55-3.02's read-as of one 55(1) definition targets '55(1)' and is marked encoded. Same inconsistency on ITA-55-3.2-A, -3.3, -3.4 (target named as a definition, not '248(1)').",
+      "fix": "Make the edge kind deeming (or record why exception) and target '248(1)' so the checker computes targetEncoded; apply the same target form to ITA-55-3.2-A, ITA-55-3.3, ITA-55-3.4."
+    },
+    {
+      "id": "ITA-55-2.4",
+      "field": "overrides",
+      "severity": "minor",
+      "problem": "Para. (c): 'subsection (2) would apply to the dividend if subsection (2.1) were read without reference to its paragraph (c)'. This read-without of an encoded rule (ITA-55-2.1) has no edge.",
+      "fix": "Add {kind: exception, target: '55(2.1)', words: 'if subsection (2.1) were read without reference to its paragraph (c)', note: 'hypothetical test only; safe-income test disregarded'}."
+    },
+    {
+      "id": "ITA-55-3.01-C",
+      "field": "quote",
+      "severity": "minor",
+      "problem": "The quote and edge words run past the end of para. (c) into para. (d) ('...the subsidiary; (d) proceeds of disposition'). Part of the quote is from the wrong paragraph.",
+      "fix": "Quote 'where there has been a winding-up of a corporation to which subsection 88(1) applies, the parent is deemed to be the same corporation as, and a continuation of, the subsidiary;' with the preceding '(c) ' for uniqueness ('(c) where there has been a winding-up'), and use the same anchoring for the edge words."
+    },
+    {
+      "id": "ITA-55-3.01-E",
+      "field": "overrides",
+      "severity": "minor",
+      "problem": "Notwithstanding edge words include non-override words ('notwithstanding any other provision of this Act, where a non-resident person disposes of a property'). The words should be the override words.",
+      "fix": "After fixing the ITA-55-2 anchor, use 'notwithstanding any other provision of this Act, where' or, if uniqueness allows, the bare override words."
+    },
+    {
+      "id": "ITA-55-3.1-C",
+      "field": "statement",
+      "severity": "minor",
+      "problem": "Clause (ii)(B) reads 'more than 10% of the fair market value of which was ... attributable to property (other than money and indebtedness that is not convertible into other property) described in clause 55(3.1)(c)(ii)(A) or (C)'. The statement drops the parenthetical exclusion, which widens the clause.",
+      "fix": "Insert '(other than money and non-convertible indebtedness)' after 'attributable to' in the (ii)(B) summary."
+    },
+    {
+      "id": "ITA-55-3.1-D",
+      "field": "statement",
+      "severity": "minor",
+      "problem": "Same omission as para. (c): clause (ii)(B) 'attributable to property (other than money and indebtedness that is not convertible into other property) described in clause 55(3.1)(d)(ii)(A) or (C)'; the statement drops the exclusion.",
+      "fix": "Insert '(other than money and non-convertible indebtedness)' in the (ii)(B) summary."
+    },
+    {
+      "id": "ITA-55-3.4",
+      "field": "french",
+      "severity": "error",
+      "problem": "English replaces only 'not less than 10% of the issued shares of any class of the capital stock of the corporation' with the same words plus ', other than shares of a specified class', leaving '...or of any other corporation that is related to the corporation' intact. French replaces the longer passage 'au moins 10 % ... de la societe ou de toute autre societe qui est liee a celle-ci' with '... sauf des actions d'une categorie exclue au sens du paragraphe 55(1), et de toute autre societe qui est liee a cette societe'. So (1) 'or' becomes 'et', and (2) the French replaced passage overlaps the passage that s. 55(3.3) rewrites ('ou de toute autre societe qui est liee a celle-ci'), so in French the two read-as rules collide where both apply (subpara. (3.1)(b)(i); para. (3.2)(h) as it applies for (3.1)(b)(iii)). In English they modify disjoint phrases and stack. Not recorded.",
+      "fix": "Add a bilingual note to ITA-55-3.4 (and a pointer on ITA-55-3.3) recording the 'ou'/'et' change and the overlapping replaced passage in the French text. Recorded, not resolved."
+    },
+    {
+      "id": "ITA-55-3.5",
+      "field": "overrides",
+      "severity": "minor",
+      "problem": "Deeming edge words start with the condition ('that were related to each other immediately before the amalgamation, is deemed ...') rather than the deeming words.",
+      "fix": "Use words 'is deemed to be the same corporation as, and a continuation of, each of the predecessor corporations' (unique in s. 55: s. 55(3.2)(b) says 'shall be deemed')."
+    },
+    {
+      "id": "ITA-55-5-D",
+      "field": "overrides",
+      "severity": "minor",
+      "problem": "Subpara. (i): 'if the Income Tax Regulations were read without reference to their subsection 5905(5.6)'. This read-without is in conditions only, with no edge.",
+      "fix": "Add {kind: exception, target: 'Income Tax Regulations s. 5905(5.6)', words: 'if the Income Tax Regulations were read without reference to their subsection 5905(5.6)', targetEncoded: false}."
+    },
+    {
+      "id": "ITA-55-6",
+      "field": "overrides",
+      "severity": "minor",
+      "problem": "Para. (b)(ii): 'would be a permitted exchange if the definition permitted exchange were read without reference to paragraph (a) and subparagraph (b)(ii) of that definition'. This read-without of ITA-55-1-PEX has no edge.",
+      "fix": "Add {kind: exception, target: '55(1)' (ITA-55-1-PEX), words: 'if the definition permitted exchange were read without reference to paragraph (a) and subparagraph (b)(ii) of that definition'}."
+    },
+    {
+      "id": "ITA-55-6",
+      "field": "french",
+      "severity": "error",
+      "problem": "English para. (b)(ii) disregards PEX para. (a) and subpara. (b)(ii), the ownership alternative, so the (b)(iii) formula test still applies. The French PEX numbers the two alternatives as clauses b)(ii)(A) and (B), and French s. 55(6)b)(ii) says 'compte tenu ni de son alinea a) ni de son sous-alinea b)(ii)'. That drops both alternatives, the formula test included, and leaves only b)(i). The French 'societe determinee' (b) correctly says 'division b)(ii)(A)', so the French 55(6) cross-reference is wider than the English. Not recorded.",
+      "fix": "Record in ITA-55-6 (with a pointer on ITA-55-1-PEX): 'EN disregards only the ownership alternative (b)(ii); FR disregards sous-alinea b)(ii) entire, both clause (A) ownership and clause (B) formula, leaving only b)(i). Contrast FR societe determinee b): division b)(ii)(A). Recorded, not resolved.'"
+    }
+  ],
+  "correctionsByField": {
+    "kind": 0,
+    "actor": 0,
+    "statement": 5,
+    "conditions": 0,
+    "overrides": 13,
+    "formula": 0,
+    "amounts": 0,
+    "defLinks": 6,
+    "quote": 1,
+    "french": 5,
+    "coverage": 0
+  },
+  "rulesWithNoFinding": 55,
+  "summary": "All 79 rules have the right kind. 55(2.1), (2.4) and (3.1)(a)-(d) are correctly applicationGate with subjectTo edges on the gate; 55(3)(a)/(b) take a real class of dividends out of the 55(2) deeming, so exemption is correct. All typed formulas match the text: lesser/greater direction, 'if any' floors as excess, the s. 257 floor on exemption threshold A - B, and the 1/2 and 1/3 fractions in 55(5)(b). Every quote and every edge's words are verbatim, and the deemings in s. 54.2 and s. 55 are each carried by an edge. The errors are in the s. 248(1) re-encodings: specified shareholder (paras. mis-cited as (a)-(d), five deemings and a notwithstanding without edges), amount (no notwithstanding edge for para. (a) over the (b) that 55(2.2) re-reads), taxable Canadian property (summary stops at para. (e) and widens para. (d)) and registered charity (conditions dropped, one invented). There are also three French divergences: the draft's own 'specified property' (d) record is wrong on depth; 55(3.4) turns 'or' into 'et' and overlaps 55(3.3) in French; and 55(6)(b)(ii) in French drops both permitted-exchange alternatives. Several read-without/as-if phrases lack edges, and two edge-word strings are not unique in s. 55. Coverage: every in-scope provision and paragraph has a rule; no MISSING findings. The material gaps are inside the s. 248(1) summaries noted above."
+}

@@ -1,0 +1,213 @@
+{
+ "rules": 79,
+ "terms": {
+  "active business": [
+   "ITA-248-ACTBUS"
+  ],
+  "amount": [
+   "ITA-248-AMOUNT",
+   "ITA-55-2.2"
+  ],
+  "capital interest": [
+   "ITA-248-CAPINT"
+  ],
+  "cost amount": [
+   "ITA-248-COSTAMT"
+  ],
+  "designated stock exchange": [
+   "ITA-248-DSE"
+  ],
+  "distribution": [
+   "ITA-55-1-DIST",
+   "ITA-55-3.02"
+  ],
+  "dividend": [
+   "ITA-248-DIVIDEND",
+   "ITA-248-STOCKDIV"
+  ],
+  "exemption threshold": [
+   "ITA-54-ET"
+  ],
+  "flowthrough share": [
+   "ITA-248-FTS"
+  ],
+  "flowthrough share class of property": [
+   "ITA-54-FTSCP"
+  ],
+  "foreign affiliate": [
+   "ITA-248-FA"
+  ],
+  "freshstart date": [
+   "ITA-54-FSD"
+  ],
+  "nonresident": [
+   "ITA-248-NONRES"
+  ],
+  "paidup capital": [
+   "ITA-248-PUC"
+  ],
+  "permitted acquisition": [
+   "ITA-55-1-PACQ"
+  ],
+  "permitted exchange": [
+   "ITA-55-1-PEX",
+   "ITA-55-1-QP",
+   "ITA-55-1-SCORP",
+   "ITA-55-6"
+  ],
+  "permitted redemption": [
+   "ITA-55-1-PRED"
+  ],
+  "personal trust": [
+   "ITA-248-PERSTRUST"
+  ],
+  "private corporation": [
+   "ITA-248-PRIVCORP"
+  ],
+  "proceeds of disposition": [
+   "ITA-55-3.01-D"
+  ],
+  "public corporation": [
+   "ITA-248-PUBCORP"
+  ],
+  "qualified person": [
+   "ITA-55-1-QP",
+   "ITA-55-3.4"
+  ],
+  "registered charity": [
+   "ITA-248-REGCHAR"
+  ],
+  "safeincome determination time": [
+   "ITA-55-1-SIDT"
+  ],
+  "specified class": [
+   "ITA-55-1-SCLASS"
+  ],
+  "specified corporation": [
+   "ITA-55-1-SCORP",
+   "ITA-55-3.02"
+  ],
+  "specified property": [
+   "ITA-54-SP"
+  ],
+  "specified shareholder": [
+   "ITA-248-SPECSH",
+   "ITA-55-3.2-A",
+   "ITA-55-3.3",
+   "ITA-55-3.4"
+  ],
+  "specified whollyowned corporation": [
+   "ITA-55-1-SWOC"
+  ],
+  "stock dividend": [
+   "ITA-248-STOCKDIV"
+  ],
+  "subsidiary whollyowned corporation": [
+   "ITA-248-SWOC"
+  ],
+  "taxable canadian property": [
+   "ITA-248-TCP",
+   "ITA-55-6"
+  ],
+  "taxable dividend": [
+   "ITA-248-TAXDIV"
+  ],
+  "taxable income earned in canada": [
+   "ITA-248-TIEC"
+  ]
+ },
+ "flags": [
+  {
+   "rule": "ITA-248-TAXDIV",
+   "field": "defLinks",
+   "check": "D1",
+   "evidence": "defined term 'dividend' is used in the provision text but its definition (ITA-248-DIVIDEND, ITA-248-STOCKDIV) is not linked",
+   "target": "ITA-248-DIVIDEND"
+  },
+  {
+   "rule": "ITA-248-COSTAMT",
+   "field": "defLinks",
+   "check": "D1",
+   "evidence": "defined term 'amount' is used in the provision text but its definition (ITA-248-AMOUNT, ITA-55-2.2) is not linked",
+   "target": "ITA-248-AMOUNT"
+  },
+  {
+   "rule": "ITA-54-ET",
+   "field": "defLinks",
+   "check": "D1",
+   "evidence": "defined term 'amount' is used in the provision text but its definition (ITA-248-AMOUNT, ITA-55-2.2) is not linked",
+   "target": "ITA-248-AMOUNT"
+  },
+  {
+   "rule": "ITA-54-FSD",
+   "field": "defLinks",
+   "check": "D1",
+   "evidence": "defined term 'flowthrough share' is used in the provision text but its definition (ITA-248-FTS) is not linked",
+   "target": "ITA-248-FTS"
+  },
+  {
+   "rule": "ITA-55-1-DIST",
+   "field": "defLinks",
+   "check": "D1",
+   "evidence": "defined term 'amount' is used in the provision text but its definition (ITA-248-AMOUNT, ITA-55-2.2) is not linked",
+   "target": "ITA-248-AMOUNT"
+  },
+  {
+   "rule": "ITA-55-1-PEX",
+   "field": "defLinks",
+   "check": "D1",
+   "evidence": "defined term 'amount' is used in the provision text but its definition (ITA-248-AMOUNT, ITA-55-2.2) is not linked",
+   "target": "ITA-248-AMOUNT"
+  },
+  {
+   "rule": "ITA-55-1-QP",
+   "field": "defLinks",
+   "check": "D1",
+   "evidence": "defined term 'amount' is used in the provision text but its definition (ITA-248-AMOUNT, ITA-55-2.2) is not linked",
+   "target": "ITA-248-AMOUNT"
+  },
+  {
+   "rule": "ITA-55-1-SCLASS",
+   "field": "defLinks",
+   "check": "D1",
+   "evidence": "defined term 'amount' is used in the provision text but its definition (ITA-248-AMOUNT, ITA-55-2.2) is not linked",
+   "target": "ITA-248-AMOUNT"
+  },
+  {
+   "rule": "ITA-55-2.5",
+   "field": "defLinks",
+   "check": "D1",
+   "evidence": "defined term 'amount' is used in the provision text but its definition (ITA-248-AMOUNT, ITA-55-2.2) is not linked",
+   "target": "ITA-248-AMOUNT"
+  },
+  {
+   "rule": "ITA-55-5-B",
+   "field": "defLinks",
+   "check": "D1",
+   "evidence": "defined term 'amount' is used in the provision text but its definition (ITA-248-AMOUNT, ITA-55-2.2) is not linked",
+   "target": "ITA-248-AMOUNT"
+  },
+  {
+   "rule": "ITA-55-5-D",
+   "field": "defLinks",
+   "check": "D1",
+   "evidence": "defined term 'amount' is used in the provision text but its definition (ITA-248-AMOUNT, ITA-55-2.2) is not linked",
+   "target": "ITA-248-AMOUNT"
+  },
+  {
+   "rule": "ITA-55-5-F-I",
+   "field": "defLinks",
+   "check": "D1",
+   "evidence": "defined term 'amount' is used in the provision text but its definition (ITA-248-AMOUNT, ITA-55-2.2) is not linked",
+   "target": "ITA-248-AMOUNT"
+  },
+  {
+   "rule": "ITA-55-5-F-II",
+   "field": "defLinks",
+   "check": "D1",
+   "evidence": "defined term 'amount' is used in the provision text but its definition (ITA-248-AMOUNT, ITA-55-2.2) is not linked",
+   "target": "ITA-248-AMOUNT"
+  }
+ ],
+ "unaccounted": 13
+}
