@@ -554,20 +554,51 @@
     },
     {
       "act": "Income Tax Act (I-3.3)",
-      "claimIssue": null,
-      "claimedOn": null,
-      "holder": null,
+      "claimIssue": 146,
+      "claimedOn": "2026-12-11",
+      "holder": "ekuutan",
       "id": "ita-capital-gains-definitions",
-      "landedOn": null,
-      "notes": "Roadmap: Individuals 5. Sub-block 3 of the remainder of the former block ita-capital-gains, split at landing of ita-capital-gains-core (PR #78, docs/block-sizing.md). Sized for one landing PR or a further split at claim.",
+      "landedOn": "2026-12-12",
+      "notes": "Roadmap: Individuals 5. Sub-block 3 of the remainder of the former block ita-capital-gains, split at landing of ita-capital-gains-core (PR #78, docs/block-sizing.md). Claim issue 146: the closure trigger was met (about 70 terms) and Steward approved the block whole on the claim (s. 55 is one scheme). Landed whole: 79 rules in CaLaw/Rules/CapitalGainsDefinitions.lean (data tools/rules_ita-capital-gains-definitions.py): the four live s. 54 definitions not in ita-capital-gains-core (exemption threshold, flow-through share class of property, fresh-start date, specified property; disposition and eligible capital property are repealed and yield no rules), s. 54.2, and s. 55 whole: the nine s. 55(1) definitions, the s. 55(2) deeming with its s. 55(2.1) gate, ss. 55(2.2) to (2.5), the s. 55(3)(a) and (b) exclusions with the s. 55(3.01) interpretation rules (unrelated person and seven others), s. 55(3.02), the s. 55(3.1)(a) to (d) gates, s. 55(3.2)(a) to (h), (3.3), (3.4), (3.5), (4), the s. 55(5)(a) to (f) rules, and s. 55(6); closed over 20 s. 248(1) entries encoded here and the definitions of ita-capital-gains-core, imported, not rewritten (the slice imports CaLaw.Rules.CapitalGains and its definition list is the union of both, so def_links_resolve checks the 10 links into the parent in the kernel). Kinds: 71 definition, 6 applicationGate (ss. 55(2.1), (2.4), (3.1)(a) to (d)), 2 exemption (s. 55(3)(a), (b)). 84 override edges (32 resolved inside the block, 52 marked unencoded, 41 of them deeming edges), 177 definition links, 11 typed formulas, 13 combination-edge theorems, 11 golden theorems from the 5 fact patterns fixed before drafting and 3 interaction theorems, all by decide. Convention notes: the s. 55(1) ratios B/C are supplied to the formula as one exact amount (the Expr type has no division by a variable); the exemption threshold A - B is floored at nil under s. 257 (ITA-257); read-as and read-without provisions are exception edges (s. 55(2.5), which changes a value rather than text, is a deeming edge). Bilingual divergences recorded, not resolved: s. 55(6)(b)(ii) (the French disregards the whole of sous-alinea b)(ii) of permitted exchange, both alternatives, the English the ownership alternative only); s. 55(3.4) with (3.3) (\"or\" read as « et », and the French replaced passages overlap); s. 54 specified property (d); s. 55(1) qualified person (e); exemption threshold A(b)(iii); s. 248(1) registered charity (b) and taxable Canadian property (d) and (e). Second reading and fix cycles: a separate fresh-context run judged all 79 rules field by field, English and French (verdict_01.json): 30 findings on 24 rules (8 errors, 22 minor; overrides 13, defLinks 6, statement 5, french 5, quote 1; kind, actor, conditions, formula, amounts and coverage 0), 55 rules right on every field; all 30 sustained and applied (finding 20 in part, reason recorded). The accounting scan (tools/accounting.py) added 8 sustained definition links. A second separate run re-judged the 32 changed rules (verdict_02.json): 27 right on every field, 7 minor findings, applied; a third re-judged those 5 rules: 3 right, 4 minor findings, applied. Working notes (closure.md, golden.md, verdict_01.json, verdict_02.json, FIX_CYCLE.md) are in the branch history at commit 9fd8225. Definition closure: about 70 terms (14 defined in the block, 20 s. 248(1) entries encoded here, 10 used from ita-capital-gains-core); named gaps include related persons and arm's length (s. 251), control (s. 256), series of transactions (s. 248(10)), the s. 89(1) definitions behind taxable dividend, paid-up capital, public and private corporation, flow-through share (s. 66(15)), capital interest (s. 108(1)), foreign affiliate (s. 95(1)), the Income Tax Regulations s. 5905 surplus rules, qualified small business corporation and family farm or fishing corporation shares (s. 110.6(1)), Part IV tax, ss. 84(2) and (3), 87(11), 88(1), 112, 113, 116(6), 14(1)(b), 20(4.2), 20(4.3), 37.1, identical property, and the case-law terms fair market value, significant, purpose, reorganization, ordinary course of business and statutory right of dissent. Statement hash: stmt-4e9afa92, from claim issue 146.",
       "scope": "the s. 54 definitions not in ita-capital-gains-core (exemption threshold, flow-through share class of property, flow-through entity terms, specified property); s. 54.2; s. 55 (dividend stripping and safe income)",
-      "status": "unclaimed",
+      "status": "done",
       "title": "Capital gains: remaining definitions, s. 54.2 and s. 55",
-      "updated": "2026-12-10",
-      "verifications": [],
+      "updated": "2026-12-12",
+      "verifications": [
+        {
+          "layer": "second-reading",
+          "who": "Anthropic Claude Opus 5.5 (claude-opus-5-5), lawyer agent run, separate fresh-context sub-agent of the drafting session; drafter Claude Opus 5.5 (same model family)",
+          "date": "2026-12-11",
+          "sourceVersion": "Income Tax Act (I-3.3), Justice Canada XML snapshot 855cdfc (2026-11-16), lims:pit-date 2026-06-18, lims:current-date 2026-10-29, English and French",
+          "scope": "79 of 79 rules, every field (kind, actor, statement, conditions, overrides, formula, amounts, defLinks, quote), English and French bilingual pass, coverage of every in-scope provision",
+          "found": "30 findings on 24 rules: 8 errors, 22 minor (overrides 13, defLinks 6, statement 5, french 5, quote 1); 55 rules right on every field; no missing provision. All sustained and applied (verdict_01.json, FIX_CYCLE.md, commit 9fd8225)."
+        },
+        {
+          "layer": "second-reading",
+          "who": "Anthropic Claude Opus 5.5 (claude-opus-5-5), lawyer agent run, separate fresh-context sub-agent of the drafting session; drafter Claude Opus 5.5 (same model family); re-judgement of fix cycle 1",
+          "date": "2026-12-12",
+          "sourceVersion": "Income Tax Act (I-3.3), Justice Canada XML snapshot 855cdfc (2026-11-16), lims:pit-date 2026-06-18, lims:current-date 2026-10-29, English and French",
+          "scope": "the 32 rules changed in fix cycle 1, every field, English and French",
+          "found": "29 of 30 fixes applied as proposed and right, finding 20 applied differently and judged right; 7 of 8 accounting links right; 27 of 32 rules right on every field; 7 minor findings, applied (verdict_02.json)."
+        },
+        {
+          "layer": "second-reading",
+          "who": "Anthropic Claude Opus 5.5 (claude-opus-5-5), lawyer agent run, separate fresh-context sub-agent of the drafting session; drafter Claude Opus 5.5 (same model family); re-judgement of fix cycle 2",
+          "date": "2026-12-12",
+          "sourceVersion": "Income Tax Act (I-3.3), Justice Canada XML snapshot 855cdfc (2026-11-16), lims:pit-date 2026-06-18, lims:current-date 2026-10-29, English and French",
+          "scope": "the 5 rules changed in fix cycle 2, every field, English and French",
+          "found": "7 of 7 fixes applied; 3 of 5 rules right on every field; 4 minor findings on ITA-248-TCP and ITA-55-2.3-B, applied (fix cycle 3)."
+        }
+      ],
       "dependsOn": [
         "ita-capital-gains-core"
-      ]
+      ],
+      "comparators": "run-with-findings",
+      "comparatorsNote": "tools/comparators.py over the 11 formula rules, English and French, 2026-12-12, re-run after each fix cycle (verifications/ita-capital-gains-definitions/comparators-2026-12-12.json): 1 flag, adjudicated against the text, not sustained as an encoding error. It is a C3 floor flag on ITA-54-ET (s. 54 exemption threshold, English): the definition states the algebraic formula A - B with no floor words; the floor comes from s. 257 (\"it shall be deemed to be nil\"), carried by ITA-257 in ita-capital-gains-core, to which the rule holds a definition link, the same convention as ss. 39(1.1)(b), (c) and 40(2)(b) in that block. The French passes. Every other comparator in the block (the s. 55(2.2) greater-of, the s. 55(2.3)(a), (5)(d) and (5)(f)(i) lesser-ofs, and the \"amount, if any\" excesses of ss. 55(2.5), (5)(b) and (5)(f)(ii)) is accounted for in both languages.",
+      "boundary": "suite-passing",
+      "boundaryNote": "tests/boundary/BoundaryCapitalGainsDefinitions.lean, generated by tools/boundary.py (regenerated after the fix cycles): 22 theorems over 11 formula rules, all passing (lake env lean exits clean). Discrimination limit, stated plainly: every comparator in this block compares two variables (no literal thresholds), so the generator finds no comparator node it can discriminate and evaluates each formula at the all-zero and all-rich environments only. The comparator directions are fixed instead by the full-range properties (the lesser-of and greater-of bounds) and by the golden fact patterns F1 and F2, whose variants sit on both sides of each comparison. Report: verifications/ita-capital-gains-definitions/boundary-2026-12-12.json.",
+      "properties": "limits-recorded",
+      "propertiesNote": "Proved over the full input range in CaLaw/Rules/CapitalGainsDefinitionsProperties.lean (16 theorems): exemption_threshold_nonneg (the s. 257 floor); safe_part_le_taxable_part, safe_part_le_safe_income, excess_part_nonneg and excess_part_le_taxable_part (s. 55(5)(f)); stock_dividend_ge_puc_increase and stock_dividend_ge_fmv (s. 55(2.2)); stock_dividend_safe_part_le_safe_income and safe_income_after_stock_dividend_nonneg (s. 55(2.3)); affiliate_income_le_surplus and affiliate_income_le_share_value (s. 55(5)(d)); non_private_income_nonneg (s. 55(5)(b)); distribution_share_nonneg and permitted_exchange_value_nonneg (s. 55(1)). Limits recorded in the property file: L1 the ratios B/C of s. 55(1) are supplied as one exact amount, and \"equal to or approximates\" is not stated; L2 the s. 55(5)(f) parts summing to the taxable part, and L3 the s. 55(2.5) deemed value bounds, are checked by decide at one point each in the slice (sampled), not over the full range; L4 B of the exemption threshold and the s. 55(5)(b) clause (C) nil case are carried by the environment; L5 the boundary generator discriminates no comparator in this block."
     },
     {
       "act": "Income Tax Act (I-3.3)",
