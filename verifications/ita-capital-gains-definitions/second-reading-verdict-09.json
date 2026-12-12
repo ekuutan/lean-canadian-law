@@ -1,0 +1,3004 @@
+[
+ {
+  "id": "ITA-248-DIVIDEND",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "matches EN text word for word."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "carve-out inside the definition carried as a condition, as rule-shape requires."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "stock dividend and non-resident both encoded in slice."
+   }
+  },
+  "bilingual": "EN/FR agree: « sauf s’ils sont versés à une société ou à une fiducie de fonds commun de placement par une société non-résidente » = the English carve-out. No divergence."
+ },
+ {
+  "id": "ITA-248-TAXDIV",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "cross-reference recorded in statement, no edge; named gap stated."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "EN/FR identical cross-reference to s. 89(1)."
+ },
+ {
+  "id": "ITA-248-STOCKDIV",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "extent limit carried."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "read-without of the dividend definition carried as an exception edge, named in words because target shares provision 248(1); consistent with checker flag."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « déterminés compte non tenu de la définition de dividende au présent paragraphe » = the English read-without. No divergence."
+ },
+ {
+  "id": "ITA-248-AMOUNT",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "paras. (a) to (c) summarised accurately, including the Part VI.1 split in (b); the s. 55(2.2) re-read is correctly cross-referenced."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "contestable",
+    "note": "Paras. (a) and (b) compute an amount: EN 'the amount of the stock dividend is the greater of (i) the amount by which the paid-up capital of the corporation that paid the dividend is increased by reason of the payment of the dividend, and (ii) the fair market value of the share or shares paid as a stock dividend at the time of payment'. The typed form can state greater(pucIncrease, fmvStockDividendShares) (ITA-55-2.2 does exactly this), and rule-shape says that where a computation stays in prose the statement says why. Fix: add a formula for the greater-of branch with a statement note that the three-way case split selects it, or state in the statement that the case split keeps the computation in prose. Minor."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "para. (a) 'notwithstanding paragraph (b)' edge present; target named in words, same-provision reasoning sound."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR para. c) reads « le montant d’un dividende en actions versé par une société » where EN reads 'the amount of any stock dividend'; immaterial (a stock dividend is by definition paid by a corporation). Not recorded in the rule; not material."
+ },
+ {
+  "id": "ITA-248-PRIVCORP",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "cross-reference in statement; named gap."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "EN/FR identical cross-reference."
+ },
+ {
+  "id": "ITA-248-PUBCORP",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "cross-reference in statement; named gap."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "EN/FR identical cross-reference."
+ },
+ {
+  "id": "ITA-248-PUC",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "cross-reference in statement; named gap."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "EN/FR identical cross-reference."
+ },
+ {
+  "id": "ITA-248-SPECSH",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "contestable",
+    "note": "Para. (d) summary drops a time qualifier: EN 'if the individual or any person related to the individual were at that time a specified shareholder of the corporation' (FR « soit, à ce moment, un actionnaire déterminé »); the statement reads 'if the individual or a related person were a specified shareholder'. The paragraph is declared a summary, so minor. Fix: insert 'at that time'."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "10% recorded as ownership_fraction 1/10; para. (d) uses the same figure."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "five deemings (a), (b), (c), (d), (e) each with its own edge plus the para. (e) notwithstanding edge; the s. 55 read-as cross-references (3.2)(a), (3.3), (3.4), (5)(e) are all correctly scoped."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « possède au moins 10 % des actions émises d’une catégorie donnée » = 'not less than 10% of the issued shares of any class'; paras. a) to e) match EN including « malgré l’alinéa b) ». No material divergence."
+ },
+ {
+  "id": "ITA-248-SWOC",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "carve-out carried as condition."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « sauf les actions conférant l’admissibilité aux postes d’administrateurs » = 'except directors’ qualifying shares'. No divergence."
+ },
+ {
+  "id": "ITA-248-DSE",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "ministerial designations named as gap."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "EN/FR agree."
+ },
+ {
+  "id": "ITA-248-TCP",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "chapeau plus a faithful summary of (a) to (k); partial coverage marked in words."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "60 months, 50%, 25% recorded; comparators (more than / or more) live in the statement."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "DSE, NONRES, PROP, DISP all used in the text."
+   }
+  },
+  "bilingual": "Rule records the (d)/(e) divergence: EN 'at any particular time during the 60-month period that ends at that time' and intermediaries 'at the particular time' vs FR « au cours de la période de 60 mois se terminant au moment donné » and « à ce moment ». Confirmed against the FR text; correctly recorded, not resolved. The post-(f) clause 'for the purposes of section 2 ... includes (g) to (k)' is flush text in both languages and is carried as such."
+ },
+ {
+  "id": "ITA-248-FA",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "cross-reference; named gap."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "EN/FR identical cross-reference."
+ },
+ {
+  "id": "ITA-248-FTS",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "cross-reference; named gap."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "EN/FR identical cross-reference."
+ },
+ {
+  "id": "ITA-248-CAPINT",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "cross-reference; named gap."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « S’agissant de la participation au capital d’une fiducie, détenue par un contribuable » matches EN."
+ },
+ {
+  "id": "ITA-248-PERSTRUST",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "unit-trust carve-out carried."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR b)(ii) « une personne ou une société de personnes qui effectue un apport » (present) vs EN 'that has made a contribution' (perfect). Tense only; not material, not recorded."
+ },
+ {
+  "id": "ITA-248-COSTAMT",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "chapeau only, gap stated; read-as/read-without inside para. (a) correctly left out as unencoded."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "exception edge for 'except as expressly otherwise provided in this Act'; words lengthened to be unique in s. 248, checked."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "Rule records that FR « sauf disposition contraire de la présente loi » has no counterpart of 'expressly'. Confirmed. Paras. (a) to (f) and the closing definitions clause match in both languages (not encoded rule by rule, stated)."
+ },
+ {
+  "id": "ITA-248-ACTBUS",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "carve-out carried; s. 125(7) terms named as gap."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « autre qu’une entreprise de placement déterminée ou une entreprise de prestation de services personnels » matches."
+ },
+ {
+  "id": "ITA-248-NONRES",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "EN/FR agree."
+ },
+ {
+  "id": "ITA-248-TIEC",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "nil floor carried."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « ne peut en aucun cas être négatif » = 'in no case ... less than nil'. No divergence."
+ },
+ {
+  "id": "ITA-248-REGCHAR",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "in-either-case reading of the registration clause is the better one and the rule says why."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "three conditions track (a), (b) and the flush clause."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "Rule records the para. (b) divergence (EN 'of an organization or foundation described in paragraph (a)' vs FR « au sens du paragraphe 149.1(1) » with residence/creation tests on the division) and that FR places the application/registration clause in the chapeau. Both confirmed. The EN flush clause 'that has applied to the Minister ... and that is at that time registered' is flattened onto para. (b) in the packet; reading it as governing both paragraphs is supported by FR."
+ },
+ {
+  "id": "ITA-54-ET",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "contestable",
+    "note": "Time index on the fresh-start date dropped. EN A(a): 'issued by a corporation to the taxpayer on or after the taxpayer’s fresh-start date in respect of the flow-through share class of property at that time' and A(b)(i)(A): 'on or after the taxpayer’s fresh-start date in respect of the flow-through share class of property at the particular time' (FR « à la date de nouveau départ du contribuable ... à ce moment » / « au moment donné »). The fresh-start date is itself defined 'at a particular time', so the index fixes which date is meant. Statement reads 'on or after the taxpayer's fresh-start date in respect of the class' / 'on or after the fresh-start date'. Fix: add 'at that time' in A(a) and 'at the particular time' in A(b)(i)(A). Minor."
+   },
+   "conditions": {
+    "verdict": "contestable",
+    "note": "Conditions 1 and 5 drop the same time index ('at that time' / 'at the particular time') on the fresh-start date as the statement; same fix. Otherwise the nine conditions track A(a), A(b)(i)-(iii) and B(a) faithfully."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "50% recorded; the 2011 dates live in conditions as prose amounts, as rule-shape allows."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "excess(etCostShares + etAcbPartnerships, etB): A − B with the s. 257 floor; B carried as one variable because the expression type has no sum over a set, and the statement says so. ITA-257 linked."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "read-without of s. 66.3(3) and the as-if-did-not-apply of s. 53(1)(e)(vii.1) and 53(2)(c)(ii)(C),(D) are read-withouts of provisions, correctly carried as exception edges to unencoded targets."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "Rule records FR A(b)(iii) « valeur marchande » vs EN 'fair market value'; confirmed. Also FR A(b)(i)(B) « après le 15 août 2011 » = EN 'on or after August 16, 2011' (equivalent). No other divergence."
+ },
+ {
+  "id": "ITA-54-FTSCP",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "(a)(ii) 'on the same condition' is a fair paraphrase of the self-referential test."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "50% recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR b) « dont plus de 50 % de la juste valeur marchande des biens est attribuable, à un moment donné » = EN 'if at any time more than 50% ...'. No divergence."
+ },
+ {
+  "id": "ITA-54-FSD",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "matches both paragraphs."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR (a)(ii)/(b)(ii) « le dernier jour, antérieur au moment donné » has no counterpart of EN 'if any'; immaterial (the later-of defaults to the fixed date). Not recorded; not material."
+ },
+ {
+  "id": "ITA-54-SP",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "both readings of (d) carried."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "Rule records the para. (d) divergence (EN recursive 'an option to acquire specified property of the taxpayer' vs FR « une option portant sur l’acquisition d’un bien visé aux alinéas a), b) ou c) ou une option sur une telle option »). Confirmed and analysed correctly (depth and capital-property requirement)."
+ },
+ {
+  "id": "ITA-54.2",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "deeming rule carried as definition per rule-shape."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "one deeming, one edge."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "Rule records that FR « une entreprise qu’elle exploitait activement » uses ordinary words, not the defined term « entreprise exploitée activement ». Confirmed. FR « dispose » (present) vs EN 'has disposed' is tense only."
+ },
+ {
+  "id": "ITA-55-1-DIST",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "s. 55(3.02) read-as correctly cross-referenced."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "distA × distRatioBC with B/C as one variable; statement says why. The closeness test is named as a gap."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « correspond exactement ou approximativement » = 'is equal to or approximates'. FR B « des actions ... qui appartenaient alors à la société cessionnaire » lacks « l’ensemble » but the definite plural carries the same sense. No material divergence."
+ },
+ {
+  "id": "ITA-55-1-PACQ",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "distribution, permitted exchange, permitted redemption all linked."
+   }
+  },
+  "bilingual": "EN/FR agree."
+ },
+ {
+  "id": "ITA-55-1-PEX",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "(a) carve-outs and (b)(i) carried; either/or of (ii)/(iii) stated."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "peA × peRatioBC + peD for (b)(iii); closeness test named as gap."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "Rule records the FR renumbering (EN (b)(ii)/(iii) = FR b)(ii)(A)/(B) under « l’un des faits suivants se vérifie »). Confirmed. Substantive content identical."
+ },
+ {
+  "id": "ITA-55-1-PRED",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "'all the shares' carried as the EN reading with the FR note in the statement."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "Rule records that FR a) and b) read « des actions » where EN reads 'all the shares' / 'all of the shares', while c) has « de l’ensemble des actions ». Confirmed."
+ },
+ {
+  "id": "ITA-55-1-QP",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "s. 55(3.4) read-as for specified shareholder correctly cross-referenced."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "Rule records the para. (e) divergence (EN 'the new shares or the amended shares, as the case may be, and the exchanged shares are non-voting' vs FR « ni les actions échangées ou les actions modifiées, selon le cas, ni les nouvelles actions »). Confirmed."
+ },
+ {
+  "id": "ITA-55-1-SIDT",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "Rule records FR « le moment après » / « le moment avant » without « immédiatement ». Confirmed."
+ },
+ {
+  "id": "ITA-55-1-SCLASS",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR a) « au moins égal » = 'not less than'; d) « ne confèrent pas le droit d’élire les membres du conseil d’administration » = non-voting for directors. No divergence."
+ },
+ {
+  "id": "ITA-55-1-SCORP",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "three-year window recorded; 'after 1998' carried in the statement."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "two deemings (e), (f) each with an edge; the read-without of permitted exchange carried as exception edge named in words (same provision 55(1))."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "Rule records that FR b) disregards « la division b)(ii)(A) », the same test as EN 'subparagraph (b)(ii)'. Confirmed. FR « Les présomptions suivantes s’appliquent dans le cadre des alinéas c) et d) » = EN flush 'for the purposes of paragraphs (c) and (d)'."
+ },
+ {
+  "id": "ITA-55-1-SWOC",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR c) « par plusieurs des sociétés visées aux alinéas a) et b) » = 'any combination of corporations described in paragraph (a) or (b)'. No divergence."
+ },
+ {
+  "id": "ITA-55-2",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "deeming rule carried as definition per rule-shape."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "Part IV carve-out and the (b)/(c) conditions carried."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "notwithstanding edge plus three deemings (a), (b), (c), one each."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "Rule records para. (b): EN 'to be proceeds of disposition of the share' vs FR « réputé être inclus dans le produit de disposition ». Confirmed; effect the same."
+ },
+ {
+  "id": "ITA-55-2.1",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "applicationGate exists in the Lean core; correct use."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "(a), (b)(i)/(ii), (c) and conjunction carried."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "subjectTo edge to 55(2) on the gate provision where the gating words appear, encoded."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR (b)(i) « a été de diminuer sensiblement » (past) vs EN 'is to effect a significant reduction'; (c) FR « qui aurait été réalisé » vs EN 'could be realized'. Tense/mood only; not material."
+ },
+ {
+  "id": "ITA-55-2.2",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "greater(pucIncrease, fmvStockDividendShares) matches (i)/(ii)."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "read-as of para. (b) of the definition amount carried as exception edge to 248(1), encoded (the 248(1) definitions are in this slice)."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « comme si l’alinéa b) de la définition de montant au paragraphe 248(1) avait le libellé suivant » = EN read-as. No divergence."
+ },
+ {
+  "id": "ITA-55-2.3-A",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "safeIncome defined in full in a condition."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "lesser(stockDividendAmount, safeIncome) = 'to the extent of the portion ... that does not exceed'."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « dividende en action » (singular) is a typo; content identical."
+ },
+ {
+  "id": "ITA-55-2.3-B",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "safeIncome − lesser(stockDividendAmount, safeIncome); never negative, stated."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "EN/FR agree."
+ },
+ {
+  "id": "ITA-55-2.4",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "gate; correct kind."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "subjectTo to both paragraphs of (2.3) and a read-without exception edge to 55(2.1), all encoded."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR (b) « est supérieure » = 'exceeds'; (c) « compte non tenu de son alinéa c) » = read-without. No divergence."
+ },
+ {
+  "id": "ITA-55-2.5",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "fmvShare + excess(fmvDividend, fmvShare) matches the as-if increase."
+   },
+   "overrides": {
+    "verdict": "contestable",
+    "note": "The deeming edge rests on EN 'is to be determined as if the fair market value of the share, immediately before the dividend, was increased by an amount' (FR « comme si la juste valeur marchande de l’action ... était additionnée »). This is a counterfactual as-if about a fact (a value), not a read-as or read-without of a provision and not a 'deemed to be' direction; the brief says such as-if facts are not overrides, and the rule's own note calls it 'an as-if increase'. Fix: drop the edge and keep the as-if in the statement, condition and formula (which already carry it); or, if the house treats 'determined as if' of a value as a deeming, say so in the note. Minor."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « était additionnée d’un montant égal à l’excédent de la juste valeur marchande du dividende reçu sur l’action sur la juste valeur marchande de l’action » has no « éventuel », but « excédent » is non-negative; same effect."
+ },
+ {
+  "id": "ITA-55-3-A",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "an exempt class (dividends in the described circumstances) taken out of 55(2): exemption, not a gate."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "the dividend recipient, as the text names it."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "'immediately before the particular time' carried for (i) to (v); 'after the time the dividend was received' for (iv)."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "10% recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "'Subsection 55(2) does not apply' is an override of another provision: exception edge to 55(2), encoded."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR (i) « sauf les dispositions suivantes : (A) ... (B) ... » and (iii)(B) « dont plus de 10 % de la juste valeur marchande provenait, à un moment de la série » match EN. No divergence."
+ },
+ {
+  "id": "ITA-55-3-B",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "same exception edge, empty note on the second carrier as rule-shape directs."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR (ii) « lors d’un rachat autorisé relativement à l’attribution, visée à la division (i)(A), ou lors de la liquidation, visée à la division (i)(B) » ties (ii) expressly to (i)(A)/(B); EN leaves the link implicit. Not material; not recorded."
+ },
+ {
+  "id": "ITA-55-3.01-A",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR splits the two limbs as (i)/(ii); content identical."
+ },
+ {
+  "id": "ITA-55-3.01-B",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « la société issue de la fusion de plusieurs autres sociétés » = EN. No divergence."
+ },
+ {
+  "id": "ITA-55-3.01-C",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "EN/FR agree."
+ },
+ {
+  "id": "ITA-55-3.01-D",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "two read-without exception edges; the s. 54 target named in words because the s. 54 POD rule is in the dependency, not this slice."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « est déterminé compte tenu : (i) ni du sous-alinéa j)(i) ..., (ii) ni de l’article 93 » is awkward but carries the same read-without."
+ },
+ {
+  "id": "ITA-55-3.01-E",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "notwithstanding edge plus one deeming; the unless clause in conditions."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « malgré les autres dispositions de la présente loi » = 'notwithstanding any other provision of this Act'. No divergence."
+ },
+ {
+  "id": "ITA-55-3.01-F",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « fait suite à l’émission d’actions ... effectuée uniquement en contrepartie d’argent » = EN. No divergence."
+ },
+ {
+  "id": "ITA-55-3.01-G",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR (v) « à la société donnée, à une société qui la contrôle ou qu’elle contrôle ou à plusieurs de celles-ci » = EN. No divergence."
+ },
+ {
+  "id": "ITA-55-3.01-H",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "EN/FR agree."
+ },
+ {
+  "id": "ITA-55-3.02",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "two read-as exception edges to 55(1), encoded; one note on the first."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « le passage « de chaque type de bien » est remplacé par « des biens » » = EN read-as. No divergence."
+ },
+ {
+  "id": "ITA-55-3.1-A",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "55(3.1) fixes when 55(2) applies again ('is not excluded from the application of subsection 55(2)'); applicationGate is defensible."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "notwithstanding edge targets 55(3)(b) on words naming 55(3) whole; the note explains. subjectTo edge to 55(2) on the gate provision."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR a)(iv)(C) « soit d’argent, soit de dettes non convertibles en d’autres biens, soit d’argent et de telles dettes » = EN. No divergence."
+ },
+ {
+  "id": "ITA-55-3.1-B",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "'10% or more' (not 'more than') correctly distinguished."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "10% recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR (i)(A)(II) « dont au moins 10 % de la juste valeur marchande est attribuable, au cours de la série » vs EN 'derived from ... at any time during the course of the series': 'attribuable' vs 'derived' is a wording difference, not material. The EN stray parentheses '(distribution)' in (i)(C) and (ii) are confirmed in the packet text and recorded. The unintroduced 'acquiror' in (iii)(A) is in both languages (« l’acquéreur ») and recorded."
+ },
+ {
+  "id": "ITA-55-3.1-C",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "exclusions in (i)(A)-(C) and (ii) carried; the >10% test carried."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "both 10% figures recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR places the « représente plus de 10 % » test in the chapeau; EN at the end of (ii). Same test. FR « n’est pas liée » (present) vs EN 'was not related'. Not material."
+ },
+ {
+  "id": "ITA-55-3.1-D",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "'kept' = 'owned immediately before that time and not disposed of by it on the distribution'; acceptable."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "As for (c); no divergence."
+ },
+ {
+  "id": "ITA-55-3.2-A",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "read-as carried as exception edge to 248(1), encoded."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "Rule records FR « avec les adaptations nécessaires », absent in EN. Confirmed."
+ },
+ {
+  "id": "ITA-55-3.2-B",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « la société issue de la fusion de sociétés » lacks '2 or more'; trivial."
+ },
+ {
+  "id": "ITA-55-3.2-C",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "subjectTo (d) encoded plus one deeming; the unless limbs in conditions."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "EN/FR agree."
+ },
+ {
+  "id": "ITA-55-3.2-D",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "EN/FR agree."
+ },
+ {
+  "id": "ITA-55-3.2-E",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "subjectTo (f) encoded plus one deeming."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "EN/FR agree."
+ },
+ {
+  "id": "ITA-55-3.2-F",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "EN/FR agree."
+ },
+ {
+  "id": "ITA-55-3.2-G",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR (i) « la constitution de la société en société par actions » = 'the incorporation of the corporation'. No divergence."
+ },
+ {
+  "id": "ITA-55-3.2-H",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "(3.3) and (3.4) read-as cross-references correctly scoped."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "EN/FR agree."
+ },
+ {
+  "id": "ITA-55-3.3",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "read-as exception edge to 248(1), encoded."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR replaces « ou de toute autre société qui est liée à celle-ci »; the overlap with the (3.4) FR replacement is recorded on ITA-55-3.4 and cross-referenced here."
+ },
+ {
+  "id": "ITA-55-3.4",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "10% recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "Rule records that FR replaces the longer passage « au moins 10 % ... ou de toute autre société qui est liée à celle-ci » with one ending « et de toute autre société qui est liée à cette société » ('or' becomes « et ») and overlaps the (3.3) replacement. Confirmed against the FR text; a genuine divergence, correctly recorded and not resolved."
+ },
+ {
+  "id": "ITA-55-3.5",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « la société issue de la fusion de plusieurs sociétés ... qui étaient liées les unes aux autres immédiatement avant la fusion » = EN. No divergence."
+ },
+ {
+  "id": "ITA-55-4",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "two deemings, two edges."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR closes with one phrase « ce lien et ce contrôle sont réputés ne pas exister » where EN has two 'shall be deemed' limbs; same effect. Not material; not recorded."
+ },
+ {
+  "id": "ITA-55-5-A",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "'for the transaction, event or series' after safe-income determination time is implied by the condition; acceptable."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « revenu protégée » is a typo; content identical."
+ },
+ {
+  "id": "ITA-55-5-B",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "1/2, 1/2, 1/3, 1/3 recorded; the 2000 dates live in conditions."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "add chain with excess(excess(CG,TCG), excess(CL,ACL)), excess(1/2·incl2000, 1/2·A + 1/3·B), excess(inclAfter, A + 1/3·B): matches (ii), (iv), (v); clause (C) nil handled by zero inputs and stated."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "deeming of the computed quantity plus read-withouts of s. 37.1 and 20(1)(gg) (deductions assumed not deductible are provisions disapplied), targets outside the block."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "CG, TCG (ITA-38-AF), CL, ACL and private corporation all linked."
+   }
+  },
+  "bilingual": "FR (iv)(A) « la moitié », (iv)(B) W « le tiers », (v) Y « le tiers » match 1/2 and 1/3. No divergence."
+ },
+ {
+  "id": "ITA-55-5-C",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "contestable",
+    "note": "The third exception edge (target '113') rests on EN 'any amount deductible under section 113 and included in the corporation’s capital dividend account (as defined in subsection 89(1)) under paragraph (h) of that definition was not included in the corporation’s income' (FR « n’était pas inclus dans le revenu de la société »). That is an assumption about an amount (a counterfactual fact about income inclusions), not a read-without of s. 113: s. 113 is not disapplied. The (i) edges to s. 37.1 and 20(1)(gg) are read-withouts and are fine. Fix: drop the s. 113 edge and carry the (ii) assumption as a condition (the conditions list currently has only the private-corporation condition). Minor."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR (c)(i) « dans sa version applicable aux années d’imposition s’étant terminées avant 1995 » = EN. No divergence."
+ },
+ {
+  "id": "ITA-55-5-D",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "lesser(taxFreeSurplusBalance, fmvAffiliateShares)."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "deeming plus a read-without of a Regulation, target outside the statute."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « si ce règlement s’appliquait compte non tenu de son paragraphe 5905(5.6) » = EN read-without. No divergence."
+ },
+ {
+  "id": "ITA-55-5-E-I",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "one deeming; the except clause in conditions."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « des personnes sont réputées n’avoir entre elles aucun lien de dépendance et ne pas être liées entre elles si l’une est le frère ou la soeur de l’autre » = EN. No divergence."
+ },
+ {
+  "id": "ITA-55-5-E-II",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "two deemings, two edges."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "EN/FR agree."
+ },
+ {
+  "id": "ITA-55-5-E-III",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "exception edges to 55(3.2)(d) and (5)(e)(ii) record that those deemings prevail; this follows the house use of exception for 'except as otherwise provided' (ITA-257, ITA-248-DISP in the dependency), though subjectTo would read more naturally. Not a finding."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "Rule records FR « ne sont réputées être liées entre elles que si » (deemed related only if) vs EN 'shall be deemed not to be related ... unless'. Confirmed."
+ },
+ {
+  "id": "ITA-55-5-E-IV",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "two read-without edges, one note."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « il n’est pas tenu compte du paragraphe 251(3) ni de l’alinéa 251(5)b) » = EN read-without. No divergence."
+ },
+ {
+  "id": "ITA-55-5-F-I",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "lesser(taxablePart, safeIncome)."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "'unless (2.3) applies' as exception edges to (2.3)(a) and (b) follows the ITA-257 precedent; one deeming edge."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR « sauf si le paragraphe (2.3) s’applique » = 'unless subsection (2.3) applies'. No divergence."
+ },
+ {
+  "id": "ITA-55-5-F-II",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "conditions track the provision's own qualifiers and carve-outs."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "excess(taxablePart, lesser(taxablePart, safeIncome)) keeps the 'if any' floor."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "edges match the provision's override/read-as/read-without/deeming words; none missing, none spurious."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "FR (ii) « le montant de l’excédent » lacks « éventuel » but excédent is non-negative; same effect."
+ },
+ {
+  "id": "ITA-55-6",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": "kind fits the provision's operation."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": "'the Act' for a definition/deeming rule; the named actor where the text names one."
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": "tracks the EN text; no limiting words dropped or added beyond declared summary."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": "(a) to (d) conjunctive and the purpose limit carried."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": "no figure in the text, or every figure recorded."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": "no computed amount in the text, or the typed formula matches it."
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": "deeming plus read-without of permitted exchange carried as exception edge to 55(1), encoded."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": "every encoded defined term the text uses is linked; nothing spurious."
+   }
+  },
+  "bilingual": "Rule records that FR (b)(ii) disregards « son sous-alinéa b)(ii) » whole (both FR clauses (A) and (B)), where EN disregards only subpara. (b)(ii) of permitted exchange (the ownership alternative), so FR s. 55(6) is wider. Confirmed against both texts; a genuine divergence, correctly recorded and not resolved."
+ }
+]

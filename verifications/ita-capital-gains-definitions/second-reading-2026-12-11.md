@@ -200,3 +200,20 @@ Not sustained (with reasons):
 - overrides on ITA-55-5-E-III, -5-F-I, -5-F-II, -2.5, -5-B, -5-C, -2.4, ITA-55-1-SCORP, ITA-55-6: read-without, read-as and deeming words are edges under rule-shape.md; the judge-prompt run confirmed them (5-E-III's unless clause names encoded provisions).
 
 After the fixes: lake build 74 jobs; slice, properties and boundary exit 0; checker, golden and counts pass; comparators 1 flag and accounting 14 flags, unchanged; design rules 0 errors. Fix cycle 8 has not been re-read.
+
+## Fix cycle 9: a ninth reading on Claude Fable 5.1 (second-reading-verdict-09.json)
+
+A ninth separate fresh-context run, on Claude Fable 5.1 (same family; packet only, as run 8, plus the rule-kind list from CaLaw/Rules.lean and a note that the plain-text extraction flattens flush text after a definition's last paragraph), judged eight fields of every rule at 2e900c8, the first reader of fix cycle 8: 632 field verdicts, 626 ok, 0 wrong, 0 missing, 6 contestable; 74 of 79 rules right on every field; no error. Every fix of cycle 8 judged right, including the restored s. 55(3.1)(b)(ii) clause. Each item was checked against the XML.
+
+Sustained and applied (5):
+
+- overrides and conditions, ITA-55-5-C: the exception edge to s. 113 removed. Subpara. (ii) assumes an amount "was not included in the corporation's income"; it does not displace s. 113. The assumption is now a condition. The edges to s. 37.1 and para. 20(1)(gg) (a read-without: "no amounts were deductible ... under") stand.
+- statement, ITA-248-SPECSH para. (d): "at that time" restored ("if the individual or any person related to the individual were at that time a specified shareholder").
+- statement and conditions, ITA-54-ET: the time index on the fresh-start date restored ("in respect of the flow-through share class of property at that time" in A(a); "at the particular time" in A(b)(i)(A)).
+- statement, ITA-248-AMOUNT: now says why the definition stays in prose (three cases by the applicable provision) and where the typed greater-of lives (ITA-55-2.2). The formula field stays empty, as adjudicated in fix cycle 4.
+
+Not sustained (1):
+
+- ITA-55-2.5 deeming edge: "is to be determined as if the fair market value of the share ... was increased" fixes, for clause 55(2.1)(b)(ii)(A), the value another provision uses: the effect of a deeming. The as-if edges rejected in fix cycle 5 (PEX, QP) were hypotheticals inside the rule's own test. Run 8 raised the same point.
+
+After the fixes: 89 override edges (29 resolved, 60 marked unencoded); lake build 74 jobs; slice, properties and boundary exit 0; checker, golden and counts pass; comparators 1 flag and accounting 14 flags, unchanged; design rules 0 errors. Fix cycle 9 has not been re-read.
