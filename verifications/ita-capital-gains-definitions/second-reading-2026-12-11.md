@@ -177,3 +177,26 @@ A seventh run followed docs/judge-prompt.md itself, adapted only to target this 
 - Fix cycle 7: its one finding, ITA-55-3.2-A missing the link to ITA-55-1-DIST for "transferee corporation" and "distributing corporation" (as ITA-55-3.2-C and -H have), sustained and applied.
 - Three escalations to Layer 6, each a bilingual divergence the rules record as not resolved: s. 54 specified property (d); s. 55(3.4) with (3.3); s. 55(6)(b)(ii). Layer 6 needs a further model family, which was not available; under docs/lawyer-agent.md each stands as a recorded contestable point: the rule carries both readings, and no field turns on choosing one.
 - 39 gap calls, all outside the closure.
+
+## Fix cycle 8: an eighth reading on Claude Sonnet 5.5 (second-reading-verdict-08.json)
+
+An eighth separate fresh-context run, on Claude Sonnet 5.5 (same family; packet only: the 79 rules at 944ffd0, the EN and FR text, docs/rule-shape.md and the parent block's definitions; no repository access, no earlier verdicts), judged eight fields of every rule: 632 field verdicts, 600 ok, 1 wrong, 5 missing, 26 contestable; 56 of 79 rules right on every field. It is the first reader to see fix cycle 7. Each item was checked against the XML.
+
+Sustained and applied (8):
+
+- statement and conditions, ITA-55-3.1-B (error): subpara. (ii) dropped the limiting words "control of a distributing corporation that made a distribution as part of the series or of a transferee corporation in relation to the distributing corporation" (FR « qui a effectué une attribution dans le cadre de la série »); restored in the statement and the subpara. (ii) condition. No earlier run raised it.
+- statement, ITA-55-2.1 and ITA-55-2.4: "only if" replaced by the text's "if"; each statement now says the only-if effect comes from the gated provision, which operates only "if this subsection applies".
+- conditions, ITA-248-SWOC, ITA-248-ACTBUS, ITA-248-TIEC: the in-text carve-outs (directors' qualifying shares; specified investment and personal services business) and the nil floor added as conditions, consistent with fix cycle 6.
+- conditions, ITA-55-3.2-H: the shareholder-and-specified-shareholder trigger added.
+- defLinks, ITA-55-3-A: ITA-55-3.01-B to -H added; s. 55(3.01) applies "for the purposes of paragraph 55(3)(a)" in every paragraph.
+
+Not sustained (with reasons):
+
+- ITA-248-REGCHAR (contestable, flagged as error): the reader's packet text flattened the XML, so the application-and-registration clause looked like part of para. (b) in English. In the XML it is a ContinuedDefinition after both paragraphs, governing both, as the French chapeau does. The rule's "in either case" reading is right in both languages; no divergence.
+- kind, ITA-55-2.1, -2.4 and ITA-55-3.1-A to -D (applicationGate): CaLaw/Rules.lean has carried the applicationGate kind since the Stage 1 extension of 2026-12-09; docs/rule-shape.md (lines 103 to 109) predates it. Doc drift, reported in the pull request, not edited here.
+- ITA-248-TCP conditions empty: the definition body is its statement; the reader notes the limits are carried there.
+- ITA-248-AMOUNT conditions, formula, and the AMOUNT and SPECSH "notwithstanding paragraph (b)" edges: adjudicated in fix cycle 4 and confirmed by the judge-prompt run (the typed greater-of lives in ITA-55-2.2).
+- ITA-55-3.1-C and -D amounts: the exclusion of property more than 10% attributable to the corporation's shares filters which property counts and is in conditions; amounts records the two thresholds the outcome turns on.
+- overrides on ITA-55-5-E-III, -5-F-I, -5-F-II, -2.5, -5-B, -5-C, -2.4, ITA-55-1-SCORP, ITA-55-6: read-without, read-as and deeming words are edges under rule-shape.md; the judge-prompt run confirmed them (5-E-III's unless clause names encoded provisions).
+
+After the fixes: lake build 74 jobs; slice, properties and boundary exit 0; checker, golden and counts pass; comparators 1 flag and accounting 14 flags, unchanged; design rules 0 errors. Fix cycle 8 has not been re-read.

@@ -1,0 +1,3004 @@
+[
+ {
+  "id": "ITA-248-DIVIDEND",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-248-TAXDIV",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-248-STOCKDIV",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-248-AMOUNT",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "contestable",
+    "note": "[minor] The single condition (\"the stock dividend rules in paras. (a) to (c) displace the general meaning...\") restates the effect, it is not a condition. EN \"in any case where subsection 112(2.1), 112(2.2) or 112(2.4), or section 187.2 or 187.3 or subsection 258(3) or 258(5) applies to a stock dividend\" / \"in any case where section 191.1 applies to a stock dividend ... for the purposes of Part VI.1\" / \"in any other case\" (FR same). Fix: list the three triggers (a), (b), (c) as conditions."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "missing",
+    "note": "[minor] EN \"the greater of (i) the amount by which the paid-up capital of the corporation that paid the dividend is increased by reason of the payment of the dividend, and (ii) the fair market value of the share or shares paid as a stock dividend at the time of payment\" (FR \"le plus élevé des éléments suivants\"). A greater-of is a typed computation (ITA-55-2.2 types the identical one as greater(pucIncrease, fmvStockDividendShares)) but this rule carries none and does not say the computation stays in prose. Fix: type greater(pucIncrease, fmvStockDividendShares) for paras (a)/(b), or state in the statement that the branching stays prose."
+   },
+   "overrides": {
+    "verdict": "contestable",
+    "note": "[minor] EN \"notwithstanding paragraph (b), in any case where subsection 112(2.1)...\" (FR \"malgré l'alinéa b)\"). Both paragraphs sit in the same definition, so this is internal precedence inside the rule's own text, which rule-shape puts in conditions rather than an edge; the edge is marked targetEncoded=false only to avoid a trivial self-resolution. Fix: carry the precedence in conditions (para. (a) prevails over para. (b)) or record it as a convention in the note."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-248-PRIVCORP",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-248-PUBCORP",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-248-PUC",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-248-SPECSH",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "contestable",
+    "note": "[minor] EN \"notwithstanding paragraph (b), where a beneficiary's share of the income or capital of the trust depends on the exercise by any person of ... any discretionary power\" (FR \"malgré l'alinéa b)\"). Same issue as ITA-248-AMOUNT: para (e) over para (b) of the same definition is internal precedence; the five deeming edges are correct and complete. Fix: move the (e)-over-(b) precedence to conditions or name the convention."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-248-SWOC",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "missing",
+    "note": "[minor] EN \"all the issued share capital of which (except directors' qualifying shares) belongs to the corporation to which it is subsidiary\" (FR \"(sauf les actions conférant l'admissibilité aux postes d'administrateurs)\"). A carve-out in the provision's own text belongs in conditions (ITA-248-DIVIDEND and ITA-248-PERSTRUST do this). Fix: add \"directors' qualifying shares are not counted\"."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-248-DSE",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-248-TCP",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "missing",
+    "note": "[minor] Conditions are empty although the statement and amounts carry the tests: EN \"if, at any particular time during the 60-month period that ends at that time, more than 50% of the fair market value ... was derived directly or indirectly\" (d), \"25% or more of the issued shares\" (e), and \"for the purposes of section 2, subsection 107(2.001) and sections 128.1 and 150 ... includes (g)\" (FR \"au cours de la période de 60 mois se terminant au moment donné\"). Fix: add conditions for the 60-month/50% test, the 25% ownership test, and the purposes limit on paras (g)-(k); keep the chapeau-only gap in the statement."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "DIVERGENCE (paras (d), (e)): FR \"au cours de la période de 60 mois se terminant au moment donné\" has no counterpart of \"at any particular time\"; (d) intermediaries tested \"à ce moment\". Recorded in the statement."
+ },
+ {
+  "id": "ITA-248-FA",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-248-FTS",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-248-CAPINT",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-248-PERSTRUST",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "FR (b)(ii) \"qui effectue un apport\" (present) vs EN \"has made a contribution\" (past). Immaterial; not recorded."
+ },
+ {
+  "id": "ITA-248-COSTAMT",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "DIVERGENCE: FR \"sauf disposition contraire de la présente loi\" has no \"expressly\". Recorded."
+ },
+ {
+  "id": "ITA-248-ACTBUS",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "missing",
+    "note": "[minor] EN \"in relation to any business carried on by a taxpayer resident in Canada, means any business carried on by the taxpayer other than a specified investment business or a personal services business\" (FR \"autre qu'une entreprise de placement déterminée ou une entreprise de prestation de services personnels\"). The carve-out and the residence scope are not in conditions. Fix: add both."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-248-NONRES",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-248-TIEC",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "missing",
+    "note": "[minor] EN \"except that in no case may a taxpayer's taxable income earned in Canada be less than nil\" (FR \"qui ne peut en aucun cas être négatif\"). The floor is an extent limit in the provision's own text and appears only in the statement. Fix: add the condition \"never less than nil\" (a typed floor is not possible while Division D is a gap)."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-248-REGCHAR",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "contestable",
+    "note": "[error] Same point: statement says \"in either case, one that has applied to the Minister in prescribed form for registration\" (FR chapeau reading) while EN \"that has applied to the Minister in prescribed form for registration and that is at that time registered\" is in para (b). Fix: word the statement to carry both readings."
+   },
+   "conditions": {
+    "verdict": "contestable",
+    "note": "[error] EN (b) \"a branch, section, parish, congregation or other division ... that receives donations on its own behalf, that has applied to the Minister in prescribed form for registration and that is at that time registered\" - the application/registration clause sits inside para (b); FR chapeau \"L'organisme suivant, qui a présenté au ministre une demande d'enregistrement ... et qui est enregistré\" governs both (a) and (b). The rule adopts the FR reading (\"in either case\", third condition applied to both) and its note says only that the French \"matches\" it; it does not record that the English text attaches the clause to (b). Fix: split the condition (registration for para (b) in EN; both paras in FR) and state the divergence as recorded-not-resolved."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "DIVERGENCE: EN puts the application/registration clause in para (b); FR chapeau governs both paras. FR b) names the parent only \"au sens du 149.1(1)\". Rule records the para (b) parent point and notes the FR chapeau, but then adopts the FR reading in statement and conditions without recording the EN placement. Partly recorded."
+ },
+ {
+  "id": "ITA-54-ET",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "DIVERGENCE: FR A(b)(iii) \"valeur marchande\" vs EN fair market value: recorded. Also FR B \"le total des sommes\" lacks EN \"the total, if any\": immaterial, not recorded."
+ },
+ {
+  "id": "ITA-54-FTSCP",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-54-FSD",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "FR omits \"if any\" (EN \"the last day, if any, before the particular time\"; FR \"le dernier jour, antérieur au moment donné\"). No effect on a later-of; not recorded (rule keeps EN \"if any\")."
+ },
+ {
+  "id": "ITA-54-SP",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "DIVERGENCE (para (d)): EN recursive \"option to acquire specified property\"; FR \"bien visé aux alinéas a), b) ou c) ou une option sur une telle option\". Recorded accurately (depth and capital-property requirement)."
+ },
+ {
+  "id": "ITA-54.2",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "DIVERGENCE: FR \"entreprise qu'elle exploitait activement\" (ordinary words) vs EN defined \"active business\". Recorded."
+ },
+ {
+  "id": "ITA-55-1-DIST",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-1-PACQ",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-1-PEX",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "DIVERGENCE: FR numbers EN (b)(ii)/(iii) as b)(ii)(A)/(B). Recorded."
+ },
+ {
+  "id": "ITA-55-1-PRED",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "DIVERGENCE: FR (a), (b) lack \"all\" (\"l'ensemble\"), (c) has it. Recorded."
+ },
+ {
+  "id": "ITA-55-1-QP",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "DIVERGENCE (para (e)): FR pairs exchanged/amended shares as alternatives. Recorded."
+ },
+ {
+  "id": "ITA-55-1-SIDT",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "DIVERGENCE: FR \"le moment après / avant\" lacks \"immediately\". Recorded."
+ },
+ {
+  "id": "ITA-55-1-SCLASS",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-1-SCORP",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "contestable",
+    "note": "[minor] Read-without edge on EN \"an exchange to which the definition permitted exchange in this subsection would apply if that definition were read without reference to paragraph (a) and subparagraph (b)(ii) of that definition\" (FR \"s'il était fait abstraction de l'alinéa a) et de la division b)(ii)(A)\"). It is a hypothetical applicability test, not a displacement of the definition; compare ITA-55-1-PEX where the parallel \"would, if the shares were capital property, apply\" is correctly not an edge. The two deeming edges are correct. Fix: keep in conditions or mark hypothetical."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "FR b) read-without \"la division b)(ii)(A)\" matches EN (b)(ii) of permitted exchange: recorded in the edge note."
+ },
+ {
+  "id": "ITA-55-1-SWOC",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-2",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "DIVERGENCE (para (b)): FR \"réputé être inclus dans le produit de disposition\" vs EN \"proceeds of disposition\". Recorded."
+ },
+ {
+  "id": "ITA-55-2.1",
+  "fields": {
+   "kind": {
+    "verdict": "contestable",
+    "note": "[minor] rule-shape.md: a gate is carried as a definition of the gated rule's reach, with a subjectTo edge, until a kind is proposed; the record uses kind applicationGate (also 55-2.4, 55-3.1-A..D). rule-shape.md lists seven kinds and names application gate as one that does not exist yet. If applicationGate has since landed, rule-shape.md is stale; otherwise change to definition. Quote: EN \"Subsection (2) applies to a taxable dividend received by a corporation resident in Canada\"."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "contestable",
+    "note": "[minor] Statement says \"applies ... only if all three conditions are met\"; EN \"Subsection (2) applies ... if (a) ...; (b) ...; and (c)\" (FR \"si les énoncés ci-après se vérifient\") states a sufficient condition. \"only if\" is an inference. Fix: say \"applies if\" or flag the exclusivity as an inference."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "FR (b)(i) uses past tense \"a été de diminuer\" vs EN \"is to effect\": immaterial, not recorded."
+ },
+ {
+  "id": "ITA-55-2.2",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-2.3-A",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-2.3-B",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-2.4",
+  "fields": {
+   "kind": {
+    "verdict": "contestable",
+    "note": "[minor] Same as ITA-55-2.1: kind applicationGate vs rule-shape.md (gate carried as definition until a kind is proposed). Quote: EN \"Subsection (2.3) applies in respect of a stock dividend if\"."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "contestable",
+    "note": "[minor] Statement \"applies ... only if\" vs EN \"Subsection (2.3) applies in respect of a stock dividend if (a) ... (b) ... and (c)\" (FR \"si les énoncés ci-après se vérifient\"). Fix: say \"if\"."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "contestable",
+    "note": "[minor] Third edge: EN \"if subsection (2.1) were read without reference to its paragraph (c)\". This is a hypothetical test used to decide whether (2) would apply; 55(2.1)(c) is not displaced anywhere, so it is closer to a counterfactual than to a real read-without. The two subjectTo edges are correct. Fix: keep it in conditions (already there) and drop the edge, or note that it is hypothetical."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-2.5",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "contestable",
+    "note": "[minor] EN \"is to be determined as if the fair market value of the share, immediately before the dividend, was increased by an amount equal to ...\" (FR \"comme si la juste valeur marchande de l'action ... était additionnée\"). This is a counterfactual as-if value for one test; rule-shape says counterfactual as-if facts are not overrides, and no provision is displaced. A deeming edge on a subject matter is defensible only under the \"treated as another\" definition. Fix: keep the as-if in conditions/formula (already typed) and drop the edge, or label it as the one as-if carried as deeming."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3-A",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "contestable",
+    "note": "[minor] Statement says the interpretation rules are \"ITA-55-3.01-A to -H\" but defLinks has only ITA-55-3.01-A. EN \"(d) proceeds of disposition are to be determined without reference to\" and (e)-(h) also bear on 55(3)(a). Fix: link ITA-55-3.01-A to -H or say only A is a definition."
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3-B",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.01-A",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.01-B",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.01-C",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.01-D",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.01-E",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.01-F",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.01-G",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.01-H",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.02",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.1-A",
+  "fields": {
+   "kind": {
+    "verdict": "contestable",
+    "note": "[minor] Kind applicationGate; rule-shape.md says a gate is carried as definition with a subjectTo edge until the kind is proposed. Quote: EN \"Notwithstanding subsection 55(3), a dividend to which subsection 55(2) would, but for paragraph 55(3)(b), apply is not excluded from the application of subsection 55(2) where\" (FR \"n'est pas exclu de l'application du paragraphe (2) si, selon le cas\")."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.1-B",
+  "fields": {
+   "kind": {
+    "verdict": "contestable",
+    "note": "[minor] Kind applicationGate; rule-shape.md says a gate is carried as definition with a subjectTo edge until the kind is proposed. Quote: EN \"Notwithstanding subsection 55(3), a dividend to which subsection 55(2) would, but for paragraph 55(3)(b), apply is not excluded from the application of subsection 55(2) where\" (FR \"n'est pas exclu de l'application du paragraphe (2) si, selon le cas\")."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "wrong",
+    "note": "[error] Statement for subpara (ii) reads \"control of the distributing or a transferee corporation was acquired\". EN \"(ii) control of a distributing corporation that made a distribution as part of the series or of a transferee corporation in relation to the distributing corporation was acquired\" (FR \"le contrôle d'une société cédante qui a effectué une attribution dans le cadre de la série ou d'une société cessionnaire quant à celle-ci\"). The limiting clause \"that made a distribution as part of the series\" is dropped, widening the trigger; the (i)(A)(I) text keeps it. Fix: restore the clause and add it to the subpara (ii) condition."
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "FR (i)(A)(II) \"attribuable, au cours de la série\" lacks EN \"at any time\"; EN stray parentheses \"(distribution)\" and \"the acquiror\" recorded; FR (ii) confirms the \"qui a effectué une attribution dans le cadre de la série\" qualifier that the statement drops."
+ },
+ {
+  "id": "ITA-55-3.1-C",
+  "fields": {
+   "kind": {
+    "verdict": "contestable",
+    "note": "[minor] Kind applicationGate; rule-shape.md says a gate is carried as definition with a subjectTo edge until the kind is proposed. Quote: EN \"Notwithstanding subsection 55(3), a dividend to which subsection 55(2) would, but for paragraph 55(3)(b), apply is not excluded from the application of subsection 55(2) where\" (FR \"n'est pas exclu de l'application du paragraphe (2) si, selon le cas\")."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "contestable",
+    "note": "[minor] Two 10% comparators are recorded, but the text has a third: EN \"property more than 10% of the fair market value of which is attributable to one or more such shares\" (FR \"un bien dont plus de 10 % de la juste valeur marchande est attribuable à une ou plusieurs de ces actions\"). Fix: add a third named fraction (1/10) for the share-attribution exclusion in subpara (ii), or note that the three share one name."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.1-D",
+  "fields": {
+   "kind": {
+    "verdict": "contestable",
+    "note": "[minor] Kind applicationGate; rule-shape.md says a gate is carried as definition with a subjectTo edge until the kind is proposed. Quote: EN \"Notwithstanding subsection 55(3), a dividend to which subsection 55(2) would, but for paragraph 55(3)(b), apply is not excluded from the application of subsection 55(2) where\" (FR \"n'est pas exclu de l'application du paragraphe (2) si, selon le cas\")."
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "contestable",
+    "note": "[minor] Two 10% comparators are recorded, but the text has a third: EN \"property more than 10% of the fair market value of which is attributable to one or more such shares\" (FR \"un bien dont plus de 10 % de la juste valeur marchande est attribuable à une ou plusieurs de ces actions\"). Fix: add a third named fraction (1/10) for the share-attribution exclusion in subpara (ii), or note that the three share one name."
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.2-A",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "DIVERGENCE: FR adds \"avec les adaptations nécessaires\". Recorded."
+ },
+ {
+  "id": "ITA-55-3.2-B",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.2-C",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.2-D",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.2-E",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.2-F",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.2-G",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.2-H",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "contestable",
+    "note": "[minor] Conditions list only \"not a qualified person\". The trigger is EN \"each corporation (other than a qualified person in relation to the distribution) that is a shareholder and a specified shareholder of the distributing corporation at any time during the course of a series of transactions or events\" (FR \"qui est à la fois actionnaire et actionnaire déterminé de la société cédante au cours d'une série\"). Fix: add shareholder + specified shareholder + during-the-series conditions."
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-3.3",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "FR replaced passage overlaps 55(3.4) passage; recorded via cross-note to ITA-55-3.4."
+ },
+ {
+  "id": "ITA-55-3.4",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "DIVERGENCE: FR replaces a longer passage and turns \"ou\" into \"et\"; the two read-as rules collide in FR. Recorded."
+ },
+ {
+  "id": "ITA-55-3.5",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-4",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "FR \"ce lien et ce contrôle sont réputés ne pas exister\" collapses the two EN deemings; same effect, not recorded."
+ },
+ {
+  "id": "ITA-55-5-A",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-5-B",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "contestable",
+    "note": "[minor] Two edges treat the assumption as a read-without: EN \"determined on the assumption that no amounts were deductible by the corporation by reason of section 37.1 ... or paragraph 20(1)(gg)\" (FR \"à supposer qu'aucun montant n'ait été déductible\"). It is an assumption about a fact (nothing was deductible) for one computation: a counterfactual as-if. Fix: keep it in conditions (the deeming edge on the computed quantity stays) or mark the two edges as read-without by convention."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-5-C",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "contestable",
+    "note": "[minor] Same: EN \"on the assumption that (i) no amounts were deductible by the corporation under section 37.1 ... and (ii) any amount deductible under section 113 ... was not included in the corporation's income\" (FR \"si, à la fois : (i) aucun montant n'était déductible\"). Three exception edges on assumptions. Fix: as for ITA-55-5-B; the deeming edge is right."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-5-D",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-5-E-I",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-5-E-II",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-5-E-III",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "contestable",
+    "note": "[minor] Edges on 55(3.2)(d) and 55(5)(e)(ii) restate a carve-out written in the provision's own text, EN \"unless they are deemed by paragraph 55(3.2)(d) or subparagraph 55(5)(e)(ii) to be related to each other or the person is a corporation that is controlled by the trust\"; the same carve-out is also in conditions. Rule-shape puts such carve-outs in conditions. FR \"ne sont réputées être liées entre elles que si\" turns it into a limit on deeming related. Fix: keep the deeming edge and conditions; drop or justify the two exception edges."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "DIVERGENCE: EN deems unrelated unless; FR \"ne sont réputées être liées entre elles que si\". Recorded."
+ },
+ {
+  "id": "ITA-55-5-E-IV",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-5-F-I",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "contestable",
+    "note": "[minor] Two exception edges to 55(2.3)(a)/(b) on EN \"unless subsection (2.3) applies\" (FR \"sauf si le paragraphe (2.3) s'applique\"), a carve-out written in the provision's own text that is also in conditions (\"s. 55(2.3) does not apply\"). Rule-shape: such carve-outs belong in conditions; edges are for provisions that override, read-as, read-without or deem. Fix: drop the two exception edges (keep the deeming edge) or state why a yield-to-another-provision is an edge here but a condition elsewhere."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-5-F-II",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "contestable",
+    "note": "[minor] Two exception edges to 55(2.3)(a)/(b) on EN \"unless subsection (2.3) applies\" (FR \"sauf si le paragraphe (2.3) s'applique\"), a carve-out written in the provision's own text that is also in conditions (\"s. 55(2.3) does not apply\"). Rule-shape: such carve-outs belong in conditions; edges are for provisions that override, read-as, read-without or deem. Fix: drop the two exception edges (keep the deeming edge) or state why a yield-to-another-provision is an edge here but a condition elsewhere."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "No material EN/FR divergence found on the points the rule relies on."
+ },
+ {
+  "id": "ITA-55-6",
+  "fields": {
+   "kind": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "actor": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "statement": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "conditions": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "amounts": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "formula": {
+    "verdict": "ok",
+    "note": ""
+   },
+   "overrides": {
+    "verdict": "contestable",
+    "note": "[minor] Same hypothetical read-without as ITA-55-1-SCORP: EN \"an exchange that would be a permitted exchange if the definition permitted exchange were read without reference to paragraph (a) and subparagraph (b)(ii) of that definition\" (FR \"compte tenu ni de son alinéa a) ni de son sous-alinéa b)(ii)\"). Fix: as for SCORP."
+   },
+   "defLinks": {
+    "verdict": "ok",
+    "note": ""
+   }
+  },
+  "bilingual": "DIVERGENCE: FR (b)(ii) disregards the whole sub-para b)(ii) of permitted exchange (both alternatives), EN only the ownership alternative. Recorded, and consistent with the FR text."
+ }
+]
