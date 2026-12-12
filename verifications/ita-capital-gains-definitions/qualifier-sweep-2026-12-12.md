@@ -1,6 +1,6 @@
 # Qualifier sweep, 2026-12-12
 
-A deterministic check run after fix cycle 10, in place of another reader. Runs 8 to 10 each found summaries that had dropped a time or capacity qualifier ("that made a distribution", "at that time", "on behalf of", "at the time of payment"). The sweep counts 46 limiting phrases in each rule's provision text (selected from the official XML as tools/accounting.py selects it) and in the rule's summary (statement and conditions, not the verbatim quote), and flags every phrase that occurs fewer times in the summary. Every flag was then read against the text by the drafter. The script is appended below; it is not added to tools/ in this PR.
+A deterministic check run after fix cycle 10, in place of another reader. Runs 8 to 10 each found summaries that had dropped a time or capacity qualifier ("that made a distribution", "at that time", "on behalf of", "at the time of payment"). The sweep counts 48 limiting phrases in each rule's provision text (selected from the official XML as tools/accounting.py selects it) and in the rule's summary (statement and conditions, not the verbatim quote), and flags every phrase that occurs fewer times in the summary. Every flag was then read against the text by the drafter. The script is appended below; it is not added to tools/ in this PR.
 
 Result at 3d4b540: 79 rules, 36 flags over 20 rules (qualifier-sweep-2026-12-12.json).
 
@@ -12,9 +12,9 @@ Result at 3d4b540: 79 rules, 36 flags over 20 rules (qualifier-sweep-2026-12-12.
 
 ## Not sustained: 30 flags
 
-- Paraphrased with the same limit (17): "in respect of" written as "for" or "of" (ITA-248-TCP, ITA-55-1-DIST, -QP, -SCLASS, ITA-55-2.1, ITA-55-5-B); "at arm's length" as "non-arm's length" (ITA-248-TCP, ITA-55-1-SCLASS); "at that time" carried by "immediately before the transfer" (ITA-55-1-DIST) or by "that 60-month period" (ITA-248-TCP); ITA-55-3-A's "immediately before the particular time", once in the statement and once in conditions; "if any" (ITA-54-FTSCP, ITA-55-2); "at the time" as "when" (ITA-55-3.01-G); ITA-55-1-SCORP's "for paras. (c) and (d)"; ITA-55-3.4's quoted read-as text; ITA-55-5-E-III's "deemed related".
-- Repeated occurrences of a qualifier the summary states once for a list (5): ITA-55-1-PEX ("immediately before", "all the" in the formula variables); ITA-248-AMOUNT's para. (b) ("that greater amount" refers back to (a)); ITA-248-TCP's closing purposes clause.
-- Inside paragraphs the block does not encode rule by rule (6): ITA-248-COSTAMT paras. (a) to (f).
+- Paraphrased with the same limit (19): "in respect of" written as "for" or "of" (ITA-248-TCP, ITA-55-1-DIST, -QP, -SCLASS, ITA-55-2.1, ITA-55-5-B); "at arm's length" as "non-arm's length" (ITA-248-TCP, ITA-55-1-SCLASS); "at that time" carried by "immediately before the transfer" (ITA-55-1-DIST) or by "that 60-month period" (ITA-248-TCP); ITA-55-3-A's "immediately before the particular time", once in the statement and once in conditions; "if any" (ITA-54-FTSCP, ITA-55-2); "at the time" as "when" (ITA-55-3.01-G); ITA-55-1-SCORP's "for paras. (c) and (d)"; ITA-55-3.4's quoted read-as text; ITA-55-5-E-III's "deemed related".
+- Repeated occurrences of a qualifier the summary states once for a list (4): ITA-55-1-PEX ("immediately before", "all the" in the formula variables); ITA-248-AMOUNT's para. (b) ("that greater amount" refers back to (a)); ITA-248-TCP's closing purposes clause.
+- Inside paragraphs the block does not encode rule by rule (5): ITA-248-COSTAMT paras. (a) to (f).
 - Packet selection picked another paragraph with the same label (2): ITA-55-3-B and ITA-55-3.1-D. The sweep reuses accounting.py's selection, which for these two rules returns a different "(b)" and "(d)" in s. 55; the flagged words are not in their provisions. Reported as a possible accounting.py limit; not investigated here.
 
 After the fixes, the sweep reports 30 flags over 18 rules, all in the not-sustained list above.
