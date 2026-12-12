@@ -1,0 +1,204 @@
+{
+ "reader": "Claude Sonnet 5.5 (claude-sonnet-5-5)",
+ "date": "2026-12-11",
+ "rulesJudged": 79,
+ "findings": [
+  {
+   "id": "ITA-55-5-B",
+   "field": "overrides",
+   "severity": "error",
+   "problem": "Subpara. (b)(i) says income is “otherwise determined on the assumption that no amounts were deductible by the corporation by reason of section 37.1 of this Act or paragraph 20(1)(gg) of the Income Tax Act, chapter 148 … 1952”. That is a read-without of two deduction provisions. The rule has only the top-level deeming edge, whose words stop at “shall be deemed to be the total of”. The same pattern is typed as an exception edge elsewhere in the block (ITA-54-ET 66.3(3), ITA-55-5-D 5905(5.6)).",
+   "fix": "Add two exception edges on ITA-55-5-B, targets 37.1 and 20(1)(gg), targetEncoded false, words “on the assumption that no amounts were deductible by the corporation by reason of section 37.1 of this Act or paragraph 20(1)(gg) of the Income Tax Act”. Put the full note on the first edge and an empty note on the second."
+  },
+  {
+   "id": "ITA-55-5-C",
+   "field": "overrides",
+   "severity": "error",
+   "problem": "Para. (c) determines income “on the assumption that (i) no amounts were deductible by the corporation under section 37.1 of this Act, as that section applies for taxation years that ended before 1995, or paragraph 20(1)(gg) …, and (ii) any amount deductible under section 113 and included in the corporation’s capital dividend account … under paragraph (h) of that definition was not included in the corporation’s income”. Both are read-without assumptions. Only the deeming edge is carried, and its words reach just “on the assumption that”.",
+   "fix": "Add exception edges for 37.1, 20(1)(gg) and 113, each targetEncoded false. Use the words of subparas. (i) and (ii) verbatim, and put the full note on the first edge only."
+  },
+  {
+   "id": "ITA-248-STOCKDIV",
+   "field": "defLinks",
+   "severity": "minor",
+   "problem": "The definition uses the term “dividend” (“includes any dividend (determined without reference to the definition dividend in this subsection)”), and ITA-248-DIVIDEND is encoded. The rule's own override note names ITA-248-DIVIDEND, but defLinks is empty.",
+   "fix": "defLinks: [\"ITA-248-DIVIDEND\"]. This forms a cycle with ITA-248-DIVIDEND, which links STOCKDIV; the text itself is circular."
+  },
+  {
+   "id": "ITA-248-AMOUNT",
+   "field": "formula",
+   "severity": "minor",
+   "problem": "Paras. (a) and (b) fix the amount of a stock dividend as “the greater of (i) the amount by which the paid-up capital … is increased … and (ii) the fair market value of the share or shares paid as a stock dividend”. ITA-55-2.2 types the identical comparison as greater(pucIncrease, fmvStockDividendShares). This rule carries the comparison in prose with formula null and does not say the expression type could not hold it.",
+   "fix": "Set formula to greater(pucIncrease, fmvStockDividendShares) for paras. (a)/(b), or add a sentence to the statement saying the paragraph-selection logic stays in prose."
+  },
+  {
+   "id": "ITA-248-TCP",
+   "field": "amounts",
+   "severity": "minor",
+   "problem": "The statement carries thresholds from the summarised paras. (d) and (e): “more than 50%”, “25% or more” and the 60-month period. amounts is empty although the other 248(1) rules record their fractions (ITA-248-SPECSH records 1/10).",
+   "fix": "Add amounts [\"derived_fmv_fraction\",1,2] and [\"ownership_fraction_tcp\",1,4], or state in the statement that the thresholds are summarised and not typed."
+  },
+  {
+   "id": "ITA-248-COSTAMT",
+   "field": "defLinks",
+   "severity": "minor",
+   "problem": "The chapeau reads “cost amount to a taxpayer of any property”, and the statement names “capital property”. ITA-248-PROP and ITA-54-CP are encoded, but defLinks is empty.",
+   "fix": "defLinks: [\"ITA-248-PROP\", \"ITA-54-CP\"]."
+  },
+  {
+   "id": "ITA-248-COSTAMT",
+   "field": "overrides",
+   "severity": "minor",
+   "problem": "Para. (a) reads s. 13(7) “without reference to paragraph 13(7)(e)” and reads 13(7)(b) and 13(7)(d)(i) “as follows”. These are one read-without and two read-as provisions. The statement says only the chapeau is encoded but does not say the paragraphs carry these edges. The closing words, “financial institution, mark-to-market property and specified debt obligation have the meanings assigned by subsection 142.2(1), and tax basis … 142.4(1)”, are also unmentioned.",
+   "fix": "Either add the three exception edges (targets 13(7)(e), 13(7)(b), 13(7)(d)(i), targetEncoded false), or add to the statement that para. (a)'s read-without/read-as edges and the s. 142.2(1)/142.4(1) cross-references are not encoded."
+  },
+  {
+   "id": "ITA-248-COSTAMT",
+   "field": "french",
+   "severity": "minor",
+   "problem": "The English says “except as expressly otherwise provided in this Act”. The French says « sauf disposition contraire de la présente loi », with no counterpart of “expressly”. The English override and condition are narrower than the French. The rule does not record this.",
+   "fix": "Add a bilingual note: the French has no “expressly” (« expressément »); recorded, not resolved."
+  },
+  {
+   "id": "ITA-248-TIEC",
+   "field": "overrides",
+   "severity": "minor",
+   "problem": "The text says “determined in accordance with Division D of Part I, except that in no case may a taxpayer’s taxable income earned in Canada be less than nil”. The “except that” carve-out from Division D has no override edge. The nil floor is also in prose only.",
+   "fix": "Add an exception edge with target “Division D of Part I” (targetEncoded false) and words “except that in no case may a taxpayer’s taxable income earned in Canada be less than nil”. Optionally record the floor as greater(0, x)."
+  },
+  {
+   "id": "ITA-248-REGCHAR",
+   "field": "french",
+   "severity": "minor",
+   "problem": "In English the clause “that has applied to the Minister in prescribed form for registration and that is at that time registered” follows para. (b) only. In French it sits in the chapeau (« qui a présenté au ministre une demande d’enregistrement … et qui est enregistré ») and so governs both (a) and (b). The statement reads it as applying to both (“in either case”), but the existing bilingual note covers only the para. (b) parent test.",
+   "fix": "Extend the bilingual note: the English attaches the application/registration clause after para. (b), and the French attaches it to the chapeau, so it covers both paragraphs. Recorded, not resolved."
+  },
+  {
+   "id": "ITA-55-1-PRED",
+   "field": "french",
+   "severity": "minor",
+   "problem": "In English paras. (a) and (b) say “all the shares of its capital stock that were owned …” and “all of the shares of the capital stock of the transferee corporation …”. The French (a) and (b) say « des actions … » with no « l’ensemble », while the French (c) does say « de l’ensemble des actions ». The condition “each paragraph requires … all the shares” is thus English-only for (a) and (b).",
+   "fix": "Add a bilingual note that French (a) and (b) do not say « l’ensemble » and rely on the definite article. Recorded, not resolved."
+  },
+  {
+   "id": "ITA-55-1-SIDT",
+   "field": "french",
+   "severity": "minor",
+   "problem": "The English says “the time that is immediately after the earliest disposition …” and “the time that is immediately before the earliest time that a dividend is paid”. The French says « le moment après … » and « le moment avant … » with no « immédiatement ». The rule records no divergence.",
+   "fix": "Add a bilingual note that the French lacks “immediately” in both paragraphs. Recorded, not resolved."
+  },
+  {
+   "id": "ITA-55-2",
+   "field": "french",
+   "severity": "minor",
+   "problem": "Para. (b) in English: the dividend amount is deemed “to be proceeds of disposition of the share”. The French para. b) says the amount « est réputé être inclus dans le produit de disposition », i.e. deemed to be included in the proceeds. The deeming edge and the statement follow the English only.",
+   "fix": "Add a bilingual note: the French deems the amount included in the proceeds of disposition; the English deems it to be the proceeds. Recorded, not resolved."
+  },
+  {
+   "id": "ITA-55-3.2-A",
+   "field": "french",
+   "severity": "minor",
+   "problem": "The French adds « avec les adaptations nécessaires » after the replacement of « contribuable » by « personne ou société de personnes ». The English has no such words. The rule records no divergence.",
+   "fix": "Add a bilingual note that the French adds “with the necessary adaptations”. Recorded, not resolved."
+  },
+  {
+   "id": "ITA-55-2.3-A",
+   "field": "defLinks",
+   "severity": "minor",
+   "problem": "The text uses “a disposition at fair market value” and “the dividend” (“immediately before the dividend”), and the rule's conditions repeat them. ITA-55-2.3-B, which uses the same words, links ITA-248-DISP and ITA-248-DIVIDEND; this rule does not.",
+   "fix": "Add ITA-248-DISP and ITA-248-DIVIDEND to defLinks."
+  },
+  {
+   "id": "ITA-55-5-F-I",
+   "field": "defLinks",
+   "severity": "minor",
+   "problem": "Clause (B) and the conditions use “a disposition at fair market value … of the share”. ITA-248-DISP is encoded but not linked, although ITA-55-2.1 links it for the same words.",
+   "fix": "Add ITA-248-DISP to defLinks."
+  },
+  {
+   "id": "ITA-55-3.01-C",
+   "field": "conditions",
+   "severity": "minor",
+   "problem": "Para. (c) is triggered only “where there has been a winding-up of a corporation to which subsection 88(1) applies”. The trigger is in the statement, but conditions is empty.",
+   "fix": "conditions: [\"there has been a winding-up of a corporation to which s. 88(1) applies\"]"
+  },
+  {
+   "id": "ITA-55-3.01-H",
+   "field": "conditions",
+   "severity": "minor",
+   "problem": "Para. (h) applies to “a winding-up of a subsidiary wholly-owned corporation to which subsection 88(1) applies, or an amalgamation to which subsection 87(11) applies of a corporation with one or more subsidiary wholly-owned corporations”. These are the triggers, but conditions is empty.",
+   "fix": "Add both triggers (the s. 88(1) winding-up of a subsidiary wholly-owned corporation; the s. 87(11) amalgamation) to conditions."
+  },
+  {
+   "id": "ITA-55-3.2-F",
+   "field": "conditions",
+   "severity": "minor",
+   "problem": "The deeming applies “where a share … is redeemed, acquired or cancelled by the corporation pursuant to the exercise of a statutory right of dissent by the holder of the share”. conditions is empty.",
+   "fix": "conditions: [\"the share is redeemed, acquired or cancelled by the corporation pursuant to the exercise of a statutory right of dissent by its holder\"]"
+  },
+  {
+   "id": "ITA-55-3.2-G",
+   "field": "conditions",
+   "severity": "minor",
+   "problem": "The deeming applies “where it is so acquired solely because of (i) the incorporation of the corporation, or (ii) the acquisition by an individual of one or more shares for the sole purpose of qualifying as a director”. conditions is empty.",
+   "fix": "Add the “solely because of” limit and the two causes (i) and (ii) to conditions."
+  },
+  {
+   "id": "ITA-55-5-A",
+   "field": "conditions",
+   "severity": "minor",
+   "problem": "The deeming is limited to “where a dividend referred to in subsection 55(2) was received by a corporation as part of a transaction or event or a series of transactions or events”. conditions is empty.",
+   "fix": "conditions: [\"a dividend referred to in s. 55(2) was received by a corporation as part of a transaction, event or series\"]"
+  },
+  {
+   "id": "ITA-55-5-E-II",
+   "field": "conditions",
+   "severity": "minor",
+   "problem": "The deeming applies “where at any time a person is related to each beneficiary (other than a registered charity) under a trust who is or may (otherwise than by reason of the death of another beneficiary) be entitled to share in the income or capital of the trust”. conditions is empty, and the scope limit of the lead-in (the three determinations) is missing.",
+   "fix": "Add the related-to-each-beneficiary trigger, the registered-charity and death-of-beneficiary carve-outs, and the lead-in scope limit to conditions."
+  },
+  {
+   "id": "ITA-55-5-E-IV",
+   "field": "conditions",
+   "severity": "minor",
+   "problem": "Para. (e) applies only “in determining whether 2 or more persons are related to each other, … whether a person is at any time a specified shareholder … and … whether control of a corporation has been acquired”. conditions is empty, so the read-without of 251(3) and 251(5)(b) looks unconditional.",
+   "fix": "conditions: [\"only in determining whether persons are related, whether a person is a specified shareholder, and whether control of a corporation has been acquired\"]. Add the same scope condition to ITA-55-5-E-I to -III."
+  },
+  {
+   "id": "ITA-55-3-A",
+   "field": "actor",
+   "severity": "minor",
+   "problem": "Actor “the Act” names no one who bears the norm. Para. (3)(a) exempts “any dividend received by a corporation (… the dividend recipient)”. The kind is exemption, not definition.",
+   "fix": "actor: \"a corporation that receives a dividend (the dividend recipient)\""
+  },
+  {
+   "id": "ITA-55-3-B",
+   "field": "actor",
+   "severity": "minor",
+   "problem": "Same as ITA-55-3-A: an exemption for “any dividend received by a corporation”, with actor “the Act”.",
+   "fix": "actor: \"a corporation that receives a dividend (the dividend recipient)\""
+  },
+  {
+   "id": "ITA-55-3.02",
+   "field": "statement",
+   "severity": "minor",
+   "problem": "The last sentence of the statement, “The pro rata test then applies to all the property of the specified corporation taken together, not type by type”, is the draft's own gloss. s. 55(3.02) says only that the references “each type of property” and “property of that type” are read as “property”.",
+   "fix": "Delete the gloss, or mark it “in effect”."
+  }
+ ],
+ "correctionsByField": {
+  "kind": 0,
+  "actor": 2,
+  "statement": 1,
+  "conditions": 7,
+  "overrides": 4,
+  "formula": 1,
+  "amounts": 1,
+  "defLinks": 4,
+  "quote": 0,
+  "french": 6,
+  "coverage": 0
+ },
+ "rulesRightOnEveryField": 55,
+ "summary": "All 79 rules were checked against the English and French text. All 79 quotes and all override words are verbatim, and every defLink resolves. Every s. 248(1) entry, s. 54 definition and s. 55 paragraph has a rule, so I found no coverage gap; the statute's inline terms (dividend recipient, dividend payer, vendor, acquiror) are defined inside the rules that use them. Kinds, deeming counts, floors, the lesser/greater directions and the typed formulas (including the nested s. 55(5)(b) formula) are right. The substantive faults are the unedged read-without assumptions in s. 55(5)(b)(i) and (c). The rest are minor: empty conditions on deeming rules with a trigger, a few missing defLinks, and six French divergences the draft does not record (COSTAMT 'expressly', REGCHAR clause placement, PRED 'all', SIDT 'immediately', s. 55(2)(b) 'included in', s. 55(3.2)(a) 'adaptations necessaires'). The draft's own recorded divergences (TCP, SP, ET, QP, SCORP/PEX, 55(3.3)/(3.4), 55(6)) were checked against the French and are accurate."
+}

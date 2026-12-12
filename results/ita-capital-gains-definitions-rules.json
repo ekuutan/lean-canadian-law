@@ -45,10 +45,10 @@
   "overrides": [
    {
     "kind": "exception",
-    "target": "248(1)",
+    "target": "the definition dividend in subsection 248(1)",
     "words": "determined without reference to the definition dividend in this subsection",
-    "note": "a read-without: the definition dividend (ITA-248-DIVIDEND, provision 248(1)) is disregarded in deciding what a dividend is for this definition.",
-    "targetEncoded": true
+    "note": "a read-without: the definition dividend (ITA-248-DIVIDEND, provision 248(1)) is disregarded in deciding what a dividend is for this definition. Named in words and not marked encoded: the target shares this rule's provision 248(1).",
+    "targetEncoded": false
    }
   ],
   "quote": "stock dividend includes any dividend (determined without reference to the definition dividend in this subsection) paid by a corporation to the extent that it is paid by the issuance of shares of any class of the capital stock of the corporation;",
@@ -69,10 +69,10 @@
   "overrides": [
    {
     "kind": "notwithstanding",
-    "target": "248(1)",
+    "target": "paragraph (b) of the definition amount in subsection 248(1)",
     "words": "notwithstanding paragraph (b), in any case where subsection 112(2.1), 112(2.2) or 112(2.4)",
-    "note": "para. (a) prevails over para. (b) of the same definition for stock dividends to which s. 112(2.1), (2.2) or (2.4), s. 187.2 or 187.3, or s. 258(3) or (5) applies. Para. (b) is the paragraph s. 55(2.2) re-reads. Target is para. (b) of the definition amount (provision 248(1)).",
-    "targetEncoded": true
+    "note": "para. (a) prevails over para. (b) of the same definition for stock dividends to which s. 112(2.1), (2.2) or (2.4), s. 187.2 or 187.3, or s. 258(3) or (5) applies. Para. (b) is the paragraph s. 55(2.2) re-reads. The target is a paragraph of this same definition, named in words and not marked encoded.",
+    "targetEncoded": false
    }
   ],
   "quote": "amount means money, rights or things expressed in terms of the amount of money or the value in terms of money of the right or thing, except that,",
@@ -167,10 +167,10 @@
    },
    {
     "kind": "notwithstanding",
-    "target": "248(1)",
+    "target": "paragraph (b) of the definition specified shareholder in subsection 248(1)",
     "words": "notwithstanding paragraph (b), where a beneficiary’s share of the income or capital of the trust depends",
-    "note": "para. (e) prevails over para. (b) of the same definition for a discretionary trust. Target is para. (b) of the definition specified shareholder; edges aimed at a s. 248(1) definition name the provision 248(1), which resolves to the s. 248(1) definition rules of this slice.",
-    "targetEncoded": true
+    "note": "para. (e) prevails over para. (b) of the same definition for a discretionary trust. The target is a paragraph of this same definition, so it is named in words and not marked encoded (an edge to the rule's own provision would resolve trivially).",
+    "targetEncoded": false
    },
    {
     "kind": "deeming",
@@ -331,8 +331,8 @@
    {
     "kind": "exception",
     "target": "any provision of this Act that expressly provides otherwise",
-    "words": "except as expressly otherwise provided in this Act",
-    "note": "the definition yields to express contrary provision; target outside the block.",
+    "words": "at any time means, except as expressly otherwise provided in this Act,",
+    "note": "the definition yields to express contrary provision; target outside the block. The words start before the override phrase so they occur once in s. 248 (the same phrase opens another definition).",
     "targetEncoded": false
    }
   ],
@@ -776,10 +776,10 @@
    },
    {
     "kind": "exception",
-    "target": "55(1)",
+    "target": "paragraph (a) and subparagraph (b)(ii) of the definition permitted exchange in subsection 55(1)",
     "words": "if that definition were read without reference to paragraph (a) and subparagraph (b)(ii) of that definition",
-    "note": "a read-without of the definition permitted exchange (ITA-55-1-PEX) for para. (b): only the participant-ownership test of subpara. (b)(i) and the subpara. (b)(iii) value test remain. French numbering: the French definition numbers the English subparas. (b)(ii) and (iii) as clauses b)(ii)(A) and (B), and this paragraph's French text disregards « la division b)(ii)(A) », the same test.",
-    "targetEncoded": true
+    "note": "a read-without of the definition permitted exchange (ITA-55-1-PEX) for para. (b): only the participant-ownership test of subpara. (b)(i) and the subpara. (b)(iii) value test remain. French numbering: the French definition numbers the English subparas. (b)(ii) and (iii) as clauses b)(ii)(A) and (B), and this paragraph's French text disregards « la division b)(ii)(A) », the same test. Named in words and not marked encoded: the target shares this rule's provision 55(1).",
+    "targetEncoded": false
    }
   ],
   "quote": "in relation to a distribution means a distributing corporation (a) that is a public corporation or a specified wholly-owned corporation of a public corporation,",

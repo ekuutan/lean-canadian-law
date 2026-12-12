@@ -173,9 +173,9 @@ DATA = [
         "In the Income Tax Act, “stock dividend” includes any dividend (determined without reference to the definition “dividend” in s. 248(1)) paid by a corporation to the extent that it is paid by the issuance of shares of any class of its capital stock.",
         conditions=["only to the extent the dividend is paid by the issuance of shares of the paying corporation's own capital stock"],
         overrides=[
-            edge("exception", "248(1)",
+            edge("exception", "the definition dividend in subsection 248(1)",
                  "determined without reference to the definition dividend in this subsection",
-                 "a read-without: the definition dividend (ITA-248-DIVIDEND, provision 248(1)) is disregarded in deciding what a dividend is for this definition."),
+                 "a read-without: the definition dividend (ITA-248-DIVIDEND, provision 248(1)) is disregarded in deciding what a dividend is for this definition. Named in words and not marked encoded: the target shares this rule's provision 248(1)."),
         ],
         quote="stock dividend includes any dividend (determined without reference to the definition dividend in this subsection) paid by a corporation to the extent that it is paid by the issuance of shares of any class of the capital stock of the corporation;",
     ),
@@ -184,9 +184,9 @@ DATA = [
         "In the Income Tax Act, “amount” means money, rights or things expressed in terms of the amount of money or the value in terms of money of the right or thing, except that the amount of a stock dividend is fixed by the paragraphs of the definition: (a) where s. 112(2.1), (2.2) or (2.4), s. 187.2 or 187.3, or s. 258(3) or (5) applies, the greater of the paid-up capital increase and the fair market value of the shares paid as the dividend, notwithstanding para. (b); (b) where s. 191.1 applies, that greater amount for the purposes of Part VI.1 and the paid-up capital increase for any other purpose; (c) in any other case, the paid-up capital increase. Para. (b) is the one s. 55(2.2) (ITA-55-2.2) has read differently for the purposes of s. 55(2), (2.1), (2.3) and (2.4).",
         conditions=["the stock dividend rules in paras. (a) to (c) displace the general meaning for the amount of a stock dividend"],
         overrides=[
-            edge("notwithstanding", "248(1)",
+            edge("notwithstanding", "paragraph (b) of the definition amount in subsection 248(1)",
                  "notwithstanding paragraph (b), in any case where subsection 112(2.1), 112(2.2) or 112(2.4)",
-                 "para. (a) prevails over para. (b) of the same definition for stock dividends to which s. 112(2.1), (2.2) or (2.4), s. 187.2 or 187.3, or s. 258(3) or (5) applies. Para. (b) is the paragraph s. 55(2.2) re-reads. Target is para. (b) of the definition amount (provision 248(1))."),
+                 "para. (a) prevails over para. (b) of the same definition for stock dividends to which s. 112(2.1), (2.2) or (2.4), s. 187.2 or 187.3, or s. 258(3) or (5) applies. Para. (b) is the paragraph s. 55(2.2) re-reads. The target is a paragraph of this same definition, named in words and not marked encoded."),
         ],
         quote="amount means money, rights or things expressed in terms of the amount of money or the value in terms of money of the right or thing, except that,",
         def_links=["ITA-248-STOCKDIV", "ITA-248-PUC"],
@@ -227,9 +227,9 @@ DATA = [
             edge("deeming", "the service-providing individual, as a specified shareholder",
                  "shall be deemed to be a specified shareholder of the corporation at that time",
                  "para. (d) deeming; the target is a subject matter."),
-            edge("notwithstanding", "248(1)",
+            edge("notwithstanding", "paragraph (b) of the definition specified shareholder in subsection 248(1)",
                  "notwithstanding paragraph (b), where a beneficiary’s share of the income or capital of the trust depends",
-                 "para. (e) prevails over para. (b) of the same definition for a discretionary trust. Target is para. (b) of the definition specified shareholder; edges aimed at a s. 248(1) definition name the provision 248(1), which resolves to the s. 248(1) definition rules of this slice."),
+                 "para. (e) prevails over para. (b) of the same definition for a discretionary trust. The target is a paragraph of this same definition, so it is named in words and not marked encoded (an edge to the rule's own provision would resolve trivially)."),
             edge("deeming", "each share owned by a discretionary trust, as owned by the beneficiary",
                  "the beneficiary shall be deemed to own each share of the capital stock of a corporation owned at that time by the trust",
                  "para. (e) deeming; the target is a subject matter."),
@@ -282,8 +282,8 @@ DATA = [
         conditions=["except as expressly otherwise provided in the Act"],
         overrides=[
             edge("exception", "any provision of this Act that expressly provides otherwise",
-                 "except as expressly otherwise provided in this Act",
-                 "the definition yields to express contrary provision; target outside the block."),
+                 "at any time means, except as expressly otherwise provided in this Act,",
+                 "the definition yields to express contrary provision; target outside the block. The words start before the override phrase so they occur once in s. 248 (the same phrase opens another definition)."),
         ],
         quote="cost amount to a taxpayer of any property at any time means, except as expressly otherwise provided in this Act,",
         def_links=["ITA-248-PROP", "ITA-54-CP"],
@@ -475,9 +475,9 @@ DATA = [
             edge("deeming", "the parent on a s. 88(1) winding-up, as the same corporation as the subsidiary, for paras. (c) and (d)",
                  "and (f) where there has been a winding-up of a corporation to which subsection 88(1) applies, the parent is deemed to be the same corporation as, and a continuation of, the subsidiary",
                  "para. (f) deeming; the target is a subject matter. The words begin at the paragraph letter so they occur once in s. 55 (s. 55(3.01)(c) has the same sentence)."),
-            edge("exception", "55(1)",
+            edge("exception", "paragraph (a) and subparagraph (b)(ii) of the definition permitted exchange in subsection 55(1)",
                  "if that definition were read without reference to paragraph (a) and subparagraph (b)(ii) of that definition",
-                 "a read-without of the definition permitted exchange (ITA-55-1-PEX) for para. (b): only the participant-ownership test of subpara. (b)(i) and the subpara. (b)(iii) value test remain. French numbering: the French definition numbers the English subparas. (b)(ii) and (iii) as clauses b)(ii)(A) and (B), and this paragraph's French text disregards « la division b)(ii)(A) », the same test."),
+                 "a read-without of the definition permitted exchange (ITA-55-1-PEX) for para. (b): only the participant-ownership test of subpara. (b)(i) and the subpara. (b)(iii) value test remain. French numbering: the French definition numbers the English subparas. (b)(ii) and (iii) as clauses b)(ii)(A) and (B), and this paragraph's French text disregards « la division b)(ii)(A) », the same test. Named in words and not marked encoded: the target shares this rule's provision 55(1)."),
         ],
         quote="in relation to a distribution means a distributing corporation (a) that is a public corporation or a specified wholly-owned corporation of a public corporation,",
         amounts=[("no_distribution_window_years", 3, 1)],
@@ -1318,6 +1318,20 @@ GOLDEN = [
     # F5: s. 54 exemption threshold.
     ("golden_f5_exemption_threshold",
      "amountEq (exemptionThreshold (d 50000) (d 0) (d 20000)) (d 30000) = true"),
+    # Added after drafting (not part of the set fixed before drafting),
+    # after the adversarial review: points where a dropped floor changes
+    # the value, which F1 to F5 and the boundary suite do not reach.
+    # s. 55(2.5): dividend below the share's value, the excess is nil
+    # (a bare subtraction would give 1,000).
+    ("golden_p1_adjusted_share_value_floor",
+     "amountEq (adjustedShareValue (d 5000) (d 1000)) (d 5000) = true"),
+    # s. 55(5)(b)(ii): the losses excess exceeds the gains excess, so
+    # (ii) is nil (a bare subtraction would give -15,000).
+    ("golden_p2_subpara_ii_floor",
+     "amountEq (nonPrivateIncome (d 0) (d 10000) (d 5000) (d 40000) (d 20000) (d 0) (d 0) (d 0) (d 0) (d 0) (d 0) (d 0)) (d 0) = true"),
+    # s. 54 exemption threshold: B above A, the s. 257 nil floor.
+    ("golden_p3_exemption_threshold_floor",
+     "amountEq (exemptionThreshold (d 10000) (d 0) (d 25000)) (d 0) = true"),
 ]
 
 INTERACTIONS = [

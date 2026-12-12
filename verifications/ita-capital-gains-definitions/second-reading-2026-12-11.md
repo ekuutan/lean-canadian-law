@@ -1,0 +1,138 @@
+# ita-capital-gains-definitions: second reading, fix cycles and adversarial review
+
+Run record for the block's Layer 3 readings (all same-family: Anthropic Claude), the four fix cycles, and the adversarial review. Source: Income Tax Act (I-3.3), Justice Canada XML snapshot 855cdfc (2026-11-16), lims:pit-date 2026-06-18, English and French. Packet for every reader: the rule data, the full English and French text of the in-scope provisions and the 20 s. 248(1) entries, docs/rule-shape.md, and the 10 parent definitions linked. Verdict files: second-reading-verdict-01.json (run 1), -02.json (run 2), -04.json (run 4); run 3 returned its verdict in its report (summarized below).
+
+## Fix cycle 1
+
+Second reading: second-reading-verdict-01.json (separate fresh-context run, Claude Opus 5.5 (claude-opus-5-5), 2026-12-11), 79 rules judged, English and French, against the official XML text.
+
+Findings: 30 (8 errors, 22 minor), on 24 rules; 55 rules with no finding.
+
+Corrections by field: kind 0, actor 0, statement 5, conditions 0, overrides 13, formula 0, amounts 0, defLinks 6, quote 1, french 5, coverage 0
+
+Every finding was checked against the English and French XML before it was applied. All 30 are sustained and applied. Finding 20 is applied in part: the targets of the read-as edges on ITA-55-2.2, ITA-55-3.2-A, ITA-55-3.3 and ITA-55-3.4 now name the provision 248(1) (so they resolve to the s. 248(1) definition rules); the s. 55(2.2) edge keeps kind exception, the house type for a read-as that replaces another provision's words (s. 118.6 in ita-non-refundable-credits), with the reason in the edge note.
+
+| # | Rule | Field | Severity | Outcome |
+|---|---|---|---|---|
+| 1 | ITA-248-SPECSH | statement | error | sustained, applied |
+| 2 | ITA-248-SPECSH | overrides | error | sustained, applied |
+| 3 | ITA-248-AMOUNT | overrides | error | sustained, applied |
+| 4 | ITA-248-STOCKDIV | overrides | minor | sustained, applied |
+| 5 | ITA-248-TCP | statement | error | sustained, applied |
+| 6 | ITA-248-TCP | defLinks | minor | sustained, applied |
+| 7 | ITA-248-REGCHAR | statement | error | sustained, applied |
+| 8 | ITA-248-PERSTRUST | defLinks | minor | sustained, applied |
+| 9 | ITA-54-ET | overrides | minor | sustained, applied |
+| 10 | ITA-54-ET | french | minor | sustained, applied |
+| 11 | ITA-54-SP | french | error | sustained, applied |
+| 12 | ITA-55-1-QP | french | minor | sustained, applied |
+| 13 | ITA-55-1-QP | defLinks | minor | sustained, applied |
+| 14 | ITA-55-1-SCLASS | defLinks | minor | sustained, applied |
+| 15 | ITA-55-1-SIDT | defLinks | minor | sustained, applied |
+| 16 | ITA-55-1-PRED | defLinks | minor | sustained, applied |
+| 17 | ITA-55-1-SCORP | overrides | minor | sustained, applied |
+| 18 | ITA-55-1-SCORP | overrides | minor | sustained, applied |
+| 19 | ITA-55-2 | overrides | minor | sustained, applied |
+| 20 | ITA-55-2.2 | overrides | minor | applied in part (target; kind kept, reason recorded) |
+| 21 | ITA-55-2.4 | overrides | minor | sustained, applied |
+| 22 | ITA-55-3.01-C | quote | minor | sustained, applied |
+| 23 | ITA-55-3.01-E | overrides | minor | sustained, applied |
+| 24 | ITA-55-3.1-C | statement | minor | sustained, applied |
+| 25 | ITA-55-3.1-D | statement | minor | sustained, applied |
+| 26 | ITA-55-3.4 | french | error | sustained, applied |
+| 27 | ITA-55-3.5 | overrides | minor | sustained, applied |
+| 28 | ITA-55-5-D | overrides | minor | sustained, applied |
+| 29 | ITA-55-6 | overrides | minor | sustained, applied |
+| 30 | ITA-55-6 | french | error | sustained, applied |
+
+## Accounting layer (tools/accounting.py), after the fix cycle
+
+21 D1 flags on the first run. 8 sustained and applied: ITA-55-2, ITA-55-2.1, ITA-55-2.3-B and ITA-55-2.4 now link ITA-55-2.2 (s. 55(2.2) fixes the amount of a stock dividend for applying s. 55(2), (2.1), (2.3) and (2.4)); ITA-55-2.3-B, ITA-55-3.01-A, -F and -G now link ITA-248-DIVIDEND.
+13 not sustained: 11 are the ordinary word amount in formula phrases (the amount determined by the formula, the amount, if any, by which), where s. 55(2.2) does not reach and a link would be surplus (pattern 19); ITA-248-TAXDIV (dividend occurs only inside the term taxable dividend) and ITA-54-FSD (flow-through share occurs only inside the term flow-through share class of property, which is linked).
+
+Changed rules: 32. Re-judged by a separate fresh-context run: second-reading-verdict-02.json.
+
+## Re-judgement of fix cycle 1 (second-reading-verdict-02.json)
+
+A separate fresh-context run (Claude Opus 5.5) judged the 32 changed rules field by field, English and French: 29 of the 30 findings applied correctly, finding 20 applied differently and judged right (the s. 55(2.2) read-as stays exception, like ss. 55(3.02), (3.2)(a), (3.3) and (3.4); s. 55(2.5) is deeming because it changes a value, not text); 7 of the 8 accounting-driven links right (ITA-55-3.01-A's dividend link is surplus: the word occurs only in the label dividend recipient); 27 of 32 rules right on every field. 7 new minor findings on 5 rules, all checked against the XML and sustained.
+
+## Fix cycle 2
+
+| # | Rule | Field | Outcome |
+|---|---|---|---|
+| 1 | ITA-248-SPECSH | statement | para. (d) summary carries "not less than 10% of the assets or the shares of any class ... of the corporation or any corporation related thereto" |
+| 2 | ITA-248-SPECSH | overrides | para. (d) deeming words reduced to "shall be deemed to be a specified shareholder of the corporation at that time" |
+| 3 | ITA-248-SPECSH | defLinks | ITA-248-PROP added (para. (c), "property of the partnership") |
+| 4 | ITA-248-TCP | statement | look-through tied to "the particular time"; "whether or not the property exists" kept in (d)(iv) and (f) |
+| 5 | ITA-248-REGCHAR | french | French para. (b) divergence recorded (« au sens du paragraphe 149.1(1) » against "described in paragraph (a)") |
+| 6 | ITA-55-2.3-B | defLinks | ITA-248-DISP added ("on a disposition at fair market value") |
+| 7 | ITA-55-3.01-A | defLinks | ITA-248-DIVIDEND removed (surplus) |
+
+The five changed rules are re-judged by a third separate run.
+
+## Re-judgement of fix cycle 2
+
+A third separate fresh-context run (Claude Opus 5.5) judged the 5 rules fix cycle 2 changed, field by field, English and French: all 7 fixes applied; 3 of 5 rules right on every field (ITA-248-SPECSH, ITA-248-REGCHAR, ITA-55-3.01-A). Four minor findings on 2 rules, checked against the XML and sustained:
+
+## Fix cycle 3
+
+| # | Rule | Field | Outcome |
+|---|---|---|---|
+| 1 | ITA-248-TCP | french | French paras. (d) and (e) divergence recorded (« au cours de la période de 60 mois », look-through « à ce moment », against "at any particular time" and "at the particular time") |
+| 2 | ITA-248-TCP | defLinks | ITA-248-DISP added ("dispositions of such property", "a disposition by a non-resident person") |
+| 3 | ITA-248-TCP | statement | para. (e)(ii) summary keeps "directly or indirectly" |
+| 4 | ITA-55-2.3-B | defLinks | ITA-248-STOCKDIV added (the s. 55(2.3) chapeau, "in respect of a stock dividend") |
+
+Accounting after fix cycle 3: 14 D1 flags, none sustained: 11 are the ordinary word amount in formula phrases; ITA-248-TAXDIV, ITA-54-FSD, and ITA-55-3.01-A (dividend occurs only in the label dividend recipient, whose link the second re-judgement found surplus).
+
+## Fix cycle 4: a fourth reading of all 79 rules on a different model
+
+A fourth separate fresh-context run, on a different model than the drafter's (Claude Sonnet 5.5, same family), judged all 79 rules field by field, English and French (second-reading-verdict-04.json): 26 findings (2 errors, 24 minor), 55 rules with no finding. Each finding was checked against the XML.
+
+Sustained and applied (22):
+
+- errors (2): ITA-55-5-B and ITA-55-5-C compute income "on the assumption that" amounts under s. 37.1, para. 20(1)(gg) of the 1952 Act and (for (c)(ii)) s. 113 are not deductible or not included: read-without edges added (5 edges)
+- defLinks (3): ITA-248-COSTAMT (property, capital property), ITA-55-2.3-A (disposition, dividend), ITA-55-5-F-I (disposition)
+- conditions (6): ITA-55-3.01-C, -3.01-H, -3.2-F, -3.2-G, -5-A, -5-E-II now carry their trigger as a condition
+- overrides (1): ITA-248-COSTAMT's statement says the s. 13(7) read-as and read-without inside its unencoded para. (a) are not carried
+- amounts (1): ITA-248-TCP carries 60 months, 1/2 and 1/4
+- actor (2): ITA-55-3-A and -3-B, exemptions, now name the dividend recipient as actor
+- statement (1): a gloss not in the text removed from ITA-55-3.02
+- french (6): recorded on ITA-248-COSTAMT (« sauf disposition contraire », no "expressly"), ITA-55-1-PRED (no « l'ensemble » in (a) and (b)), ITA-55-1-SIDT (no "immediately"), ITA-55-2 (para. (b) « inclus dans le produit »), ITA-55-3.2-A (« avec les adaptations nécessaires »), ITA-248-REGCHAR (registration clause in the French chapeau)
+
+Not sustained (4):
+
+- ITA-248-STOCKDIV link to ITA-248-DIVIDEND: the definition says "determined without reference to the definition dividend", so a link would contradict the text.
+- ITA-248-TIEC edge for "except that in no case may ... be less than nil": the definition's own floor, carried in the statement; it overrides no other provision.
+- ITA-248-AMOUNT typed formula: the rule summarizes a multi-case definition; the typed greater-of lives in ITA-55-2.2, where this block uses it.
+- ITA-55-5-E-IV conditions: a bare read-without with no trigger to record.
+
+## Re-judgement of fix cycle 2 (third run, 5 rules)
+
+This run returned its verdict in its report, not as a file. Summary: all 7 fix-cycle-2 fixes applied; 3 of 5 rules right on every field (ITA-248-SPECSH, -REGCHAR, ITA-55-3.01-A); 4 minor findings on ITA-248-TCP (French divergence in paras. (d) and (e), DISP link, "directly or indirectly" in (e)(ii)) and ITA-55-2.3-B (STOCKDIV link), all applied as fix cycle 3.
+
+## Adversarial review (adversarial-review-2026-12-11.md)
+
+A separate run on a different model (Claude Fable 5.1, same family), briefed to break the encoding and the process, audited the tools, the process record and about 45 rules against the XML, and recomputed F1, F3 and F5 by hand. 12 findings; disposition:
+
+1. Registry and PR counts stale after fix cycle 4, fourth reading not recorded: sustained; counts are now computed from the files, and every run is recorded.
+2. Verification entries lacked `artifact` and `notChecked`; verdicts not under verifications/: sustained; added. The verdicts of runs 1, 2 and 4 are findings lists, not per-field verdict tables: recorded as such in each entry's scope ("rules with no finding" is the measure, not a per-field tally).
+3. Done on same-family runs only, no Layer 4 judge or waiver: sustained; Layer 4 is waived with a stated reason in `notChecked` (the house form used by ita-non-refundable-credits), every run is labelled same-family, and any contributor can add a cross-family judge per docs/verification.md.
+4. Second reading thin as run (later runs found more): sustained as a fact; the fourth reading and fix cycle 4 are the response, and the record states it.
+5. Golden provision cases G1 to G6 were not given to the second reader, and two deviations were unrecorded: sustained; the comparison is below, made by the drafter and labelled so.
+6. Comparator note overclaimed: sustained; the scan finds no literal amounts in these formulas and so checks only the top-level floor (C3); the note now says so.
+7. Boundary suite and golden cases cannot see some floors: sustained in part; three golden points added after drafting (labelled) that fail if the s. 55(2.5), s. 55(5)(b)(ii) or exemption-threshold floor is dropped. The properties remain bound lemmas; the limits stay recorded.
+8. Edges resolving to the rule's own provision: sustained; the four such edges (ITA-248-STOCKDIV, -AMOUNT, -SPECSH, ITA-55-1-SCORP) now name their target in words and are not marked encoded. Six resolved edges still target a definitions provision shared by several rules (248(1) or 55(1)); the note says so.
+9. Importing CaLaw.Rules.CapitalGains for definitions departs from house practice: disclosed, not changed. The agent brief says "Use their rules and definitions instead of writing them again"; the departure is named in the note and the pull request for Steward to rule on.
+10. Accounting adjudication reasoning: sustained; restated: the 11 flags are the plain word amount in formula phrases; the s. 248(1) definition gives the general meaning of amount Act-wide, and house practice (ita-capital-gains-core) links it from no formula rule; the 3 others are terms that occur only inside a longer term or label.
+11. Dates inconsistent: sustained; all artifacts and entries use 2026-12-11, the date of the runs.
+12. Prose-condition debt and the s. 55(3.1) strain not in the note: sustained; both added.
+
+## Golden provision cases against the encoding (drafter's comparison, not a reader's)
+
+- G1 s. 55(2): holds (definition, a notwithstanding edge outside the block, three deeming edges).
+- G2 s. 55(2.1): holds (applicationGate, subjectTo edge to s. 55(2)).
+- G3 s. 55(3): holds, with s. 55(3) carried as two rules, (a) and (b), so that the s. 55(3.1) edges can resolve to (b).
+- G4 s. 55(3.1): deviates. The golden case put the notwithstanding edge on s. 55(3) and a gate edge to s. 55(3)(b); the encoding puts the notwithstanding edge on s. 55(3)(b) (the paragraph the override operates on) and a subjectTo edge to s. 55(2) (the provision the gate reapplies), on four rules (a) to (d). Resolved against the text: "Notwithstanding subsection 55(3), a dividend to which subsection 55(2) would, but for paragraph 55(3)(b), apply is not excluded from the application of subsection 55(2)".
+- G5 s. 55(5)(f): holds (exception edges to s. 55(2.3), two deemings, lesser and excess formulas).
+- G6 s. 54 exemption threshold: deviates twice. The golden case said no floor; the encoding floors at nil under s. 257 (error pattern 22). The golden case said no edges; the encoding carries three exception edges for "computed without reference to subsection 66.3(3)" and "computed as if subparagraph 53(1)(e)(vii.1) and clauses 53(2)(c)(ii)(C) and (D) did not apply", added on the second reading's finding. Both resolved against the text.
