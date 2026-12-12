@@ -1,0 +1,271 @@
+{
+ "rules": 79,
+ "qualifiers": [
+  "at that time",
+  "at the particular time",
+  "at any particular time",
+  "at any time",
+  "at the time of payment",
+  "at the time of the",
+  "at the time",
+  "immediately before",
+  "immediately after",
+  "throughout",
+  "at the end of",
+  "before the particular time",
+  "after the particular time",
+  "in the year",
+  "during the series",
+  "as part of the series",
+  "in contemplation of",
+  "after 1971",
+  "before 1995",
+  "60-month period",
+  "on behalf of",
+  "directly or indirectly",
+  "by virtue of any arrangement",
+  "otherwise than",
+  "other than",
+  "except",
+  "only",
+  "not less than",
+  "more than",
+  "less than",
+  "greater than",
+  "all or substantially all",
+  "all the",
+  "in relation to",
+  "in respect of",
+  "as capital property",
+  "resident in canada",
+  "at arm's length",
+  "not related",
+  "related to",
+  "that made a distribution",
+  "for the purposes of",
+  "for the purpose of",
+  "expressly",
+  "if any",
+  "may become",
+  "any discretionary power",
+  "significant"
+ ],
+ "flags": [
+  {
+   "rule": "ITA-248-AMOUNT",
+   "phrase": "at the time of payment",
+   "inText": 2,
+   "inSummary": 1
+  },
+  {
+   "rule": "ITA-248-SPECSH",
+   "phrase": "all the",
+   "inText": 1,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-248-SPECSH",
+   "phrase": "for the purposes of",
+   "inText": 1,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-248-TCP",
+   "phrase": "at that time",
+   "inText": 2,
+   "inSummary": 1
+  },
+  {
+   "rule": "ITA-248-TCP",
+   "phrase": "directly or indirectly",
+   "inText": 3,
+   "inSummary": 2
+  },
+  {
+   "rule": "ITA-248-TCP",
+   "phrase": "in respect of",
+   "inText": 3,
+   "inSummary": 2
+  },
+  {
+   "rule": "ITA-248-TCP",
+   "phrase": "resident in canada",
+   "inText": 3,
+   "inSummary": 2
+  },
+  {
+   "rule": "ITA-248-TCP",
+   "phrase": "at arm's length",
+   "inText": 1,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-248-TCP",
+   "phrase": "for the purpose of",
+   "inText": 1,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-248-COSTAMT",
+   "phrase": "at that time",
+   "inText": 7,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-248-COSTAMT",
+   "phrase": "other than",
+   "inText": 4,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-248-COSTAMT",
+   "phrase": "in respect of",
+   "inText": 2,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-248-COSTAMT",
+   "phrase": "for the purposes of",
+   "inText": 1,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-248-COSTAMT",
+   "phrase": "for the purpose of",
+   "inText": 4,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-54-FTSCP",
+   "phrase": "if any",
+   "inText": 2,
+   "inSummary": 1
+  },
+  {
+   "rule": "ITA-55-1-DIST",
+   "phrase": "at that time",
+   "inText": 2,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-55-1-DIST",
+   "phrase": "in respect of",
+   "inText": 1,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-55-1-PEX",
+   "phrase": "immediately before",
+   "inText": 8,
+   "inSummary": 7
+  },
+  {
+   "rule": "ITA-55-1-PEX",
+   "phrase": "all the",
+   "inText": 6,
+   "inSummary": 4
+  },
+  {
+   "rule": "ITA-55-1-PRED",
+   "phrase": "at that time",
+   "inText": 1,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-55-1-PRED",
+   "phrase": "at the time",
+   "inText": 1,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-55-1-QP",
+   "phrase": "in respect of",
+   "inText": 1,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-55-1-SCLASS",
+   "phrase": "in respect of",
+   "inText": 3,
+   "inSummary": 1
+  },
+  {
+   "rule": "ITA-55-1-SCLASS",
+   "phrase": "at arm's length",
+   "inText": 1,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-55-1-SCORP",
+   "phrase": "for the purposes of",
+   "inText": 1,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-55-2",
+   "phrase": "if any",
+   "inText": 1,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-55-2.1",
+   "phrase": "in respect of",
+   "inText": 1,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-55-3-A",
+   "phrase": "immediately before",
+   "inText": 5,
+   "inSummary": 2
+  },
+  {
+   "rule": "ITA-55-3-A",
+   "phrase": "before the particular time",
+   "inText": 5,
+   "inSummary": 1
+  },
+  {
+   "rule": "ITA-55-3-B",
+   "phrase": "not less than",
+   "inText": 1,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-55-3.01-G",
+   "phrase": "at the time",
+   "inText": 1,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-55-3.1-D",
+   "phrase": "at arm's length",
+   "inText": 1,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-55-3.4",
+   "phrase": "not less than",
+   "inText": 2,
+   "inSummary": 1
+  },
+  {
+   "rule": "ITA-55-3.4",
+   "phrase": "for the purpose of",
+   "inText": 1,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-55-5-B",
+   "phrase": "in respect of",
+   "inText": 8,
+   "inSummary": 0
+  },
+  {
+   "rule": "ITA-55-5-E-III",
+   "phrase": "related to",
+   "inText": 2,
+   "inSummary": 1
+  }
+ ]
+}

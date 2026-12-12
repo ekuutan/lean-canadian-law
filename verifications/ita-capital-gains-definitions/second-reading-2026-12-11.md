@@ -238,3 +238,7 @@ Not sustained (3):
 The lesson repeats run 8's: summaries of long multi-paragraph definitions lose time and capacity qualifiers ("at that time", "on behalf of", "at the time of payment"). Runs 9 and 10 found five of them that runs 1 to 8 missed.
 
 After the fixes: lake build 74 jobs; slice, properties and boundary exit 0; checker, golden and counts pass; comparators 1 flag and accounting 14 flags, unchanged; design rules 0 errors. Fix cycle 10 has not been re-read.
+
+## Fix cycle 11: qualifier sweep (qualifier-sweep-2026-12-12.md)
+
+In place of an eleventh reader, a deterministic sweep compared 46 limiting phrases between each rule's provision text and its summary: 36 flags over 20 rules, each read against the XML. 6 sustained on 3 rules and applied (ITA-248-SPECSH, ITA-248-TCP, ITA-55-1-PRED); 30 not sustained (paraphrased, repeated in lists, inside unencoded paragraphs, or a packet-selection mismatch). Full adjudication in qualifier-sweep-2026-12-12.md. After the fixes: lake build 74 jobs; slice, properties and boundary exit 0; checker, golden and counts pass; comparators 1 flag and accounting 14 flags, unchanged; design rules 0 errors.
